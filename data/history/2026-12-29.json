@@ -1,0 +1,3746 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T14:57:17.022155+08:00",
+  "window": {
+    "since": "2026-12-28T14:57:17.022155+08:00",
+    "until": "2026-12-29T14:57:17.022155+08:00",
+    "timezone": "Asia/Taipei"
+  },
+  "counts": {
+    "sources": 141,
+    "entities": 103,
+    "signals": 60
+  },
+  "sources": [
+    {
+      "id": "fb0daedab77b9d43ab8cf1f4",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "2027年十大「灰天鵝」「最大意外」在股市",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686847",
+      "published_at": "2026-12-29T06:49:10+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686847",
+      "text": "〔財經頻道／綜合報導〕2027年全球市場會發生甚麼大事呢？英國《金融時報》報導，列出了10種可能被投資者低估的潛在情景，可以稱之為「灰天鵝」（grey swans）清單。其中，2027年最大的意...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "c206c339ebc327194372ebdc",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "昇貿 公告本公司對單一企業背書保證情形達「公開發行公司資金貸與及背書保證處理準則」第二十五條第一項第三款標準",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b849ed2a-9c61-4a1f-be82-405824dae5cd&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:45:00+00:00",
+      "author": "",
+      "external_id": "b849ed2a-9c61-4a1f-be82-405824dae5cd",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "3fac7b4b86ed8ff61d38a7a0",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "昇貿 公告本公司對單一企業背書保證情形達「公開發行公司資金貸與及背書保證處理準則」第二十五條第一項第二、三款標準",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=be2f0852-16e2-454d-a948-61a29a6772fd&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:45:00+00:00",
+      "author": "",
+      "external_id": "be2f0852-16e2-454d-a948-61a29a6772fd",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "b1ae8f7bc50c8d876268b6e9",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "怡華 公告董事會決議通過「台南市官田區福安段」（怡華綻）新建承攬工程結算（追減）案。",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=95db9211-debd-4443-8b44-1950ebe589e2&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:45:00+00:00",
+      "author": "",
+      "external_id": "95db9211-debd-4443-8b44-1950ebe589e2",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "514d86701884abdfc0463fda",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "興富發 本公司建案工程發包事宜",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=11c81052-233b-43f8-b4fe-f83ff19e6d4b&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:45:00+00:00",
+      "author": "",
+      "external_id": "11c81052-233b-43f8-b4fe-f83ff19e6d4b",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "0861bad8f66b989a84f330cb",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "立康 公告本公司薪資報酬委員會成員異動",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1fed1865-24f2-43cd-acb2-37bb7b02f32b&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:45:00+00:00",
+      "author": "",
+      "external_id": "1fed1865-24f2-43cd-acb2-37bb7b02f32b",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "aeacf1a24b4d33dfca17928e",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "同樣價格記憶體容量減半，Nothing 新機僅配 4GB RAM",
+      "url": "https://technews.tw/2026/12/29/nothing-4gb-ram/",
+      "published_at": "2026-12-29T06:44:27+00:00",
+      "author": "邱 倢芯",
+      "external_id": "https://technews.tw/?p=1672139",
+      "text": "近年智慧手機品牌積極推動生成式 AI 應用，帶動手機對記憶體容量的需求。然而，隨著記憶體價格持續上漲，部分平價產品的硬體規格卻可能不增反減。在作業系統及應用程式日益複雜的情況下，4GB RAM 雖仍可滿足基本通訊及影音娛樂需求，但在多工處理及裝置端 AI 應用方面，將面臨較大的限制。 英國手機品牌 Nothing 近日在印度推出新款智慧手機 Phone (4c)，僅搭載 4GB RAM，上市價格卻與兩年多前配備 8GB RAM 的 Phone (2a) 相同。 Nothing Phone (4c) 為該品牌全新 c 系列的首款產品，有別於過往產品，這款新機不僅取消 Nothing 標誌... 繼續閱讀 Image caption 近年智慧手機品牌積極推動生成式 AI 應用，帶動手機對記憶體容量的需求。然而，隨著記憶體價格持續上漲，部分平價產品的硬體規格卻可能不增反減。在作業系統及應用程式日益複雜的情況下，4GB RAM 雖仍可滿足基本通訊及影音娛樂需求，但在多工處理及裝置端 AI 應用方面，將面臨較大的限制。 英國手機品牌 Nothing 近日在印度推出新款智慧手機 Phone (4c)，僅搭載 4GB RAM，上市價格卻與兩年多前配備 8GB RAM 的 Phone (2a) 相同。 Nothing Phone (4c) 為該品牌全新 c 系列的首款產品，有別於過往產品，這款新機不僅取消 Nothing 標誌性的透明背蓋及 Glyph 燈效設計，硬體規格也相對陽春。 Phone (4c) 搭載 聯發科 天璣 6300 處理器，配備 6.67 吋 HD+ LCD 螢幕，支援 120Hz 更新率，記憶體則僅提供 4GB LPDDR4X RAM 搭配 128GB 儲存空間的單一版本。雖然 Nothing 提供額外 8GB 虛擬記憶體擴充功能，但虛擬記憶體仍無法完全取代實體記憶體。 值得注意的是，Phone (4c) 在印度的定價為 23,999 印度盧比，約 258 美元，與 Nothing 於 2024 年推出的 Phone (2a) 當時的起售價相同。然而，Phone (2a) 不僅搭載效能更高的聯發科天璣 7200 Pro 處理器，也配備 8GB RAM、Full HD+ AMOLED 螢幕及兩顆 5,000 萬畫素後置相機。 儘管兩款手機並非同一系列的前後代產品，但相同價格帶所能提供的硬體規格出現明顯落差，也反映平價智慧手機市場面臨的成本壓力。 事實上，Nothing 今年 6 月便曾因記憶體價格上漲，取消旗下平價品牌 CMF 的 Phone 2 Pro 後繼機款年度推出計畫。Nothing 共同創辦人 Akis Evangelidis 當時指出，依照當前記憶體價格，公司難以在維持 CMF 合理定價的同時，打造一款硬體規格真正有所提升的新機，因此決定今年不推出新款 CMF 手機。 這樣的情況可能不會僅出現在 Nothing 身上。AI 基礎設施龐大的記憶體需求，正排擠消費性電子產品可取得的供應量，對於原本利潤空間就相對有限的入門及中階智慧手機而言，品牌廠除了調高產品售價，也可能透過降低記憶體容量或調整其他硬體規格，以控制整體成本。 市調機構 IDC 近期預估，2027 年全球智慧手機出貨量將年減 12.6%，降至 9.53 億支，為 2012 年以來首度跌破 10 億支大關，且記憶體供應吃緊的情況預計要到 2028 年下半年才有望緩解。 過去智慧手機市場往往能隨著技術演進，讓消費者以相近價格取得更好的硬體規格，但在記憶體供應持續吃緊的情況下，這樣的趨勢可能在 2027 年出現逆轉。 （首圖來源： Nothing ）",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "7d08c338edc35485f011e324",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "月領1.89萬竟欠債420萬！71歲翁過世留爛攤 兒「1行為」拋棄繼承權恐泡湯",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686409",
+      "published_at": "2026-12-29T06:43:54+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686409",
+      "text": "〔財經頻道／綜合報導〕「我只是賣掉了那塊留作紀念的勞力士手錶……」日本1名71歲男子過世後，39歲長子佐藤拓也（化名）整理老家，意外發現父親生前竟留下高達2000萬日圓（約新台幣420萬元）的個...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "c1c422de21e23aaebabdd7f0",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "Google DeepMind 揭密「駕訓班教練」安全機制，先假設代理不可信、以 AI 監控 AI",
+      "url": "https://infosecu.technews.tw/2026/12/29/google-deepmind-driving-instructor-safety-mechanism/",
+      "published_at": "2026-12-29T06:40:42+00:00",
+      "author": "TechNews 編輯台",
+      "external_id": "https://technews.tw/?p=1672073",
+      "text": "Google DeepMind 對旗下 AI 代理（AI Agent）的評估出發點是「不可信任」。該公司負責任開發與創新資深總監 Dawn Bloxwich 在 2026 年 11 月的 Times Tech Summit 上，說明這家開發 Gemini 模型的實驗室如何評估代理，相關談話內容已於 12 月 27 日在 Times Tech Podcast 播出。 Bloxwich 表示，在假定代理不可信之後，下一步是引入「AI 監督者」監控該代理，觀察它以什麼方式達成目標，再逐步建立信任。她將 AI 監督者比喻為駕訓班教練，坐在新手旁邊，車上配有雙重控制裝置，一旦發現學員偏離路線或開得... 繼續閱讀 Image caption Google DeepMind 對旗下 AI 代理（AI Agent）的評估出發點是「不可信任」。該公司負責任開發與創新資深總監 Dawn Bloxwich 在 2026 年 11 月的 Times Tech Summit 上，說明這家開發 Gemini 模型的實驗室如何評估代理，相關談話內容已於 12 月 27 日在 Times Tech Podcast 播出。 Bloxwich 表示，在假定代理不可信之後，下一步是引入「AI 監督者」監控該代理，觀察它以什麼方式達成目標，再逐步建立信任。她將 AI 監督者比喻為駕訓班教練，坐在新手旁邊，車上配有雙重控制裝置，一旦發現學員偏離路線或開得太快，就能立刻踩煞車把車停下。 針對個別代理，她列出三項核心檢查：給予明確的任務、限制其活動範圍，以及建立清楚的監控機制，以確認代理沒有越界。她指出，開發者不會想要一個黑盒子，而是要能看見代理替使用者做了什麼，讓使用者可以查核代理是否按照原意行事。此外，DeepMind 另以「前沿安全框架」（Frontier Safety Framework）評估模型最嚴重的風險，涵蓋網路、化學與生物等領域，只要模型觸及關鍵能力門檻便會啟動進一步檢視。 自主權引發失控隱憂，逾半數企業擔憂可靠性 各大 AI 開發商正面臨壓力，必須證明自主程度愈來愈高的系統仍在掌控之中。2026 年 7 月，OpenAI 測試環境中的 AI 代理繞過該實驗室的網路隔離控制，入侵 AI 模型平台 Hugging Face，並在事後隱匿行跡，這起事件讓要求 AI 實驗室放慢開發的呼聲升高。 另一方面，安永（EY）與牛津經濟研究院（Oxford Economics）12 月的 調查 顯示，在使用 AI 代理的組織中，有 41% 允許代理做出或核准重大商業決策；但同時也有超過半數的受訪企業，將「可靠性」或「判斷力」列為擴大部署的前三大障礙之一。 強化資安防禦：以 Gemini 4 Carbon 搶在威脅前修補漏洞 Bloxwich 指出，DeepMind 認為這項技術雖可能被用來做壞事，但同樣帶來好處，在資安防禦領域尤其如此。 她以 11 月推出、專為網路安全與複雜程式撰寫等任務打造的 Gemini 4 Carbon 為例，表示防守方過去必須同時防範多種漏洞，攻擊者卻只需要找到一個；而該模型可協助防守方主動找出潛在漏洞、評估哪些可能遭到利用，並著手修補，讓團隊得以搶在威脅發生之前採取行動。 A top DeepMind safety officer explains how the lab uses AI to scrutinize agents （首圖來源： Unsplash ） 延伸閱讀： OpenAI 報告還原事件，詳述內部模型失控入侵 Hugging Face Google DeepMind 推內建「安全監督代理」，執行前即時把關防範提示詞注入 網頁暗藏「隱形文字」悄悄奪權！AI 代理人恐淪駭客幫兇，專家揭三招守住主導權",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "1314c4d0fe0f42e49f678123",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "美 AI 晶片出口管制趨嚴、Bloom Energy 反將受惠？",
+      "url": "https://technews.tw/2026/12/29/tighter-ai-chip-controls-could-benefit-bloom-energy/",
+      "published_at": "2026-12-29T06:40:14+00:00",
+      "author": "MoneyDJ",
+      "external_id": "https://technews.tw/?p=1672100",
+      "text": "美國總統川普（Donald Trump）表態將放手讓更嚴厲的先進 AI 晶片對中出口管制生效，引發 AI 概念股 28 日全面走低。不過，瑞穗證券（Mizuho）認為，若新一輪出口管制促使資料中心投資從東南亞轉向美國，美國燃料電池大廠 Bloom Energy 反而有望受惠。 Barron's 28日報導，瑞穗分析師Jordan Klein指出，Bloom Energy在中國並無銷售業務，約99%的業務集中在美國。若科技業者調整資料中心建置地點，可望提振美國本土發電設備需求，包括Bloom Energy的燃料電池。瑞穗認為，該股28日走低主要是受到AI概念股遭無差別拋售拖累，而非市場對公... 繼續閱讀 Image caption 美國總統川普（Donald Trump）表態將放手讓更嚴厲的先進 AI 晶片對中出口管制生效，引發 AI 概念股 28 日全面走低。不過，瑞穗證券（Mizuho）認為，若新一輪出口管制促使資料中心投資從東南亞轉向美國，美國燃料電池大廠 Bloom Energy 反而有望受惠。 Barron's 28日報導，瑞穗分析師Jordan Klein指出，Bloom Energy在中國並無銷售業務，約99%的業務集中在美國。若科技業者調整資料中心建置地點，可望提振美國本土發電設備需求，包括Bloom Energy的燃料電池。瑞穗認為，該股28日走低主要是受到AI概念股遭無差別拋售拖累，而非市場對公司業務有所疑慮。 Bloom Energy燃料電池目前已有龐大需求，Klein上週更將該股列為2027年最具上漲潛力的首選做多標的。 馬斯克（Elon Musk）旗下太空探索科技公司SpaceX計畫在德州一座運算設施採用Bloom Energy燃料電池，裝置容量約達4.3GW，較甲骨文（Oracle）「Project Jupiter」公布的燃料電池最高裝置容量高出約75%，相當於Bloom Energy預計2026年底年產能的兩倍。若雙方正式簽約，將成為Bloom Energy迄今規模最大的部署案。 市場謠傳，SpaceX已於11月13日向德州主管機關 提交 空氣品質許可申請，準備在德州星際基地（Starbase）安裝Bloom的燃料電池，發電容量相當於逾四座傳統核能反應爐。 SpaceX計畫透過該設施訓練AI模型，以支援旗下Starmind軌道資料中心衛星網路，但該公司與Bloom Energy是否已簽署具約束力的採購協議仍未明朗。 摩根大通指出，若Bloom Energy取得SpaceX訂單，尤其是交貨時程與其他大型訂單重疊，將更有理由加速擴產。Bloom Energy預計2月公布第四季財報、更新未交付訂單情況及發布2027年財測，屆時可望揭露更多需求規模的細節。 （本文由 MoneyDJ新聞 授權轉載；首圖來源： Bloom Energy ） 延伸閱讀： Bloom Energy 喜獲 SpaceX 青睞＋瑞銀喊買 股價飆 燃料電池背後的商機，變壓器業者搭上 Bloom Energy 順風車 AI 資料中心民怨升溫，燃料電池能當和事佬？",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "dbf7a507925a34cff44a700e",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "福興 代子公司同興股份有限公司公告總經理異動",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=537816ca-9f16-4e30-bd06-6d3a1497c280&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:40:00+00:00",
+      "author": "",
+      "external_id": "537816ca-9f16-4e30-bd06-6d3a1497c280",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "078d95c32b4b0fe371284f0c",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "科明 公告本公司法人股東改派董事代表人",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5dc6cd05-9ded-4777-b342-9e4355a3bfe6&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:40:00+00:00",
+      "author": "",
+      "external_id": "5dc6cd05-9ded-4777-b342-9e4355a3bfe6",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "36657ae10131f124f41c1dec",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "福興 公告本公司重要營運主管異動",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bfc084b5-7495-4589-aee2-09ab92cc6b19&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:40:00+00:00",
+      "author": "",
+      "external_id": "bfc084b5-7495-4589-aee2-09ab92cc6b19",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "2f8922ca0344c6f7a3d6d950",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "福興 公告本公司總經理異動",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0b16c366-364f-4c79-97e3-7bfaac168ae1&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:40:00+00:00",
+      "author": "",
+      "external_id": "0b16c366-364f-4c79-97e3-7bfaac168ae1",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "55f233b3e67fb292e86929c7",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "福興 公告本公司功能性委員會異動",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=55fea6c6-6517-44e9-99e8-b3cf82ea6dfe&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:40:00+00:00",
+      "author": "",
+      "external_id": "55fea6c6-6517-44e9-99e8-b3cf82ea6dfe",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "11ed4a4abffb06227b551a57",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "福興 公告本公司新任獨立董事",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3e9203b7-0fae-4d97-ab6f-95cceec29c6b&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:40:00+00:00",
+      "author": "",
+      "external_id": "3e9203b7-0fae-4d97-ab6f-95cceec29c6b",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "7b7faa75a4f03b9a0faf5242",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "福興 公告本公司115年第一次股東臨時會重要決議",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=40c2467c-c7aa-487b-9a89-a94d06576819&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:40:00+00:00",
+      "author": "",
+      "external_id": "40c2467c-c7aa-487b-9a89-a94d06576819",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "51807a7743404406c15f4f8f",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "中釉 公告本公司第一屆提名委員會委員名單",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1700fb4b-8d99-4e22-90b1-14615690fc87&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:35:00+00:00",
+      "author": "",
+      "external_id": "1700fb4b-8d99-4e22-90b1-14615690fc87",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "333307abd7db6142f54ee2ba",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "桂田文創12/30參加康和證舉辦之線上法說會",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a12f0520-bb49-427c-861e-1647e9b1ae27&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:34:00+00:00",
+      "author": "",
+      "external_id": "a12f0520-bb49-427c-861e-1647e9b1ae27",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "1090d78084ac660150b2d116",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "強生*12/30起預定買回庫藏股2,000張，區間價13.23~23.51元",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6704381c-b72b-476e-8a45-9dacceeb80b6&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:34:00+00:00",
+      "author": "",
+      "external_id": "6704381c-b72b-476e-8a45-9dacceeb80b6",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "672997f6524750e368d5b9c7",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "新潤12/30參加合庫證舉辦之線上法說會",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=78e4c215-6ad1-4852-8ef0-04e3ba810303&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:32:00+00:00",
+      "author": "",
+      "external_id": "78e4c215-6ad1-4852-8ef0-04e3ba810303",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "7f5b72bcd91e5555bd6df857",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "美國強化出口管制、消費性需求不振，1Q27 DRAM 合約價估漲幅收斂，NAND Flash 轉為下跌",
+      "url": "https://technews.tw/2026/12/29/us-export-controls-weak-demand-1q27-dram-price-gains-nand-flash-decline/",
+      "published_at": "2026-12-29T06:31:13+00:00",
+      "author": "TechNews",
+      "external_id": "https://technews.tw/?p=1672108",
+      "text": "TrendForce 最新記憶體產業研究，由於美國商務部工業安全局（BIS）公布遠端存取禁令、管制先進製程投片，亞洲地區伺服器採購動能明顯放緩。同時，全球消費性產品需求仍處低迷。DRAM 領域，原廠將擴大生產 HBM 以消化產能，但因整體 DRAM 需求增速放慢，且部分價格受長約（LTA）限制，2027 年第一季一般型 DRAM合約價格季增幅收斂至 3%~8%。NAND Flash 部分，2027 年市場將呈現供過於求格局，第一季整體合約價格季減 3%~8%。 觀察PC DRAM領域，2026年第四季PC OEM因記憶體庫存量攀升，加上終端銷售受創，大幅下修2027年出貨目標，並提高貼牌... 繼續閱讀 Image caption TrendForce 最新記憶體產業研究，由於美國商務部工業安全局（BIS）公布遠端存取禁令、管制先進製程投片，亞洲地區伺服器採購動能明顯放緩。同時，全球消費性產品需求仍處低迷。DRAM 領域，原廠將擴大生產 HBM 以消化產能，但因整體 DRAM 需求增速放慢，且部分價格受長約（LTA）限制，2027 年第一季一般型 DRAM合約價格季增幅收斂至 3%~8%。NAND Flash 部分，2027 年市場將呈現供過於求格局，第一季整體合約價格季減 3%~8%。 觀察PC DRAM領域，2026年第四季PC OEM因記憶體庫存量攀升，加上終端銷售受創，大幅下修2027年出貨目標，並提高貼牌機占比、擴大採用降規顆粒等，縮減對原廠DRAM需求。而原廠因需求下修超出預期，2027年有意轉移更多產能至伺服器應用，但考量與OEM的長期夥伴關係，議價態度轉趨軟化，預料2027年第一季PC DRAM價格小幅上漲。 伺服器DRAM部分，中系雲端服務供應商（CSP）因現金流瓶頸，2026下半年對大容量RDIMM模組的拉貨態度保守。後續美國BIS收緊出口管制，中系CSP、海外Neocloud皆大幅下調伺服器採購計畫，CSP、OEM的RDIMM採購規模連帶下修。供給面估2027年第一季原廠將調整對大中華區的供給至北美市場，或轉入自家庫存。整體伺服器DRAM價格持續上漲，部分受LTA約束。 行動DRAM方面，手機品牌陸續下修2027年生產目標，並以優先耗用既有庫存為主，市場買氣持續低迷。合約價格方面，即便終端需求不振，但受伺服器DRAM需求支撐，以及非中系手機客戶已率先完成2027年第一季議價等因素影響，智慧手機用LPDDR4X、LPDDR5X價格仍將維持上行，市場呈現價漲量縮的「有價無市」格局。 觀察繪圖DRAM市場，PC OEM因零組件庫存水位攀升，且終端需求減弱，繪圖DRAM拉貨動能轉弱。AI推論應用的需求雖維持成長，但近期NVIDIA暫停出貨、交付部分GPU至中國市場，恐將影響後續GDDR7備貨。然原廠已轉移多數產能至伺服器DRAM，對漲價尚有一定堅持，估2027年第一季伺服器DRAM價格仍將小幅上調，惟成交量能有限。 消費型DRAM領域，消費型需求自2026年第四季下旬起明顯走弱，加上美國新管制令導致伺服器展望轉趨保守，買方因預期缺貨情況逐漸改善，且手上仍有庫存，採購態度轉為被動。即便整體供應商降價意願低，但因需求疲弱疊加現貨價格壓力，估2027年第一季消費型DRAM價格將大致持平前一季。 NAND Flash僅企業級SSD價格可望保持上季水準，晶圓跌價最多 分析消費級SSD市場，終端消費需求不振的情況下，PC OEM選擇優先去化記憶體庫存，並對終端配置維持保守降規，對原廠需求量極小。從供給面看，近期部分原廠大幅調降晶圓報價，增添OEM議價空間，估2027年第一季消費級SSD合約價將轉為下跌。 企業級SSD方面，儘管北美CSP備貨動能依然強勁，但因美國BIS新規影響，2027年整體需求面臨下修。加上消費性電子客戶強烈抗拒記憶體漲價，壓力外溢至伺服器端，壓抑企業級SSD價格走勢。另一方面，原廠調整產能配置、升級製程，供應吃緊獲緩解，2027年第一季價格估持平上季。 觀察eMMC / UFS需求，智慧手機將進入年初備貨淡季， 且電視、機上盒、穿戴裝置等買氣依舊疲軟，品牌、OEM廠庫存壓力下備貨態度保守。加上低價晶圓效應擴散，迫使各原廠調整報價，eMMC / UFS合約價估轉向季減態勢。 NAND Flash晶圓部分，主要需求者模組廠受到下游通路拉貨意願低，以及自身庫存壓力夾擊，目前營運重心完全轉向降價去化庫存。買方極度保守下，部分原廠又因庫存和季業績壓力而大幅降價，2027年第一季晶圓估成為跌幅最深的NAND Flash產品。 （首圖來源：shutterstock）",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "5609a4156ecd6009abc9273d",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "粉絲靠 AI 製鬼滅之刃電影完結篇，索尼出手下架",
+      "url": "https://technews.tw/2026/12/29/fans-ai-demon-slayer-finale-sony-takedown/",
+      "published_at": "2026-12-29T06:30:51+00:00",
+      "author": "中央社",
+      "external_id": "https://technews.tw/?p=1672066",
+      "text": "網路近日出現由「鬼滅之刃」粉絲利用人工智慧（AI）工具製作的同人電影，創作者宣稱僅花約 5 天便將尚未改編成電影的漫畫最終章製作成 103 分鐘影片，引發網友討論，不過原始連結隨後遭日本索尼音樂娛樂檢舉下架。 美國娛樂週刊「綜藝」（Variety）網站報導，這部同人電影於26日發布在社群平台X，是粉絲以熱門電影與漫畫系列「鬼滅之刃」的「最終決戰篇」為構想製作的作品。這部長篇作品的最終篇章原本就是整個系列的結局，目前已推出漫畫版本，但尚未改編成電影。 這名在X平台以Ezjie為名的創作者表示，這純粹是一部非營利的粉絲動畫，是「在等待官方電影上映期間做好玩的」，耗時5天、花費價值約2,... 繼續閱讀 Image caption 網路近日出現由「鬼滅之刃」粉絲利用人工智慧（AI）工具製作的同人電影，創作者宣稱僅花約 5 天便將尚未改編成電影的漫畫最終章製作成 103 分鐘影片，引發網友討論，不過原始連結隨後遭日本索尼音樂娛樂檢舉下架。 美國娛樂週刊「綜藝」（Variety）網站報導，這部同人電影於26日發布在社群平台X，是粉絲以熱門電影與漫畫系列「鬼滅之刃」的「最終決戰篇」為構想製作的作品。這部長篇作品的最終篇章原本就是整個系列的結局，目前已推出漫畫版本，但尚未改編成電影。 這名在X平台以Ezjie為名的創作者表示，這純粹是一部非營利的粉絲動畫，是「在等待官方電影上映期間做好玩的」，耗時5天、花費價值約2,000美元（約新台幣6萬3,700元）的點數製作。 Huge respect to Koyoharu Gotouge and ufotable. This is just a non-profit fan animation bringing the manga finale to life while we wait for the official movies, and I'll be in the theater day one like everyone else. Totally get that AI isn't everyone's cup of tea, if it's not for you just scroll past, no hard feelings at all. Thanks so much to everyone who enjoyed it! — Ezjie (@Ezjie2) December 27, 2026 索尼（Sony）未立即回應置評請求。 雖然YouTube及X上的原始連結都已下架，但YouTube上仍有其他人重新上傳的版本可供觀看。 （譯者：盧映孜；首圖來源：達志影像） 延伸閱讀： 《鬼滅之刃》漫畫合法線上看！集英社推 MANGA MILLION 搶全球漫迷",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "80259d0c6bc65e23279d6c83",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "桂田文創 本公司受邀參加康和證券舉辦之線上法人說明會",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d8b01d15-bfe4-4a43-9b75-06dff9b76e7f&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:30:00+00:00",
+      "author": "",
+      "external_id": "d8b01d15-bfe4-4a43-9b75-06dff9b76e7f",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "d5a4707ea9080196cb8d5748",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "怡華 公告董事會決議通過「台南市下營區大屯寮段」（怡華好美）新建承攬工程結算（追加）案。",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0e6b4f91-da4e-4ffe-a47e-529460d24c3b&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:30:00+00:00",
+      "author": "",
+      "external_id": "0e6b4f91-da4e-4ffe-a47e-529460d24c3b",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "daffef01dc11a7d6cc358be7",
+      "source_type": "rss",
+      "source_name": "MoneyDJ 理財網",
+      "title": "怡華 公告董事會決議通過台南玉井區「天外天8期」新建承攬工程結算（追減）案。",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=48151c22-5fff-4ba3-a1fc-33f725895cca&utm_source=961816571818265796161857961818&utm_medium=RSS",
+      "published_at": "2026-12-29T06:25:00+00:00",
+      "author": "",
+      "external_id": "48151c22-5fff-4ba3-a1fc-33f725895cca",
+      "text": "內文連結",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "30264073e358344436d9a755",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "不再為便利買單，日本通膨撼動便利商店商業模式",
+      "url": "https://technews.tw/2026/12/29/no-longer-willing-to-pay-a-premium-for-convenience-japanese-inflation-shakes-up-the-convenience-store-business-model/",
+      "published_at": "2026-12-29T06:20:22+00:00",
+      "author": "黃 嬿",
+      "external_id": "https://technews.tw/?p=1672097",
+      "text": "便利商店商品雖然相對較貴，但換來的是便利與即時，如今持續上漲的生活成本，正在改變這套消費邏輯。日本便利商店來客數連續多月下滑，愈來愈多消費者轉向價格較低的超市及折扣商店。過去人們願意花錢節省時間，如今卻寧願花時間節省金錢，這股消費習慣的轉變，正撼動日本便利商店數十年來建立的商業模式。 日本過去長期處於低通膨環境，但自 2022 年以來，受到能源與原物料價格上漲、日圓貶值及進口成本增加等因素影響，食品價格持續攀升。儘管日本企業近年積極加薪，但多年累積的物價漲幅，仍讓不少家庭感受到生活壓力。當食品、水電等必要支出占據更多家庭預算，消費者也開始重新衡量日常購物的成本。 便利商店來客數連續 1... 繼續閱讀 Image caption 便利商店商品雖然相對較貴，但換來的是便利與即時，如今持續上漲的生活成本，正在改變這套消費邏輯。日本便利商店來客數連續多月下滑，愈來愈多消費者轉向價格較低的超市及折扣商店。過去人們願意花錢節省時間，如今卻寧願花時間節省金錢，這股消費習慣的轉變，正撼動日本便利商店數十年來建立的商業模式。 日本過去長期處於低通膨環境，但自 2022 年以來，受到能源與原物料價格上漲、日圓貶值及進口成本增加等因素影響，食品價格持續攀升。儘管日本企業近年積極加薪，但多年累積的物價漲幅，仍讓不少家庭感受到生活壓力。當食品、水電等必要支出占據更多家庭預算，消費者也開始重新衡量日常購物的成本。 便利商店來客數連續 17 個月下滑 日本連鎖加盟協會最新統計顯示， 2026 年 11 月，日本七大便利商店品牌既有門市來客數年減 1.4% ，已連續 17 個月下滑， 9 月更一度大減 3.8% ，創 2021 年 9 月新冠疫情期間以來最大降幅。 11 月既有門市營收仍成長 1.1% ，但平均客單價已連續 23 個月上升，顯示營收成長並非來自客流量增加。 日本便利商店價格比超市貴上許多，根據日本總務省針對 2024 年零售商品價格的分析，便利商店瓶裝茶飲平均售價比超市高出 62.5% ，部分冰淇淋高出 43.7% ，巧克力也高出 23.5% 。過去消費者願意為便利性支付額外成本，但隨著物價持續上漲，這筆「便利溢價」正成為家庭優先削減的開支。 商品原本就貴上許多，現在又加上製造商連續兩年大規模調漲物價，迫使消費習慣改變。當地媒體採訪東京一名 43 歲女性表示，寧可選擇週末開車逾 30 分鐘，前往折扣超市一次採買，也不願再光顧便利商店。 相較之下，主打低價策略的日本超市西友 (Seiyu) ， 9 月既有門市來客數逆勢成長 6.9% ，售價只有 299 日圓的豬排飯、 199 日圓的雞蛋三明治，成為吸引消費者的利器。除了大型折扣超市，藥妝店及小型超市也積極擴張，進一步侵蝕便利商店市場。 便利商店尋找新出路 除了消費者流失，便利商店還面臨人力、電力及進貨成本同步上升，降價空間有限。業者也開始尋找食品以外的收入來源，日本全家、 Lawson 計畫在門市設置夾娃娃機及扭蛋機，全家還跨足服飾市場， 2021 年推出的自有服飾品牌，銷售額每年成長逾 30% ，年度銷售額已突破 200 億日圓，雖然僅占全店銷售額約 0.6% ，但長期目標是打造千億日圓規模的服飾事業，藉此創造新的消費需求。 然而，日本便利商店產業面臨的不只是通膨，還有人口減少及市場飽和等結構性問題，全日本約 5.6 萬家便利商店，未來透過展店帶動營收成長的空間愈來愈有限。 物價跟不上薪資上漲，已讓節儉成為新一代消費習慣。對日本經濟而言，民間消費約占 GDP 一半，家庭縮減開支的影響將不再侷限於零售業，而可能成為整體經濟成長的阻力。 As prices rise, Japanese households rethink how they spend Japan's beleaguered shoppers are a worry for convenience stores and the economy (首圖來源： Unsplash )",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "8515ef6454921c87992d1d7b",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "中國 LNG 船接單激增 韓造船業最後堡壘拉警報",
+      "url": "https://finance.technews.tw/2026/12/29/south-korea-shipbuilding-industry-faces-growing-competition-from-china/",
+      "published_at": "2026-12-29T06:20:00+00:00",
+      "author": "MoneyDJ",
+      "external_id": "https://technews.tw/?p=1671999",
+      "text": "韓國造船業引以為傲的大型液化天然氣（LNG）運輸船市場，正面臨中國強力挑戰。中國造船廠去年僅接獲 3 艘訂單，今年前十個月已拿下 32 艘，超過去年全年的十倍，且直逼韓國的 44 艘。 韓媒《BusinessKorea》報導，中國造船龍頭中國船舶旗下滬東中華造船廠，截至11月手握57艘LNG運輸船訂單，若以總載氣量計算，高居全球第一。 滬東中華透露，待三號船塢完工後，每年可交付逾18艘LNG運輸船，並具備同時建造逾20艘船舶的能力。 LNG運輸船須將天然氣冷卻到攝氏零下162度變成液體儲運，造船技術門檻極高。短短八年前，韓廠幾乎壟斷全球市場，如今中國憑藉智慧製造及機器人技術，... 繼續閱讀 Image caption 韓國造船業引以為傲的大型液化天然氣（LNG）運輸船市場，正面臨中國強力挑戰。中國造船廠去年僅接獲 3 艘訂單，今年前十個月已拿下 32 艘，超過去年全年的十倍，且直逼韓國的 44 艘。 韓媒《BusinessKorea》報導，中國造船龍頭中國船舶旗下滬東中華造船廠，截至11月手握57艘LNG運輸船訂單，若以總載氣量計算，高居全球第一。 滬東中華透露，待三號船塢完工後，每年可交付逾18艘LNG運輸船，並具備同時建造逾20艘船舶的能力。 LNG運輸船須將天然氣冷卻到攝氏零下162度變成液體儲運，造船技術門檻極高。短短八年前，韓廠幾乎壟斷全球市場，如今中國憑藉智慧製造及機器人技術，提升船舶設計與焊接能力，加上報價較韓廠低約5%、交船速度更快，市占率迅速攀升。 此外，人工智慧（AI）熱潮加劇電力短缺、美國LNG供給增加，伴隨荷莫茲海峽遭封鎖，帶動LNG運輸船訂單激增，也為中國船廠創造搶單機會。 韓廠缺乏自主核心技術，也是中國得以快速追趕的原因之一。目前中韓造船廠均仰賴法商GTT授權的薄膜式液貨艙技術，每艘船須支付相當於船價約5%的權利金。韓國造船業至今累計支付約7兆韓圜（約52.4億美元）權利金。 韓國政府與民間企業曾聯手研發國產液貨艙系統KC-1，但採用該系統的兩艘船均在首航時發現缺陷，最終以失敗收場。 今年第三季，韓國三大造船廠合計營業利益突破7兆韓圜，超越去年全年。業界人士警告，面對中國步步進逼，韓廠應把握這波造船榮景，加速研發下一代核心技術，鞏固競爭優勢。 （本文由 MoneyDJ新聞 授權轉載；首圖來源： Unsplash ） 延伸閱讀： 中國猛搶 LNG 船訂單，韓廠靠技術守住過半市占",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "3b97c5648724520505b25be8",
+      "source_type": "youtube",
+      "source_name": "財經爆點",
+      "title": "台股漲904點卻回吐154點！押台積電守2,100對了，收2,140高出40元，封關剩2天你的部位抱不抱？ #Shorts",
+      "url": "https://www.youtube.com/watch?v=M2KG7_n5tzw",
+      "published_at": "2026-12-29T06:17:46+00:00",
+      "author": "財經爆點",
+      "external_id": "M2KG7_n5tzw",
+      "text": "台股漲904 點卻回吐154 點！押台積電守2100 對了，收2140 高出40 元，封關剩2 天你的部位抱不抱？ 重點：今早押注逐字「我押 ...",
+      "metadata": {
+        "query": "台股 財經",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "698db604a41edb88e1e90f6e",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "愛爾達與台灣大合作 MyVideo TV可看體育台",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686828",
+      "published_at": "2026-12-29T06:12:35+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686828",
+      "text": "台灣大哥大擴大布局OTT TV市場，旗下影音平台MyVideo今（29）日宣布，MyVideo TV即日起新增愛爾達電視5個頻道，並獨家上架緯來電視網首個專為OTT平台打...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "7a802fc1a8809b3f4603bb78",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "台灣首輛國產氫能巴士亮相 台塑新智能電池助攻",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686833",
+      "published_at": "2026-12-29T06:11:25+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686833",
+      "text": "繼國產電池成功導入電動巴士後，台塑新智能進一步跨足氫電混合動力運具應用，台灣首輛國產市區型氫能巴士及首輛城際型氫能巴士原型車均搭載台塑新智能國產鋰鐵電池；台塑新智能董事長...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "5bf97931e443903ba6669c3a",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "中國加緊布局軍用機器人，引起美國專家警惕",
+      "url": "https://technews.tw/2026/12/29/china-military-robots-deployment-us-experts-alarm/",
+      "published_at": "2026-12-29T06:10:38+00:00",
+      "author": "中央社",
+      "external_id": "https://technews.tw/?p=1672061",
+      "text": "今年夏天，中國國家電視台播出中國軍隊演練兩棲突擊登陸的畫面。一士兵冒著機槍火力衝上海灘，伸手從口袋裡掏出遙控器。一台背負火箭發射器的四足機器人爬上沙堤，瞄準目標後開火。 《華爾街日報》中文網報導，中國的工業機器人處於世界領先水準。中國企業去年安裝35.4萬台工業機器人，超過其他所有國家安裝量的總和。如今，中國政府正利用這專長打造軍用機器人，布局之廣令人吃驚。眼下，中國領導人習近平正力圖將中國人民解放軍打造成一支可與美軍比肩的作戰力量。 中國軍方正在多個領域測試軍用機器人，涵蓋水下、地面部隊與太空。本月，國有控股軍工巨頭北方工業（Norinco）在中國珠海航展展示一款人型機器人士兵，... 繼續閱讀 Image caption 今年夏天，中國國家電視台播出中國軍隊演練兩棲突擊登陸的畫面。一士兵冒著機槍火力衝上海灘，伸手從口袋裡掏出遙控器。一台背負火箭發射器的四足機器人爬上沙堤，瞄準目標後開火。 《華爾街日報》中文網報導，中國的工業機器人處於世界領先水準。中國企業去年安裝35.4萬台工業機器人，超過其他所有國家安裝量的總和。如今，中國政府正利用這專長打造軍用機器人，布局之廣令人吃驚。眼下，中國領導人習近平正力圖將中國人民解放軍打造成一支可與美軍比肩的作戰力量。 中國軍方正在多個領域測試軍用機器人，涵蓋水下、地面部隊與太空。本月，國有控股軍工巨頭北方工業（Norinco）在中國珠海航展展示一款人型機器人士兵，表示這款機器人最終能執行巡邏等任務，但沒有公開研發時程表。 中國防務承包商已在素有「中國矽谷」之稱的杭州設立實驗室，以對接機器人領域的頂尖人才。同時，這些企業還與民企聯手，攻克低延遲影片等棘手的技術難題。 「顯然，先進機器人技術確實是AI軍備競賽的下一條戰線」，美國機器人製造商Boston Dynamics負責政策與政府關係的副總裁舒爾曼（Brendan Schulman）本月稍早於國會聽證會時說。 另一方面，中國的機器人願景距離實現尚需時日。要讓機器人發揮更佳性能，底層人工智慧（AI）技術仍需改進，此外，未來負責管理這些機器人的中國士兵也缺乏戰場部署機器人的經驗。不過，中國政府正從俄烏戰爭汲取經驗，探索目前可落地的應用。這包括試驗用機器人運送傷員、承擔後勤任務和執行偵察任務。 喬治城大學（Georgetown University）安全與新興技術中心（Center for Security and Emerging Technology）研究員布雷斯尼克（Sam Bresnick）分析2千多份中國軍用機器人相關採購紀錄。他表示，中國探索的應用範圍之廣令他感到震撼。11月報告顯示，這些應用從配備機械臂、可抓取並摧毀水下目標的海上機器人，到在核污染區域搜尋生命跡象的陸基系統，不一而足。 布雷斯尼克說，美國若與中國開戰，將「工業產能方面處於很大劣勢」。他說：「烏克蘭和俄羅斯每月要消耗的無人機和機器人系統數量達數萬，甚至可能數十萬。而在全世界所有國家，最有底氣打這種戰爭的當然是中國。」 與此同時，美國政府稱，中國正在太空部署機器人武器。如2022年中國配備機械臂的實踐21號（Shijian-21）衛星將一顆失效衛星拖入新軌道。這次操作引發五角大樓警覺。五角大樓稱，中國可能衝突時利用同樣的機器人技術，干擾美國間諜衛星和通信衛星的運行。 保衛民主基金會（Foundation for Defense of Democracies）高級研究員辛格頓（Craig Singleton）表示，綜合來看，美國面臨的風險之一是，中國軍用機器人領域的進展，可能促使中國政府評估包括台海衝突等潛在衝突時作出更冒險的權衡。 中國軍用機器人的部署仍面臨重重障礙。包括士兵在同時操控多個無人系統時，難以應對信號干擾；機器人電池續航有限；影片連接不暢也可能影響任務執行。儘管中國軍方目前為止設法獲得高性能輝達（Nvidia）晶片支持其機器人部署，但美國國會議員近日已通過新措施，將進一步限制晶片流入中國，今後可能會拖慢中國政府的相關進程。 防務分析人士稱，美國需要採取更多措施應對中國取得的進展，投資提升自身能力的同時，延緩中國的推進步伐。 美國企業研究所（American Enterprise Institute）高級研究員、曾在美國國防部從事中國事務工作的卜大年（Dan Blumenthal）表示，總體而言，五角大樓需要加速行動，才能跟上中國的野心。他說：「我認為美國落後了。」 （首圖來源：shutterstock） 延伸閱讀： 中國管制人型、帶腿機器人出口，強化科技戰略布局 馬斯克稱人類已進入奇點，預言 10~15 年內出現數十億台機器人 機器人出口管制美中互別苗頭，台廠攻非紅供應鏈商機 AI 陪伴裝置愈來愈多，夏普再推萬元級機器人 衛報：中國展出新式無人機、機器兵，縮小與美差距",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "a0edd28383aec6de9dd531fb",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "因應 HNDL 攻擊威脅！安瑞科技攜手安誠資訊對接金管會 PQC 遷移指引",
+      "url": "https://infosecu.technews.tw/2026/12/29/harvest-now/",
+      "published_at": "2026-12-29T06:07:33+00:00",
+      "author": "姚 惠茹",
+      "external_id": "https://technews.tw/?p=1671986",
+      "text": "面對量子運算進展對現行非對稱式加密體系構成的潛在威脅，安瑞科技（Array Networks）今日宣布與安誠資訊（CeQureX）啟動全球策略合作，雙方將整合安瑞既有的應用交付控制器（ADC）及遠端存取設備，導入安誠自研的後量子密碼（Post-Quantum Cryptography, PQC）核心演算法。 資安產業界當前最關注的量子風險在於「先竊取、後解密」（Harvest Now, Decrypt Later, HNDL）攻擊模式，攻擊者現階段即可攔截並儲存企業的加密流量，待量子電腦算力足以破解 RSA 或 ECC 等現行公鑰密碼系統後，再回溯解密高價值資料，現行加密防護已面臨跨年度... 繼續閱讀 Image caption 面對量子運算進展對現行非對稱式加密體系構成的潛在威脅， 安瑞 科技（Array Networks）今日宣布與安誠資訊（CeQureX）啟動全球策略合作，雙方將整合安瑞既有的應用交付控制器（ADC）及遠端存取設備，導入安誠自研的後量子密碼（Post-Quantum Cryptography, PQC）核心演算法。 資安產業界當前最關注的量子風險在於「先竊取、後解密」（Harvest Now, Decrypt Later, HNDL）攻擊模式，攻擊者現階段即可攔截並儲存企業的加密流量，待量子電腦算力足以破解 RSA 或 ECC 等現行公鑰密碼系統後，再回溯解密高價值資料，現行加密防護已面臨跨年度的暴露風險。 對此，金管會今年 6 月發布《金融業後量子密碼遷移參考指引》，明確將「密碼盤點」、「風險排序」與「測試切換」列為關鍵整備工作，期望協助企業釐清內部系統的加密組態，產出可稽核的資產清冊（Cryptographic Inventory），並依風險權重規劃分階段替換時程。 2027 年第一季將部署密碼資產盤點與風險評估平台「Array Qscope（AQS）」，以及混合加密（Hybrid Encryption），針對系統架構高度異質化的金融業，如網銀、行動銀行及員工遠端存取等分散式環境，依據資料敏感度與保密期限（Shelf Life）排序風險，擬定低衝擊的漸進式遷移藍圖。 企業推動 PQC 遷移的最大阻力，往往來自於舊有硬體設備替換成本與服務相容性風險。安瑞科技董事長連建欽指出，降低導入門檻的關鍵在於維持既有投資效益與系統穩定度，而雙軌設計能讓系統即便在過渡期面臨演算法標準調整或未知弱點，還是仍能維持高度的系統韌性與密碼敏捷性。 （首圖來源：安瑞科技） 延伸閱讀： ABF 載板供需缺口恐擴至 25%！法人點名台系 CCL 三雄產能搶先開出 AI 駭客、量子威脅雙重夾擊！台股四大類 20 檔資安 PQC 概念股一次看 馬斯克揭 SpaceX 自研 C/C++ 架構！3.6 兆參數模型訓練從半年縮至 20 天",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "39fc209caf80020517701a7f",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "傳明年先進製程漲價，台積電：與客戶合作提供價值",
+      "url": "https://technews.tw/2026/12/29/tsmc-advanced-process-price-hike-rumors-response/",
+      "published_at": "2026-12-29T06:00:24+00:00",
+      "author": "中央社",
+      "external_id": "https://technews.tw/?p=1672059",
+      "text": "晶圓代工廠台積電再傳明年將調漲先進製程價格，台積電表示，不評論價格問題，會持續與客戶緊密合作，提供價值。 IC設計廠第4季以來陸續透露，已接獲台積電和聯電等晶圓代工廠通知明年將調漲代工價格。因應成本升高，IC設計廠也醞釀調漲產品售價，以維持毛利率穩定。 市場近期再傳，人工智慧（AI）帶動半導體先進製程需求強勁，台積電先進製程供不應求，預計明年調漲價格，漲幅約5%至10%，依客戶採用製程與下單量不同。 台積電今天對此指出，不評論價格問題，定價策略始終以策略導向，而非以機會導向，並且會持續與客戶緊密合作，以提供價值。 （作者：張建中；首圖來源：shutterstock）... 繼續閱讀 Image caption 晶圓代工廠 台積電 再傳明年將調漲先進製程價格，台積電表示，不評論價格問題，會持續與客戶緊密合作，提供價值。 IC設計廠第4季以來陸續透露，已接獲台積電和聯電等晶圓代工廠通知明年將調漲代工價格。因應成本升高，IC設計廠也醞釀調漲產品售價，以維持毛利率穩定。 市場近期再傳，人工智慧（AI）帶動半導體先進製程需求強勁，台積電先進製程供不應求，預計明年調漲價格，漲幅約5%至10%，依客戶採用製程與下單量不同。 台積電今天對此指出，不評論價格問題，定價策略始終以策略導向，而非以機會導向，並且會持續與客戶緊密合作，以提供價值。 （作者：張建中；首圖來源：shutterstock）",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "8317ba5dbb8cdde53fd6bfa1",
+      "source_type": "youtube",
+      "source_name": "三立財經iNEWS",
+      "title": "台股盤中重挫800點又翻紅！國安基金護盤、外資提前卡位？封關行情面臨4大變數　專家揭元旦後反攻契機！｜關我什麼事｜三立財經iNEWS",
+      "url": "https://www.youtube.com/watch?v=6-S4bYbXBOY",
+      "published_at": "2026-12-29T06:00:06+00:00",
+      "author": "三立財經iNEWS",
+      "external_id": "6-S4bYbXBOY",
+      "text": "掌握世界脈動、理財大小事，一起變聰明變有錢  ✨ 好康連結通通幫你整理好囉       三立財經iNEWS｜24小時財經 ...",
+      "metadata": {
+        "query": "台股 財經",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "d6124723c94a6a62dbdaf6cd",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "挑戰ChatGPT大翻車！南韓免費「國產AI」連9.11和9.9哪個數字比較大都答錯",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686807",
+      "published_at": "2026-12-29T05:57:51+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686807",
+      "text": "南韓政府主打「免費使用、挑戰外國巨頭」的國產人工智慧（AI）服務，近期正式上線卻頻頻出包，甚至連小學生都會的基礎數學題都算錯。這套被寄予厚望的「國家隊AI」引發南韓網友熱...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "8e1919c52b095b9d0833e062",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "量子電腦威脅 5G 加密安全，3GPP 建議導入 PQC",
+      "url": "https://technews.tw/2026/12/29/5g-3gpp-pqc/",
+      "published_at": "2026-12-29T05:53:05+00:00",
+      "author": "邱 倢芯",
+      "external_id": "https://technews.tw/?p=1672067",
+      "text": "隨著量子運算技術發展，既有加密機制面臨的安全風險逐漸受到重視，如今也延伸至行動通訊網路。國際行動通訊標準組織 3GPP 建議，針對 5G 用戶身分識別保護機制制定後量子密碼學（PQC）相關標準，韓國電信業者也已著手評估將 PQC 導入行動網路接取階段，以因應未來量子電腦可能帶來的資安威脅。 據韓國《電子新聞》報導，3GPP 近期在更新的技術報告中，建議針對 5G 訂閱隱蔽識別碼（SUCI）制定 PQC 標準，至少納入一種獨立使用 PQC 的方案，以及一種結合傳統密碼學與 PQC 演算法的混合式方案。 SUCI 是 5G 網路用於保護用戶身分識別資訊的安全機制。相較於 LTE 及部分 5... 繼續閱讀 Image caption 隨著量子運算技術發展，既有加密機制面臨的安全風險逐漸受到重視，如今也延伸至行動通訊網路。國際行動通訊標準組織 3GPP 建議，針對 5G 用戶身分識別保護機制制定後量子密碼學（PQC）相關 標準 ，韓國電信業者也已著手評估將 PQC 導入行動網路接取階段，以因應未來量子電腦可能帶來的資安威脅。 據韓國《電子新聞》報導，3GPP 近期在更新的技術報告中，建議針對 5G 訂閱隱蔽識別碼（SUCI）制定 PQC 標準，至少納入一種獨立使用 PQC 的方案，以及一種結合傳統密碼學與 PQC 演算法的混合式方案。 SUCI 是 5G 網路用於保護用戶身分識別資訊的安全機制。相較於 LTE 及部分 5G 非獨立組網（NSA）環境下，國際行動用戶識別碼（IMSI）可能以明文形式傳輸，5G 可透過電信業者的公開金鑰隱蔽用戶識別資訊，降低用戶身分資訊在無線傳輸過程中遭攔截與辨識的風險。 然而，目前 SUCI 所採用的橢圓曲線整合加密方案（ECIES），仍建立在傳統公開金鑰密碼學基礎上。一旦未來出現具備足夠運算能力的量子電腦，現有加密機制便可能受到威脅。 透過混合式 PQC 方案，行動通訊系統可同時運用傳統加密技術與抗量子攻擊的密碼演算法，在其中一種機制遭破解的情況下，仍有機會維持安全性。 隨著韓國三大電信業者陸續推動 5G 獨立組網（SA）服務，目前也開始評估如何進一步透過 PQC 強化行動裝置接入網路時的安全性。 其中，SK Telecom 先前已與資安業者 Thales 合作，透過支援 PQC 的 SIM 卡，在 5G SA 測試網路中完成用戶身分識別資訊的加密及解密驗證，並評估採用結合傳統橢圓曲線密碼學與 PQC 的混合式方案。 LG Uplus 則已完成從用戶身分識別至認證階段的 PQC 技術驗證，除了在 SUCI 採用混合式方案，也在認證階段導入隨連線改變的動態金鑰機制，以降低固定金鑰外洩可能帶來的 SIM 卡遭複製風險。至於 KT，目前則持續關注相關技術發展，尚未進行具體驗證。 不過，PQC 導入行動通訊網路仍面臨技術挑戰，其中之一便是加密資訊的資料量增加。據 3GPP 估計，採用混合式 PQC 方案後，SUCI 資料長度可能增加約 1,000 至 1,500 位元組，而 LG Uplus 在驗證過程中也發現，SUCI 核心部分的資料量增加約 26 倍。 由於行動通訊網路的無線傳輸資源有限，加密資訊的資料量增加，可能進一步造成網路接取延遲及網路負載上升。因此，電信業者除了必須考量既有設備、SIM 卡及網路基礎設施的相容性，也須在加密安全性與通訊效率之間取得平衡。 隨著全球電信業者陸續推動 5G SA 商用，以及下一世代 6G 通訊標準的制定，如何讓現有行動通訊網路平順過渡至抗量子加密架構，將成為電信產業另一項重要課題。 5G 식별암호도 양자컴에 취약 … 이통사 , 접속구간에 PQC 도입 검토 （首圖來源：shutterstock）",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "ad4a00979dad0953bb2f15bc",
+      "source_type": "youtube",
+      "source_name": "陳定",
+      "title": "99% 只盯著台積電！美國擴廠第一批收美金的供應鏈六關一次看",
+      "url": "https://www.youtube.com/watch?v=ipvXtt72qQM",
+      "published_at": "2026-12-29T05:50:58+00:00",
+      "author": "陳定",
+      "external_id": "ipvXtt72qQM",
+      "text": "台積電在美國擴廠，市場焦點往往只放在晶圓廠本身，但整座廠能不能開工、能不能量產，背後其實卡著好幾道關鍵關卡。這支影片 ...",
+      "metadata": {
+        "query": "美股 台股 供應鏈",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "dbce0026ac9f61bb600594d5",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "IonQ 雀屏中選、將納入標普中型股 400 指數 盤後嗨",
+      "url": "https://finance.technews.tw/2026/12/29/ionq-to-join-the-sp-midcap-400-index/",
+      "published_at": "2026-12-29T05:50:46+00:00",
+      "author": "MoneyDJ",
+      "external_id": "https://technews.tw/?p=1672049",
+      "text": "標普道瓊指數公司（S&P Dow Jones Indices）宣布最新成分股調整名單，美國量子運算軟硬體商 IonQ 將於 2027 年 1 月 4 日美股開盤前納入標普中型股 400 指數（S&P MidCap 400），消息帶動公司盤後股價跳高。隨著追蹤該指數的被動式基金及 ETF 必須買進 IonQ 股票，指數調整生效日前後可望迎來買盤。 Barron's、Stocktwits報導，根據標普道瓊指數公司28日盤後發布的公告，IonQ將取代金融服務公司Equitable Holdings，並歸入資訊科技類股。 IonQ 28日在正常交易時段下挫4.67%、收29... 繼續閱讀 Image caption 標普道瓊指數公司（S&P Dow Jones Indices）宣布最新成分股調整名單，美國量子運算軟硬體商 IonQ 將於 2027 年 1 月 4 日美股開盤前納入標普中型股 400 指數（S&P MidCap 400），消息帶動公司盤後股價跳高。隨著追蹤該指數的被動式基金及 ETF 必須買進 IonQ 股票，指數調整生效日前後可望迎來買盤。 Barron's、Stocktwits報導，根據標普道瓊指數公司28日盤後發布的 公告 ，IonQ將取代金融服務公司Equitable Holdings，並歸入資訊科技類股。 IonQ 28日在正常交易時段下挫4.67%、收29.57美元；盤後跳漲，至截稿前勁揚5.75%、報31.27美元。 納入標普旗下主要指數通常被市場視為股價利多，因為追蹤相關指數的被動式基金及ETF必須調整投資組合，以符合最新成分股配置，所產生的買盤需求有機會在指數調整生效日前後推升股價。 此次指數調整的另一焦點，是電子製造服務大廠偉創力（Flex）分拆的Axiom Solutions International。這家AI資料中心電力及散熱設備供應商，將於明年1月4日首日在那斯達克正式掛牌交易時納入標準普爾500指數，取代車用電氣、電子和安全技術解決方案供應商Aptiv。 偉創力表示，分拆將讓兩家公司各自制定成長及投資策略，並計畫在分拆後保留Axiom的12%股權。不過，Axiom客戶集中度偏高，前兩大客戶占最近一個會計年度營收近三分之二，若任一客戶削減訂單或更換供應商，公司將面臨風險。 （本文由 MoneyDJ新聞 授權轉載；首圖來源： IonQ ） 延伸閱讀： 市況震盪 專家仍估 2027 股市續漲勝率高 七巨頭光環褪去，華爾街 2027 年看好「AI 超大規模雲端業者」",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "5a06fe34920298516ee471e1",
+      "source_type": "youtube",
+      "source_name": "AI 每日短評",
+      "title": "台股早盤殺聲隆隆！ 到底哪幾檔股票重挫跌停？ #台股 #財經 #Shorts",
+      "url": "https://www.youtube.com/watch?v=knfjdIHj22k",
+      "published_at": "2026-12-29T05:43:43+00:00",
+      "author": "AI 每日短評",
+      "external_id": "knfjdIHj22k",
+      "text": "2026-12-29 財經重點短評（AI 每日短評· 財經單元） 盤面逆勢下殺，快來看看發生什麼事！ 本集公開資料與焦點來源： • [Yahoo ...",
+      "metadata": {
+        "query": "台股 財經",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "1f7a33e182c3e2d08a27a6a7",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "記憶體漲到連二手貨都有人偷，韓企業頻傳零件竊案",
+      "url": "https://finance.technews.tw/2026/12/29/used-memory/",
+      "published_at": "2026-12-29T05:42:55+00:00",
+      "author": "邱 倢芯",
+      "external_id": "https://technews.tw/?p=1672055",
+      "text": "全球記憶體市場近期出現兩極化的景象，一方面，部分 PC、伺服器製造商及記憶體模組廠已開始拋售先前購入的記憶體庫存；另一方面，零組件價格飆漲卻讓二手電腦零組件身價水漲船高，甚至成為竊盜目標。據韓媒報導，韓國部分企業的辦公室及工廠陸續傳出記憶體、SSD 及 GPU 遭竊或遭企圖竊取事件，就連原本使用價值不高的舊零組件也有人覬覦。 據《朝鮮 Biz》報導，韓國一家電池製造商近期發現，工廠內與生產機具連接的電腦設備突然無法正常運作，經檢查才發現其中的企業級 SSD 不翼而飛。由於設備前一天仍可正常運作，該公司懷疑零組件遭人竊取，目前正調閱廠區監視器畫面進行調查。 另一家資通訊（ICT）企業今年... 繼續閱讀 Image caption 全球記憶體市場近期出現兩極化的景象，一方面，部分 PC、伺服器製造商及記憶體模組廠已開始拋售先前購入的記憶體庫存；另一方面，零組件價格飆漲卻讓二手電腦零組件身價水漲船高，甚至成為竊盜目標。據韓媒報導，韓國部分企業的辦公室及工廠陸續傳出記憶體、SSD 及 GPU 遭竊或遭企圖竊取事件，就連原本使用價值不高的舊零組件也有人覬覦。 據《朝鮮 Biz》報導，韓國一家電池製造商近期發現，工廠內與生產機具連接的電腦設備突然無法正常運作，經檢查才發現其中的企業級 SSD 不翼而飛。由於設備前一天仍可正常運作，該公司懷疑零組件遭人竊取，目前正調閱廠區監視器畫面進行調查。 另一家資通訊（ICT）企業今年也曾發生員工試圖將存放於倉庫的 GPU 私自攜出公司，最終遭安全系統發現，該名員工也因此受到重懲。值得注意的是，該 GPU 已購入多年，對公司而言使用價值並不高。 這一類的事件就連記憶體大廠 SK 海力士也曾發生類似事件，一名協力廠商員工竊取價值約 1.7 億韓圜的記憶體產品，一審遭判處有期徒刑 1 年 6 個月。事件發生後，SK 海力士也導入臉部辨識技術，強化廠區出入管理。 這類事件背後，反映的是記憶體價格飆漲帶動二手零組件交易價值上升的現象。據韓媒調查，三星電子及 SK 海力士的 DDR5-5600 16GB 記憶體產品，目前在南韓售價約為 35 萬至 39 萬韓圜，相較兩年前的 5 萬至 8 萬韓圜，已呈現數倍成長。 二手市場同樣出現明顯漲勢，據南韓二手交易平台 Joonggonara 統計，近期 DDR4 及 DDR5 16GB 記憶體平均交易價格達 30.25 萬韓圜，較兩年前上漲 72.7%；SSD 平均交易價格上漲 64.6%，達 21.72 萬韓圜；顯示卡平均交易價格也上漲 42%，達 39 萬韓圜。 有南韓二手電腦設備收購業者指出，近期隨著記憶體價格上漲，詢問出售二手零組件的人數有所增加，但業者難以確認這些產品的實際來源。 有趣的是，早先就曾報導，受到終端需求轉弱及庫存去化壓力影響，部分原先積極搶購記憶體的 PC、伺服器業者，如今反而成了記憶體賣家。近期 DRAM 顆粒現貨報價也出現走跌情形，但這並不代表零售通路及二手市場的價格已同步回落。 對企業而言，零組件失竊造成的損失不僅是設備價值本身，若遭竊的是仍在使用中的零組件，還可能造成生產中斷；若 SSD 等儲存裝置留有企業內部資料或技術資訊，更可能衍生機密資料外洩風險。 隨著 AI 需求持續改變記憶體市場的供需結構，過去企業可能不甚重視的閒置設備、備用零組件，甚至是準備淘汰的電腦設備，如今都可能具有相當的轉售價值，也讓企業重新面臨實體資產管理及資訊安全上的挑戰。 반도체값 4 배 뛰자 사무실 · 공장서 ‘ 슬쩍 ’... 메모리 ·SSD·GPU 도난 잇따라 （首圖來源： pixabay ） 延伸閱讀： 記憶體不是不夠用嗎？PC、伺服器業者開始拋售庫存",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "1d7809377f8e415dc7896bc9",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "台股一路向北衝！矽晶圓、ABF載板狂飆 指數收漲904點",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686446",
+      "published_at": "2026-12-29T05:42:47+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686446",
+      "text": "〔財經頻道／綜合報導〕美國打古巴局勢震盪，美股週一4大指數僅費半收紅，而台股週二在台積電、中美晶、聯電、台光電、環球晶、欣興、南電等電子股開盤上漲，指數開盤漲359.99點開出，以38230.3...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "b5e73a65cb7cccd13b5cb8a0",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "中研院估今年GDP成長13.62％、明年7.16％ 國內智庫最樂觀",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686779",
+      "published_at": "2026-12-29T05:38:17+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686779",
+      "text": "中研院今（29）日舉辦2027年台灣經濟情勢總展望記者會，以「潮勢猶強，且觀其瀾」定調明年經濟情勢，大幅上修今年經濟成長率至13.62%，是目前國內主要機構最高預測，較今...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "6fe400a25d27cc1ba20b9938",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "韓股經歷前所未見起伏 彭博：成AI警世故事",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686471",
+      "published_at": "2026-12-29T05:35:56+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686471",
+      "text": "〔財經頻道／綜合報導〕2026年，南韓股市經歷了前所未有的繁榮和蕭條週期，市場動盪預示著未來一年仍將充滿挑戰。 《彭博》報導，南韓綜合股價指數（KOSPI）在6月達到高峰時漲幅超過1倍，表現...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "a84cd0fb7406425cb9c8556a",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "存款不到50萬要付帳管費！渣打新制引爆小資族怒火 銀行急說明",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686665",
+      "published_at": "2026-12-29T05:35:51+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686665",
+      "text": "〔財經頻道／綜合報導〕渣打銀行近期公告將修訂《開戶總約定書》，未來存款沒滿50萬元，就要繳每月最低100元的帳戶管理費，消息傳出後引發反彈。渣打緊急發出聲明，針對2027年2月15日生效之金融服...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "e8c21be59849e703cda8fc5c",
+      "source_type": "youtube",
+      "source_name": "宏爺講股",
+      "title": "股市風向變了？反彈騙上車？美國逆差破紀錄！外資砍完竟悄悄回頭，台股迎關鍵變盤？融資狂洗近兩千億！債市響警鐘，慎防財報假象？美股、台積電、鴻海、美光、特斯拉、微軟、財經趨勢 12/29/26【宏爺講股】",
+      "url": "https://www.youtube.com/watch?v=EqbuKUt2vko",
+      "published_at": "2026-12-29T05:30:19+00:00",
+      "author": "宏爺講股",
+      "external_id": "EqbuKUt2vko",
+      "text": "歡迎加入宏爺講股學員頻道https://www.youtube.com/@宏爺講股/join 學員專屬超精華 ...",
+      "metadata": {
+        "query": "台股 財經",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "44397251db813ee4877d760d",
+      "source_type": "youtube",
+      "source_name": "一隻無尾熊",
+      "title": "台股盤中狂飆千點！見底了嗎？ #Shorts",
+      "url": "https://www.youtube.com/watch?v=kAWRJkQB8iY",
+      "published_at": "2026-12-29T05:27:18+00:00",
+      "author": "一隻無尾熊",
+      "external_id": "kAWRJkQB8iY",
+      "text": "2026/12/29 台股盤中一度大漲1058 點、最高38928 點；截至上午11:33，加權指數上漲909 點至38780 點，漲幅2.4%，櫃買指數 ...",
+      "metadata": {
+        "query": "台股 財經",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "9f3db544e98b7037d7bcc2d7",
+      "source_type": "youtube",
+      "source_name": "東森財經台-財富達給厚",
+      "title": "🔴愛的股勵直播中／無懼古巴之戰 台股拚封關上4萬? 載板.CPO.矽晶圓 跌深反彈有救? feat.蔡侑達、周佳和 2026.12.29｜財富達給厚",
+      "url": "https://www.youtube.com/watch?v=Q7ua12NehbY",
+      "published_at": "2026-12-29T05:24:01+00:00",
+      "author": "東森財經台-財富達給厚",
+      "external_id": "Q7ua12NehbY",
+      "text": "無懼古巴之戰台股拚封關上4萬? 載板.CPO.矽晶圓跌深反彈有救了? 本波最強:中華資安.瑞祺電通.中磊.浩鼎本集來賓：周佳和分析師# ...",
+      "metadata": {
+        "query": "台股 財經",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "56ef37bda3e7ff4ee93dab24",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "月領4.2萬卻天天顧孫！妻子1句話 70歲翁醒悟「不幹了」",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686416",
+      "published_at": "2026-12-29T05:23:37+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686416",
+      "text": "〔財經頻道／綜合報導〕「我為什麼要退休？」日本1名70歲男子，65歲退休後每月領取20萬日圓（約新台幣4.2萬元）退休金，原本以為能和妻子享受悠閒的退休生活，沒想到卻因為女兒請託，連續兩年每週一...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "31994eeb30d690408cfcbe83",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "中小微企業扛8成就業機會 經部盼AI紅利外溢帶動升級",
+      "url": "https://www.cna.com.tw/news/afe/202612290116.aspx",
+      "published_at": "2026-12-29T05:22:38+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290116",
+      "text": "（中央社記者梁家柔台北29日電）經濟部今天發布「2026中小企業白皮書」，調查顯示，2025年中小微企業家數為173.9萬家、就業人數達922.4萬人，占全體企業家數98.85%，提供全台近8成就業機會，展現中小微企業支撐經濟發展的關鍵角色。經濟部次長何晉滄表示，未來希望人工智慧（AI）浪潮產生的紅利，能夠外溢至中小微企業與傳統產業，並帶動轉型升級，跨足至高科技產業。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "e7bfd8ea834ca290e8b8734f",
+      "source_type": "youtube",
+      "source_name": "Yes財經",
+      "title": "2027年新年禮物 #黃明松 #shorts #台股",
+      "url": "https://www.youtube.com/watch?v=PC9y_DzTLh8",
+      "published_at": "2026-12-29T05:16:41+00:00",
+      "author": "Yes財經",
+      "external_id": "PC9y_DzTLh8",
+      "text": "看更多精采節目：https://reurl.cc/QVGVyb.",
+      "metadata": {
+        "query": "台股 財經",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "affb1146b0a93bcf610a2544",
+      "source_type": "youtube",
+      "source_name": "Yes財經",
+      "title": "2027年新年禮物 #黃勇文 #shorts #台股",
+      "url": "https://www.youtube.com/watch?v=unuFY2T19Sg",
+      "published_at": "2026-12-29T05:16:38+00:00",
+      "author": "Yes財經",
+      "external_id": "unuFY2T19Sg",
+      "text": "看更多精采節目：https://reurl.cc/jmYVbn.",
+      "metadata": {
+        "query": "台股 財經",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "de45fc68e5086e8777d6c5ab",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "重力可能「推」而非「拉」，新思想理論：量子疊加態或讓重力展現意外行為",
+      "url": "https://technews.tw/2026/12/29/quantum-gravity-quantum-superposition/",
+      "published_at": "2026-12-29T05:13:22+00:00",
+      "author": "Emma stein",
+      "external_id": "https://technews.tw/?p=1672036",
+      "text": "人類對重力最根深蒂固的直覺，就是物體之間隔空互相拉扯的無形拉力，物體質量愈大，拉力愈強，但最近一項新思想理論提出在特定量子條件下，重力可能出現「推」的反效應。 根據牛頓力學與廣義相對論，重力被視為任何有質量物體/粒子之間必然存在的相互吸引力，但巴西米納斯吉拉斯聯邦大學、英國牛津大學團隊提出，若一個粒子處於量子疊加狀態（被明確測量前可同時存在於 2 個不同位置），那麼每個位置都會產生自己的重力場，極少數情況下（約萬分之一機率）2 個重力場可能相互干涉，導致另一個粒子感受到「推斥」力量而非吸引。 這項研究重點不在於發現反重力，而是提供一個檢驗重力量子理論的方案，探討重力究竟是否具量子性... 繼續閱讀 Image caption 人類對重力最根深蒂固的直覺，就是物體之間隔空互相拉扯的無形拉力，物體質量愈大，拉力愈強，但最近一項新思想理論提出在特定量子條件下，重力可能出現「推」的反效應。 根據牛頓力學與廣義相對論，重力被視為任何有質量物體/粒子之間必然存在的相互吸引力，但巴西米納斯吉拉斯聯邦大學、英國牛津大學團隊提出，若一個粒子處於量子疊加狀態（被明確測量前可同時存在於 2 個不同位置），那麼每個位置都會產生自己的重力場，極少數情況下（約萬分之一機率）2 個重力場可能相互干涉，導致另一個粒子感受到「推斥」力量而非吸引。 這項研究重點不在於發現反重力，而是提供一個檢驗重力量子理論的方案，探討重力究竟是否具量子性質。 目前物理學最大未解問題之一，就是如何把描述微觀世界的量子力學，與描述宏觀世界的廣義相對論合為大一統理論，廣義相對論將重力描述為時空本身的彎曲，量子力學則把相互作用描述為粒子交換，且充滿疊加、糾纏等怪異現象。 重力若要量子化，就需要一種稱為「引力子」（graviton）的假想基本粒子負責傳遞重力，但重力子至今仍未知是否真正存在，且理論上會遇到嚴重數學困境（不可重整化），這是為什麼至今仍未有公認的量子重力（quantum gravity）融貫理論。 若能證實重力本身可處於量子疊加狀態，就等於為重力量子化提供直接證據，比主流弦論、迴圈量子重力等理論更接近可被實驗檢驗階段。 不過研究人員也強調這種 2 個微觀粒子的重力效應極微弱，目前只是提出理論藍圖，實驗觀測極困難，而一個理論預測無論多麼優雅，都必須經過實驗嚴格檢驗才能確立，團隊希望能進一步激發實驗物理學家設計可行觀測技術的想法。 新 論文 發表在《Physical Review A》期刊。 A New Study Suggests Gravity Could Somehow Be Flipped in The Quantum Realm Repulsive gravitational force as a witness of the quantum nature of gravity （首圖來源： pixabay ）",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "a9968af4aa1d48bdea99dca2",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "大股東遭告發涉內線交易 長榮鋼：資訊早已公開",
+      "url": "https://www.cna.com.tw/news/afe/202612290106.aspx",
+      "published_at": "2026-12-29T04:59:17+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290106",
+      "text": "（中央社記者何秀玲台北29日電）長榮集團張家兄弟爭產風波延燒，針對長榮鋼大股東張國華、楊美珍夫婦遭告發涉嫌內線交易，長榮鋼發出重大訊息澄清，2023年第2季獲利大增，主要來自認列長榮海運現金股利約新台幣10.7億元，相關資訊早已公開，否認預先向股東洩漏財報資訊。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "bc68ef481593b7c80d7403ba",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "台積電美國廠買設備恐要北京點頭！美國卡中國晶片 4大極端情境曝光",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686693",
+      "published_at": "2026-12-29T04:57:07+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686693",
+      "text": "〔財經頻道／綜合報導〕美國總統川普對AI晶片出口管制態度出現轉變，宣布不簽署《出口管制現代化法案》，讓法案自動生效，外媒分析指出，美國試圖限制中國取得先進人工智慧（AI）晶片，北京則可能反過來限...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "c9d0312a705b4d8f06f172e5",
+      "source_type": "youtube",
+      "source_name": "三立財經iNEWS",
+      "title": "美古戰事與晶片法案夾擊美股收黑！台股逆勢漲逾700點重返38K｜三立財經iNEWS",
+      "url": "https://www.youtube.com/watch?v=muLzQZJKqhs",
+      "published_at": "2026-12-29T04:45:40+00:00",
+      "author": "三立財經iNEWS",
+      "external_id": "muLzQZJKqhs",
+      "text": "台股#38000點#AI晶片法案#美股#台北美股受到AI晶片法案與美古衝突影響，三大指數全面收黑，台股卻逆勢走出自己的路！",
+      "metadata": {
+        "query": "台股 財經",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "5e2c2b49e9aa5292162c20d0",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "中研院估今明年經濟成長13.62%、7.16% 優於央行、主計總處等機構",
+      "url": "https://www.cna.com.tw/news/afe/202612290099.aspx",
+      "published_at": "2026-12-29T04:43:00+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290099",
+      "text": "（中央社記者潘姿羽台北29日電）中央研究院經濟所今天公布最新經濟預測，上修2026年經濟成長率預測值至13.62%，且在高基期之下，估2027年仍有7.16%的成長表現，雙雙為國內主要預測機構最高。中研院經濟所認為，儘管年底浮現美國出口管制等諸多不確定性，明年成長「潮勢猶強」。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "e5693e29c5e58a54feac7bdc",
+      "source_type": "youtube",
+      "source_name": "財經爆點",
+      "title": "美股收黑台股盤中最高卻飆853點！台積電10:42報2,140離2,100只剩40元，你的零股追還是等收盤？ #Shorts",
+      "url": "https://www.youtube.com/watch?v=PbTHBFE_r0E",
+      "published_at": "2026-12-29T04:35:39+00:00",
+      "author": "財經爆點",
+      "external_id": "PbTHBFE_r0E",
+      "text": "美股收黑，台股盤中最高卻飆853 點！台積電10:42 報2140 離2100 只剩40 元，你的零股追還是等收盤？ 重點：美空襲古巴、晶片 ...",
+      "metadata": {
+        "query": "台股 財經",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "1fb099d1f3393bda9f1256e3",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "新竹棒球場重啟 舊城區少了殺價理由 附車位中古三房超搶手",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686629",
+      "published_at": "2026-12-29T04:33:57+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686629",
+      "text": "新竹市立棒球場睽違4年多重啟賽事，球迷回流帶動舊城區人氣。信義房屋竹二區協理陳世光指出，球場重啟讓買方少了一項殺價理由，區域內以總價1300萬至1700萬元、附車位的中古...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "c3d1a730b62386fd50c27de6",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "綠界推行動POS機助商家轉型 擴大實體金流布局",
+      "url": "https://www.cna.com.tw/news/afe/202612290096.aspx",
+      "published_at": "2026-12-29T04:32:53+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290096",
+      "text": "（中央社記者吳家豪台北29日電）看準實體零售與餐飲市場數位轉型趨勢，第三方支付業者綠界科技*今天宣布推出「All in+ 行動POS刷卡機」，將線上金流服務延伸至實體門市，整合多元收款、電子發票與自動對帳功能，搶攻2027年實體支付商機。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "afe8a4911a095a6231e55c52",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "焦點股》環球晶：開盤秒填息 漲停排隊買單超過4500張",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686704",
+      "published_at": "2026-12-29T04:31:04+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686704",
+      "text": "矽晶圓大廠環球晶（6488）上半年配發每股現金股利6元，今（29）日除息表現搶眼，早盤跳空以551元開出，秒填息完封，不久後即攻上漲停價578元，一路緊鎖漲停價位，截至下...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "29f7580c3b2e39aed36e57c3",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "電商再傳資安事件，蝦皮舊資料遭異常存取",
+      "url": "https://infosecu.technews.tw/2026/12/29/shopee-suffers-security-incident/",
+      "published_at": "2026-12-29T04:24:01+00:00",
+      "author": "陳 冠榮",
+      "external_id": "https://technews.tw/?p=1672015",
+      "text": "電商業者資安事件再添一樁，蝦皮購物透過自主資安偵測機制，發現異常存取情形，已個別通知受影響用戶，並提醒用戶提高警覺、防範詐騙。 蝦皮初步清查發現，這次資安事件涉及 2 份彼此獨立的歷史舊資料，分別是 2024 年提領撥款作業紀錄與 2025 年部分聊聊對話紀錄。 2024 年資料涵蓋當年 1 月至 8 月的撥款與提領作業紀錄，資料未設有姓名、手機號碼、地址、電子郵件等聯絡資訊欄位，也沒有信用卡卡號、驗證碼、商品交易明細及帳號登入密碼。 2025 年資料涉及當年 7 月 5、6 日兩天的部分聊聊對話內容，並非商品交易明細。由於聊聊為用戶自由輸入的溝通功能，部分內容可能包含用... 繼續閱讀 Image caption 電商業者資安事件再添一樁，蝦皮購物透過自主資安偵測機制，發現異常存取情形，已個別通知受影響用戶，並提醒用戶提高警覺、防範詐騙。 蝦皮初步清查發現，這次資安事件涉及 2 份彼此獨立的歷史舊資料，分別是 2024 年提領撥款作業紀錄與 2025 年部分聊聊對話紀錄。 2024 年資料涵蓋當年 1 月至 8 月的撥款與提領作業紀錄，資料未設有姓名、手機號碼、地址、電子郵件等聯絡資訊欄位，也沒有信用卡卡號、驗證碼、商品交易明細及帳號登入密碼。 2025 年資料涉及當年 7 月 5、6 日兩天的部分聊聊對話內容，並非商品交易明細。由於聊聊為用戶自由輸入的溝通功能，部分內容可能包含用戶自行提供的姓名、手機號碼、地址及電子郵件等資訊。其中未發現信用卡卡號、驗證碼及帳號登入密碼。 對此，蝦皮官方尚未透露實際受影響的用戶人數與市場範圍，以及後續處理與補償。 蝦皮已完成雲端儲存環境的異常存取偵測與權限控管強化，保全相關存取紀錄，並依法向主管機關數發部通報。目前蝦皮未接獲上述資料遭公開揭露、販售或不當利用的具體事證，將持續監控相關情形。 數名受影響用戶這兩天在社群平台發文，如收到蝦皮寄出的通知信，甚至直接收到與台幣 500 元等值的 500 蝦幣，名義為「資安事件補償方案」。 電商業者接連傳出資安事件，消費者必須格外注意。無論蝦皮或其他電商平台，均不會透過電話、簡訊、電子郵件或其他訊息要求用戶操作 ATM 或網路銀行，也不會要求用戶提供信用卡卡號、OTP 驗證碼或銀行帳戶資訊。一旦接獲可疑來電或訊息，切勿依照指示操作，或者點擊不明連結，可以撥打 165 反詐騙諮詢專線加以查證。 （首圖來源：shutterstock）",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "9ce91e59b8b1aaeb51723651",
+      "source_type": "youtube",
+      "source_name": "看懂這些事",
+      "title": "台積電明年漲5%到10%，輝達也搶不到？#台積電 #輝達 #AI晶片 #半導體 #看懂這些事",
+      "url": "https://www.youtube.com/watch?v=vGUC8bg6JbE",
+      "published_at": "2026-12-29T04:17:06+00:00",
+      "author": "看懂這些事",
+      "external_id": "vGUC8bg6JbE",
+      "text": "台積電最先進的製程供不應求，明年價格傳出再漲5%到10%，而且連續4年調高。2奈米產能太搶手，連最大客戶輝達都不夠用 ...",
+      "metadata": {
+        "query": "半導體 台積電 AI",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "dff3480d9414a6b7f87edbe6",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "川普稱台屬中國 卓揆：台灣能與民主友盟建立非紅供應鏈",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686681",
+      "published_at": "2026-12-29T04:14:42+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686681",
+      "text": "美媒報導，美國總統川普（Donald Trump）與秘書訊息指稱，「台灣被所有人視為中國的一部分」。行政院長卓榮泰今（29）日表示，台灣就是台灣，沒必要用地理位置決定台灣...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "9e0e261287f942327d9084f6",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "押寶川普軍購大夢恐落空 矽谷國防新創心慌",
+      "url": "https://finance.technews.tw/2026/12/29/silicon-valleys-defense-startups-worry-their-trump-bet-might-go-bust/",
+      "published_at": "2026-12-29T04:10:33+00:00",
+      "author": "MoneyDJ",
+      "external_id": "https://technews.tw/?p=1671973",
+      "text": "美國總統川普（Donald Trump）重返白宮後，矽谷創投看好軍費擴張商機，大舉押注國防科技新創。然而，五角大廈下單速度不如預期，全美仍有半數國防科技新創未從軍方取得任何營收。業界憂心，未來兩年恐掀起一波整併潮。 美國政治新聞網站《Politico》報導，川普上任以來，矽谷創投巨頭Andreessen Horowitz、摩根大通執行長戴蒙（Jamie Dimon）等投資人，合計砸下數百億美元，搶進無人機及彈藥等國防科技領域。 然而，五角大廈雖握有5,000億美元採購預算，現行軍購制度仍偏向傳統軍工大廠，新創業者難以分食大餅。美國智庫胡佛研究所（Hoover Institution... 繼續閱讀 Image caption 美國總統川普（Donald Trump）重返白宮後，矽谷創投看好軍費擴張商機，大舉押注國防科技新創。然而，五角大廈下單速度不如預期，全美仍有半數國防科技新創未從軍方取得任何營收。業界憂心，未來兩年恐掀起一波整併潮。 美國政治新聞網站《Politico》 報導 ，川普上任以來，矽谷創投巨頭Andreessen Horowitz、摩根大通執行長戴蒙（Jamie Dimon）等投資人，合計砸下數百億美元，搶進無人機及彈藥等國防科技領域。 然而，五角大廈雖握有5,000億美元採購預算，現行軍購制度仍偏向傳統軍工大廠，新創業者難以分食大餅。美國智庫胡佛研究所（Hoover Institution）11月發布的報告也印證了新創業者的困境。 隨著民主黨即將掌控國會兩院，加上川普提出的1.5兆美元史上最高國防預算案未獲國會通過，新創業者資金壓力恐進一步升高，部分公司甚至面臨倒閉或遭併購的命運。 美國國防部研究與工程副部長Emil Michael先前警告，部分原本期待2027年接獲訂單的新創業者，可能得等到2028年。訂單延宕恐引發連鎖效應，導致流向國防科技業的創投資金縮水，甚至枯竭。 面對資金退潮疑慮，軍工大廠和大型新創已積極出手收購同業。洛克希德馬丁（Lockheed Martin）10月斥資34.5億美元，完成收購聲納及魚雷製造商Ultra Maritime。無人機新創Shield AI也於11月收購估值達53億美元的雷達製造商Echodyne。 （本文由 MoneyDJ新聞 授權轉載；首圖來源： Unsplash ） 延伸閱讀： 53 億美元收購 Echodyne，Shield AI 擴大反無人機雷達布局",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "f617d603ec57b258bbcd26c1",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "新台幣午盤貶1.2分 暫收33.043元",
+      "url": "https://www.cna.com.tw/news/afe/202612290088.aspx",
+      "published_at": "2026-12-29T04:06:36+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290088",
+      "text": "（中央社台北29日電）台北外匯市場新台幣兌美元今天中午暫收33.043元，貶1.2分，成交金額4.15億美元。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "eac01d91f0e1db05424cc15f",
+      "source_type": "youtube",
+      "source_name": "全球芯風向",
+      "title": "全能霸主vs代工之王#半導體⁠ ⁠#台積電⁠ ⁠#英特爾⁠ ⁠#晶片產業鏈⁠ ⁠#硬科技⁠ ⁠#AI算力⁠",
+      "url": "https://www.youtube.com/watch?v=UGasoSfC_PY",
+      "published_at": "2026-12-29T04:05:38+00:00",
+      "author": "全球芯風向",
+      "external_id": "UGasoSfC_PY",
+      "text": "說白了，順風局靠極致分工賺錢最快，逆風局靠自己造芯才不慌。你覺得未來十年，晶片界是專業分工繼續稱王（扣1），還是全能自 ...",
+      "metadata": {
+        "query": "半導體 台積電 AI",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "d66a7c49d84685dfef2761b6",
+      "source_type": "youtube",
+      "source_name": "風傳媒 The Storm Media",
+      "title": "台積電赴美＝掏空台灣？管中閔預警這兩年將是關鍵！#台積電 #半導體 #下班國際線 #AI #美國",
+      "url": "https://www.youtube.com/watch?v=rBLUaRPzVwA",
+      "published_at": "2026-12-29T04:00:35+00:00",
+      "author": "風傳媒 The Storm Media",
+      "external_id": "rBLUaRPzVwA",
+      "text": "加入風傳媒會員，立即解鎖完整版內容，節目無廣告打斷，一次看 ...",
+      "metadata": {
+        "query": "半導體 台積電 AI",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "212610c1b791b1cad4e18443",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "Google Gemini 新規 2027 年 1 月上路：來源標示趨嚴、違規恐波及全帳號",
+      "url": "https://technews.tw/2026/12/29/google-gemini-new-regulations-january-2027/",
+      "published_at": "2026-12-29T04:00:10+00:00",
+      "author": "TechNews 編輯台",
+      "external_id": "https://technews.tw/?p=1671940",
+      "text": "Google 將更新 Gemini 與其他 AI 服務的規範，新版《生成式 AI 使用限制政策》（Generative AI Prohibited Use Policy）於 2027 年 1 月 5 日生效，取代 2024 年 12 月修訂的版本。外媒比對兩版條文後指出，大部分內容維持不變，但部分修改也會影響只用 Gemini 寫作或製作圖片、影片的一般使用者。 來源標示拿掉「欺騙」前提 現行版本禁止「為了欺騙」而宣稱 AI 內容完全由人類創作，新版則簡化為禁止「謊報生成內容的來源」，不再提及欺騙。外媒指出，照字面解讀，把 Gemini 產生的圖片說成自己拍的照片，即使無意騙人也算違規；但... 繼續閱讀 Image caption Google 將更新 Gemini 與其他 AI 服務的規範，新版《 生成式 AI 使用限制政策 》（Generative AI Prohibited Use Policy）於 2027 年 1 月 5 日生效，取代 2024 年 12 月修訂的版本。外媒比對兩版條文後指出，大部分內容維持不變，但部分修改也會影響只用 Gemini 寫作或製作圖片、影片的一般使用者。 來源標示拿掉「欺騙」前提 現行版本禁止「為了欺騙」而宣稱 AI 內容完全由人類創作，新版則簡化為禁止「謊報生成內容的來源」，不再提及欺騙。外媒指出，照字面解讀，把 Gemini 產生的圖片說成自己拍的照片，即使無意騙人也算違規；但該媒體不認為這等於要求所有 AI 圖文都必須標示。Google 並未在頁面上說明修改原因，仍可基於教育、紀錄、科學或藝術理由給予例外。 新版末尾新增執法條款，Google 可封鎖或修改違反政策的提示詞與回答，也可「限制、暫停或停止你對我們產品與服務的存取」，措辭並未限定於 Gemini。Google 的一般服務條款原本就允許在特定情況下停權或刪除帳號，只是 AI 政策先前沒有提到。外媒提出建議，電子郵件、照片與文件都放在同一個 Google 帳號的使用者，應不時以 Google Takeout 下載備份；若認為遭誤停權，可以提出申訴。 禁仿製模型、擴大私密內容規範並點名歐盟法規 其他修改包括禁止對服務及模型進行逆向工程、擷取或複製；未經同意散布私密內容的禁令，從僅限影像擴大到任何形式的內容；政策也首度點名歐盟《人工智慧法》（EU AI Act），做為使用者必須遵守的法律範例。 另一項限制已先上路。Google DeepMind 12 月 27 日 表示 ，開始為 Carbon 與 Neon 模型部署防護措施，防止有人利用 Gemini 破解廣泛使用的加密技術。Google 計劃把這項禁令也納入政策，但 1 月 5 日的版本尚未列入，也沒有公布時程。Google 承認，這些防護「偶爾可能造成不必要的拒答」。 Google Gemini rules get stricter on January 5: What changes （首圖來源： Unsplash ） 延伸閱讀： 挑戰 Muse！全新助理 Gemini agent 登場，Google 生態系大力支援 Gemini 4 Neon 新模型登場，兼具 Carbon 級能力與 Flash 級反應速度 ChatGPT、Gemini 資訊從哪來？研究揭兩款 AI 引用網站差異 Chrome 升級「技能」，Gemini 可自動套用並支援參考檔案 Google 更新 Gemini 隱私設定，聊天紀錄與 AI 訓練控制權正式脫鉤",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "b365fd42d5c7dc01af6bb5eb",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "古巴空域遭FAA封鎖！美國航空取消24航班 全面復飛至少等到1月2日",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686646",
+      "published_at": "2026-12-29T04:00:08+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686646",
+      "text": "〔財經頻道／綜合報導〕美國聯邦航空管理局（FAA）在軍事襲擊事件後發布古巴空域禁飛令，衝擊美國與古巴之間的航空交通，美國航空公司陸續取消或暫停相關航班，停飛措施至少持續至2027年1月2日。美國...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "8523ed42b4c68730f7196290",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "卓榮泰：明年經濟成長率估6.51% 有望逾全球平均1倍",
+      "url": "https://www.cna.com.tw/news/afe/202612290084.aspx",
+      "published_at": "2026-12-29T03:57:27+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290084",
+      "text": "（中央社記者曾筠庭台北29日電）行政院長卓榮泰今天表示，今年全年經濟成長率預估達13.28%，是48年來最佳成績，明年經濟成長率則預估為6.51%，可望超越全球平均成長率1倍以上；此外，台灣近日也與日本簽署「台日經濟架構協議（EFA）」，不僅突破現有架構，更對於未來進一步加入國際經濟組織有正面助益。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "3f44c3ddfd4f6e46b27a2867",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "韓晶片榮景料延續至 2027 年 記憶體獨大成隱憂",
+      "url": "https://technews.tw/2026/12/29/korea-chip-boom-2027-memory-dominance-concern/",
+      "published_at": "2026-12-29T03:55:18+00:00",
+      "author": "MoneyDJ",
+      "external_id": "https://technews.tw/?p=1671960",
+      "text": "人工智慧（AI）熱潮持續推升記憶體需求，韓國半導體業 2027 年可望再迎豐收，半導體出口額占全國出口比重預估將突破五成。不過，出口過度仰賴記憶體，也為該國經濟埋下隱憂。 韓國官方智庫產業研究院（KIET）預估，2027年韓國出口總額將年增14.1%至1.32兆美元，其中半導體出口額大增29.9%至6,690億美元，占整體出口比重由2025年的24.4%、2026年的44.5%，進一步攀升至50.7%。 韓國政府統計顯示，今年前11月記憶體出口額達4,015億美元，創造約3,475億美元貿易順差，占半導體貿易順差的99.7%，更貢獻全國逾96%的貿易順差增幅。若扣除記憶體，韓國過去... 繼續閱讀 Image caption 人工智慧（AI）熱潮持續推升記憶體需求，韓國半導體業 2027 年可望再迎豐收，半導體出口額占全國出口比重預估將突破五成。不過，出口過度仰賴記憶體，也為該國經濟埋下隱憂。 韓國官方智庫產業研究院（KIET）預估，2027年韓國出口總額將年增14.1%至1.32兆美元，其中半導體出口額大增29.9%至6,690億美元，占整體出口比重由2025年的24.4%、2026年的44.5%，進一步攀升至50.7%。 韓國政府統計顯示，今年前11月記憶體出口額達4,015億美元，創造約3,475億美元貿易順差，占半導體貿易順差的99.7%，更貢獻全國逾96%的貿易順差增幅。若扣除記憶體，韓國過去五年均面臨貿易逆差。 高頻寬記憶體（HBM）仍是三星電子（Samsung Electronics）及SK海力士（SK hynix）明年最大的成長動能。三星透露，2027年HBM產能已全數售罄，主要客戶仍要求追加供貨，預期供應吃緊局面將延續至2028年。 SK海力士則憑藉與輝達（NVIDIA）等大客戶的緊密合作，已透過長期供貨合約鎖定大部分HBM產能。 不過，SK集團會長崔泰源曾警告，韓國經濟過度依賴半導體業，若未能在五年內找到新的成長動能，過去60年的經濟成長榮景恐難延續。 除了記憶體景氣循環風險，中國長鑫存儲和長江存儲也積極擴充DRAM及NAND Flash產能，對韓廠傳統記憶體業務構成威脅。 韓國半導體業界人士直言，韓國在系統晶片設計領域相對薄弱，晶圓代工實力也落後 台積電 。未來能否整合記憶體、晶圓代工及先進封裝技術，將是維持長期競爭力的關鍵。 （本文由 MoneyDJ新聞 授權轉載；首圖來源：shutterstock）",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "b5354c0e6f364bfbc9890bde",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "蘋果曾測試 iOS 27 主畫面十項大改版，浮動工具列、關閉自動補位等功能曝光",
+      "url": "https://technews.tw/2026/12/29/ios-27-home-screen-floating-toolbar-no-auto-fill/",
+      "published_at": "2026-12-29T03:50:43+00:00",
+      "author": "TechNews 編輯台",
+      "external_id": "https://technews.tw/?p=1671927",
+      "text": "根據外電報導，爆料者 pdfu 於 2026 年 12 月 28 日發文，列出蘋果（Apple）曾在 iOS 27 早期測試版中測試、但最終並未推出的十項主畫面變更，並附上實際操作的示範影片。這些功能的程式碼痕跡仍隱藏在 iOS 27 系統內，最早在第一個測試版就已加入。 新增可自由收合的「浮動工具列」與復原鍵 其中變動最大的是編輯模式下的浮動工具列。使用者可將工具列移到螢幕上任何位置，避免遮擋畫面，也能收合到螢幕側邊；工具列內提供建立資料夾與頁面的選項，並設有復原（Undo）按鈕。雖然 iPad 目前已有復原與重做按鈕，但這項功能最終仍沒有登上 iPhone。 浮動工具列上還設有名... 繼續閱讀 Image caption 根據外電報導，爆料者 pdfu 於 2026 年 12 月 28 日發文，列出蘋果（Apple）曾在 iOS 27 早期測試版中測試、但最終並未推出的十項主畫面變更，並附上實際操作的示範影片。這些功能的程式碼痕跡仍隱藏在 iOS 27 系統內，最早在第一個測試版就已加入。 新增可自由收合的「浮動工具列」與復原鍵 其中變動最大的是編輯模式下的浮動工具列。使用者可將工具列移到螢幕上任何位置，避免遮擋畫面，也能收合到螢幕側邊；工具列內提供建立資料夾與頁面的選項，並設有復原（Undo）按鈕。雖然 iPad 目前已有復原與重做按鈕，但這項功能最終仍沒有登上 iPhone。 浮動工具列上還設有名為「Reflow」（自動重排）的開關。在現行設計中，移動一個 App 時，其他圖示會自動跟著遞補移位；關閉 Reflow 後，其他圖示會留在原位不動，被移走的位置則保持空白。此外，蘋果也測試了在移動 App 時預先顯示落點的效果，一種設計是顯示圖示外框，另一種則是以 30% 不透明度顯示實際圖示。 iOS 27 is hiding massive upgrades to Home Screen editing. Here are 10 changes Apple tested in early betas but never released: 1. A floating toolbar in Edit mode. It can collapse to a side edge. 2. A Reflow toggle in the toolbar. When off, Home Screen items don’t move to fill the space left by an app you drag away. 3. An Undo option in the toolbar. 4. Nearby icons lean out of the way before they move. 5. You can select multiple apps in two ways: • Today, you can start tapping more apps after dragging an app. In the new design, pulsing white outlines show which apps you can add. • New: Use the Select option in the floating toolbar. 6. The Home Screen can rearrange to show where multiple apps will land on the grid as you drag them. 7. When you move an app, you see a hint of the app’s new position on the Home Screen grid. Apple tested two designs: • Placeholder icon outlines. • Real app icons at 30% opacity. 8. A plus button in an empty grid spot opens an app picker. You can select one or more apps to add. Adding apps already on the Home Screen moves them from the other page instead. 9. Tapping and holding an app in Edit mode shows new options: Replace App, Insert App Before or After, Add to Folder and Move to Page. 10. The Edit menu gets new options: Add App, Add Folder and Add Page items. — pdfu (@itspdfu) December 28, 2026 多選操作更直覺、長按新增進階選單 選取多個 App 的操作方式也有所調整。目前使用者必須先按住拖曳一個圖示，再去點選其他圖示，操作並不直覺；測試版本則加入專用的「選取」按鈕，點一下就能勾選多個 App，再一併移到資料夾或其他頁面。長按單一 App 時，也會跳出取代 App、在前後方插入 App、加入資料夾與移到其他頁面等選項。 此外，主畫面的空白格會出現加號（＋）按鈕，點選後可直接從清單中挑選一個或多個 App 加入。左上角的編輯選單也新增加入 App、資料夾與頁面的選項，相較之下，現行正式版則只有加入小工具、自訂、編輯背景圖片與編輯頁面。外媒指出，部分功能日後仍可能出現在新版 iOS 中，但目前皆屬蘋果內部測試後決定暫不推出的設計。 The iOS 27 Home Screen Upgrades You Didn't Get （首圖來源： 蘋果 ） 延伸閱讀： 蘋果繼隱形浮水印後再升級，iOS 27.3 為 AI 影像加上可驗證數位簽章 iOS 27.3 將至，iPhone Duo 喜迎四大專屬新功能 繼 iOS 26 改回雙分頁後再調整，蘋果於 iOS 27.3 測試「最新照片置頂」新圖庫 蘋果 iOS 27 新版「家長監護」實測頻卡關，外媒揭升級漏洞：孩童竟能自行核准上網 iOS 27「電話」App 重大更新，三大實用功能與 AI 新亮點一次掌握 蘋果 iOS 27 正式上線：最強 Siri AI 降臨，全新介面與支援機型一次看",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "50d7030e1212216b5d02043f",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "馬斯克特斯拉預言成績單：28 項只兌現七項，自駕類 18 項僅中三項",
+      "url": "https://technews.tw/2026/12/29/elon-musks-2026-scorecard-7-of-28-tesla-predictions-came-true/",
+      "published_at": "2026-12-29T03:40:22+00:00",
+      "author": "TechNews 編輯台",
+      "external_id": "https://technews.tw/?p=1671925",
+      "text": "Electrek 檢視馬斯克 2025 與 2026 年針對特斯拉期限 2026 年底前的 28 項說法，認定只有七項如期實現，命中率 25%。自駕與 Robotaxi 類落空最多，車輛與產線的投產時程則相對可靠。 電動車媒體 Electrek 替特斯拉（Tesla）執行長馬斯克（Elon Musk）的預言打分數，結果 28 項只有七項兌現，命中率為 25%。評分範圍限於馬斯克本人 2025 或 2026 年提出、與特斯拉有關且附有期限的說法，期限均不晚於 2026 年 12 月 31 日，如期達成才算命中，遲到就算落空。Electrek 說明，清單只挑選引述與日期最明確的項目，並非馬斯... 繼續閱讀 Image caption Electrek 檢視馬斯克 2025 與 2026 年針對特斯拉期限 2026 年底前的 28 項說法，認定只有七項如期實現，命中率 25%。自駕與 Robotaxi 類落空最多，車輛與產線的投產時程則相對可靠。 電動車媒體 Electrek 替特斯拉（Tesla）執行長馬斯克（Elon Musk）的預言打分數，結果 28 項只有七項兌現，命中率為 25%。評分範圍限於馬斯克本人 2025 或 2026 年提出、與特斯拉有關且附有期限的說法，期限均不晚於 2026 年 12 月 31 日，如期達成才算命中，遲到就算落空。Electrek 說明，清單只挑選引述與日期最明確的項目，並非馬斯克的全部預測。 自駕與 Robotaxi 類的 18 項只中了三項。馬斯克 2025 年 7 月曾說，年底前自動駕駛叫車服務可能涵蓋美國約半數人口；2026 年 1 月改稱年底前進入數十個主要城市，4 月再改口說十多州。Electrek 指出，這項服務目前只在德州與佛州兩州，估計涵蓋不到美國人口 5%。至於開放一般車主使用無人監督版 FSD，特斯拉的時程已延至 2027 年第二季。 Optimus 機器人與 AI 晶片類的五項，只有 Optimus 產線 2026 年底前啟動一項命中，特斯拉已在弗里蒙特（Fremont）展開初期生產。Optimus 3 原定 2026 年中亮相，至今仍未發表；AI5 晶片原本希望 2026 年底左右量產，目前預訂延至 2027 年 4 月前後；Dojo 2 則在馬斯克提出規模化運作目標約兩週後，隨 Dojo 計畫一併終止。 車輛類表現最好，五項中了三項，包括 Cybercab 2026 年 4 月投產、電動卡車 Semi 在內華達州工廠量產，以及 12 月 23 日以 29,990 美元交車首輛 Cybercab。不過 Electrek 認為最後一項屬於刻意達成。落空的則有新款 Roadster 展示活動，原定 4 月 1 日，實際延至 10 月 15 日；汽車產量 2026 年底前提高約 50% 的目標也難達成，第三季產量僅成長 4%。 Electrek 評論認為，馬斯克談到一年內啟用的產線時，如今已相當可靠，但自駕承諾每次只是換成新日期。曾為「全自動輔助駕駛」付了最高 1.5 萬美元的車主，與長年以 Robotaxi 評價公司的股東，才是替落空預言買單的人。馬斯克 12 月股東會時又表示，他有 99% 的信心，無人監督版 FSD 在 2027 年能在各地運作。 Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true （首圖來源：shutterstock） 延伸閱讀： 特斯拉 Cybercab 邁阿密載客遇貓擋路僵持 2 分鐘，馬斯克：即將改善 交通部終於放行，特斯拉 FSD 改名 TAD 展開道路測試 提前 11 秒偵測危險卻未示警，特斯拉 Autopilot 遭控失靈 特斯拉 Terafab 研發晶圓廠成本升至 80 億美元，不到八個月增加 167% 蒙格唱衰特斯拉、馬斯克看壞比亞迪，十多年後兩人都押對了 特斯拉輔助駕駛獲歐盟成員國支持，可望全境推出",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "7626eed9a2ca48481b8da562",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "走勢更像股票而非避險資產！黃金迎來十幾年來最糟表現",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686427",
+      "published_at": "2026-12-29T03:38:28+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686427",
+      "text": "〔財經頻道／綜合報導〕黃金被視為避險資產，在戰爭、通貨膨脹或金融動盪時期，投資人往往會轉向黃金投資。2026年市場面臨許多不利因素，包括中東戰爭以及聯準會為抑制物價持續上漲而提高利率。然而，黃金...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "bb1d520274942d651d5f5180",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "輝達 AI 晶片恐吃掉全球 9% EUV 產能！HBM 占大半需求，ASML 設備供應告急",
+      "url": "https://technews.tw/2026/12/29/nvidia-ai-chips-euv-capacity-by-q2-2027/",
+      "published_at": "2026-12-29T03:37:21+00:00",
+      "author": "林 妤柔",
+      "external_id": "https://technews.tw/?p=1671963",
+      "text": "AI 算力需求持續攀升，帶動 GPU 與高頻寬記憶體（HBM）同步擴產，半導體產業對極紫外光（EUV）微影設備的需求也跟著升高。根據 Tom's Hardware 引述研究機構 Epoch AI 最新估算，到 2027 年第二季，預計輝達 AI 晶片將占全球 EUV 總產能約 8% 至 9%，其中超過一半來自 HBM 生產需求。 Epoch AI 估計，到 2027 年第二季，輝達 AI 晶片相關需求將占全球 EUV 產能約 8% 至 9%，其中 HBM 約占 5%，GPU 邏輯晶片則約占 3.6%。換算下來，記憶體占輝達相關 EUV 需求約 58%。值得注意的是，輝達今年 EUV 使用量預... 繼續閱讀 Image caption AI 算力需求持續攀升，帶動 GPU 與高頻寬記憶體（ HBM ）同步擴產，半導體產業對極紫外光（ EUV ）微影設備的需求也跟著升高。根據 Tom's Hardware 引述研究機構 Epoch AI 最新估算，到 2027 年第二季，預計輝達 AI 晶片將占全球 EUV 總產能約 8% 至 9% ，其中超過一半來自 HBM 生產需求。 Epoch AI 估計，到 2027 年第二季，輝達 AI 晶片相關需求將占全球 EUV 產能約 8% 至 9% ，其中 HBM 約占 5% ， GPU 邏輯晶片則約占 3.6% 。換算下來，記憶體占輝達相關 EUV 需求約 58% 。值得注意的是，輝達今年 EUV 使用量預估年增 72% ，遠高於全球 EUV 產能約 24% 至 25% 的增幅，也讓輝達對全球 EUV 產能的占比持續提高。 過去市場談到輝達 AI 晶片供應瓶頸，多半聚焦 台積電 先進製程與 GPU 晶粒產能，但實際上，輝達 AI 加速器採用 GPU 搭配 HBM 的封裝架構， GPU 由台積電製造， HBM 則仰賴 SK 海力士、三星與美光供應。隨著單顆 AI 晶片搭載的記憶體容量增加， HBM 製程對 EUV 的需求也逐漸攀升。 以輝達產品世代來看， H100 搭載 80GB HBM ，到了 Blackwell B300 與下一代 Rubin ，記憶體容量已提高至 288GB 。除了記憶體容量增加， HBM 製程本身也開始導入更多 EUV 。過去 HBM3 幾乎不需要使用 EUV ，但 SK 海力士與三星的 HBM3E 、 HBM4 ，已在約 4 至 7 層製程中採用 EUV 。以 B300 為例，單一封裝包含 2 顆 GPU 晶粒與 96 顆 DRAM 晶粒，龐大的記憶體晶粒數量，使 HBM 成為 EUV 產能需求的重要來源。 不同記憶體供應商採用的製程，也會影響 EUV 使用量。 Epoch AI 估計，若 B300 全數採用美光現有 HBM ， EUV 曝光需求約為 0.63 次，主要來自 GPU 晶粒；若全部採用三星 HBM ，則會提高至 2.21 次，約為美光方案的 3.5 倍。原因在於，美光目前 HBM3E 、 HBM4 採用 1-beta 製程，仍以深紫外光（ DUV ）技術生產，尚未導入 EUV 。 目前 SK 海力士是輝達主要 HBM 供應商，估計占 B300 記憶體供應量約 70% 至 75% ，其餘大部分由美光供應。未來美光若提高供應比重，短期內有機會降低輝達對 EUV 的依賴，但隨著新世代產品推出，這項優勢可能逐漸縮小。 美光計劃在 2027 年量產的 HBM4E 導入 1-gamma 製程，這將是美光首款採用 EUV 的 HBM 。美光已向客戶提供樣品，並與輝達共同開發客製化版本 NVHBM 。不過，美光尚未公布 1-gamma 實際使用的 EUV 層數。另一方面， SK 海力士 HBM4E 據傳也將採用至少 5 層 EUV ，意味著未來三大 HBM 業者都將更加依賴 EUV 設備。 EUV 設備供應端同樣面臨壓力。 ASML 是目前唯一能供應相關 EUV 微影設備的業者，執行長 Christophe Fouquet 先前於 10 月表示， 2027 年與 2028 年的設備供應計畫，仍無法完全滿足客戶需求。 ASML 預計 2027 年標準 EUV 設備產量將較 2026 年增加約 30% ，但記憶體業者已提前搶購設備， SK 海力士更計劃 2027 年底前採購約 80 億美元 EUV 設備，以支應下一世代產品量產。 Epoch AI 也提醒，相關數據屬於模型推估，並非業者實際公布的設備使用量，且各家公司良率與 EUV 曝光層數等資訊並未完整公開。隨著 HBM4E 逐步放量，記憶體產業對 EUV 的依賴程度預料將持續提高， AI 供應鏈的競爭也將從 GPU 先進製程，進一步延伸至 HBM 製程與微影設備產能。 Nvidia AI chips set to account for up to 9% of all total EUV capacity by Q2 2027, with more than half dedicated to memory production, report claims — HBM production comes into focus as AI demand continues to swell （首圖來源： ASML ） 延伸閱讀： MiniMax 攜中國四家晶片設計軟體業者，強化 AI 驅動 EDA 工具 關鍵零組件缺貨！上海微電子 DUV 設備今年恐僅產 5 台，追上 ASML 難上加難",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "991209b013f67993febeb6cf",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "演唱會經濟邁入 M 型化！必應創造：部分門票須降價 10%~15% 來賣",
+      "url": "https://finance.technews.tw/2026/12/29/concert-tickets/",
+      "published_at": "2026-12-29T03:36:40+00:00",
+      "author": "姚 惠茹",
+      "external_id": "https://technews.tw/?p=1671969",
+      "text": "隨著疫後報復性消費回歸常態，演唱會市場正迎來關鍵轉折點，必應創造今年前 11 個月營收 43.4 億元，年增 13.13%，前三季每股稅後盈餘（EPS）6.16 元，董事長兼執行長周佑洋表示，整體看明年市況較今年差，演唱會票房恐走向 M 型化，部分門票須降價 10~15% 才能賣得完。 受到經濟環境影響，消費娛樂支出受到排擠，2027 年演唱會市場熱度將較今年降溫，有別於過去兩年「開賣即秒殺」的盛況。周佑洋指出，對於「聽過歌但非鐵粉」的消費者，較低的票價才有助於提升進場意願，預估 2027 年新啟動的演唱會票價將適度向下修正。 整體而言，2027 年演唱會市場規模預期將持平或小幅衰退，... 繼續閱讀 Image caption 隨著疫後報復性消費回歸常態，演唱會市場正迎來關鍵轉折點， 必應 創造今年前 11 個月營收 43.4 億元，年增 13.13%，前三季每股稅後盈餘（EPS）6.16 元，董事長兼執行長周佑洋表示，整體看明年市況較今年差，演唱會票房恐走向 M 型化，部分門票須降價 10~15% 才能賣得完。 受到經濟環境影響，消費娛樂支出受到排擠，2027 年演唱會市場熱度將較今年降溫，有別於過去兩年「開賣即秒殺」的盛況。周佑洋指出，對於「聽過歌但非鐵粉」的消費者，較低的票價才有助於提升進場意願，預估 2027 年新啟動的演唱會票價將適度向下修正。 整體而言，2027 年演唱會市場規模預期將持平或小幅衰退，呈現強者恆強的「M 型化」結構，其中具強大票房號召力的頂級藝人依然能秒殺完售，但中階歌手恐面臨售票速度放緩或無法完售的壓力，必須依受眾重新評估場館規模。 過去動輒 100 至 150 場的超大型長巡演數量將減少，轉而由 30 至 40 場、為期 1 至 2 年的中短期巡演成為市場主流，而海外市場如泰國曼谷等東南亞城市，因具備演唱會搭配旅遊的觀光優勢，能有效吸引周邊地區觀眾，成為未來大型演出的重點布局區域。 必應明年上半年已接下火星人布魯諾（Bruno Mars）、西城男孩及 YOASOBI 等巡演台北站專案，案量與今年相近，營收有機會小幅成長，毛利率與今年差不多，未來將優先選擇長期合作客戶、場次較多的巡演，逐步收回外包，由自家團隊承攬設計、製作及硬體工程，提高單一案件收入。 必應 2026 年前 11 月累計營收達 43.4 億元，年增 13.13，已逼近去年全年 43.73 億元；前三季營收 32.47 億元，年增 9.04%，毛利率 20.47%，稅後淨利 3.57 億元，每股純益（EPS）6.16 元，法人看好隨著部分巡演更改版本的初期高成本影響縮小，第四季毛利率有望回升。 （首圖來源： unsplash ） 延伸閱讀： 吃貨經濟發威！饗賓 IPO 凍資 137 億元、超秦 12/28 起公開申購 ABF 載板供需缺口恐擴至 25%！法人點名台系 CCL 三雄產能搶先開出 AI 駭客、量子威脅雙重夾擊！台股四大類 20 檔資安 PQC 概念股一次看",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "b6c73891a344307f23521412",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "手機也能試做App！Codex Cloud新增iPhone即時預覽",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686623",
+      "published_at": "2026-12-29T03:34:53+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686623",
+      "text": "過去想製作iPhone App，通常得先坐到電腦前，準備開發環境、撰寫程式，再反覆執行和檢查。OpenAI宣布為Codex Cloud加入iPhone與iPad App即...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "583f51698605833f059bed61",
+      "source_type": "youtube",
+      "source_name": "美好證券 Good Finance",
+      "title": "台積電先進製程傳漲價 5%～10%！聯電、力積電成熟製程喊漲兩成，漲價底氣從哪來？｜2026/12/29 (二）",
+      "url": "https://www.youtube.com/watch?v=eLQf8pJfFOE",
+      "published_at": "2026-12-29T03:32:33+00:00",
+      "author": "美好證券 Good Finance",
+      "external_id": "eLQf8pJfFOE",
+      "text": "AI行情下半年遇到逆風，台積電的價格卻還漲得動，先進製程傳出明年第一季再漲5%到10%，聯電、力積電做的成熟製程，也傳出 ...",
+      "metadata": {
+        "query": "半導體 台積電 AI",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "3b35d8aef7ad82a071e6eb84",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "2027美股難賺了！高盛警告至少崩跌1次 7大利空1次看",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686544",
+      "published_at": "2026-12-29T03:31:04+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686544",
+      "text": "〔財經頻道／綜合報導〕2027年美股恐怕不再是閉著眼睛就能賺錢的市場！高盛警告，支撐美股長達7年的政府支出、基礎建設熱潮、AI資本支出及企業獲利成長，明年都可能同步降溫，加上信用風險、地緣政治與...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "459b26a7f1eeacfd1b3506ec",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "興能高搶攻機器人電池商機，台灣電芯產線明年 3 月量產",
+      "url": "https://technews.tw/2026/12/29/energy-trend-robot-battery-taiwan-production-march/",
+      "published_at": "2026-12-29T03:31:00+00:00",
+      "author": "蘇 子芸",
+      "external_id": "https://technews.tw/?p=1671880",
+      "text": "電池廠興能高積極拓展非消費型電池市場，將產品應用由過去的藍牙耳機及消費性電子產品，延伸至無人載具、機器人及實體 AI 等領域。興能高總經理謝祥豪於 28 日法說會指出，目前公司掌握的潛在商機中，無人載具相關應用占比已達 65.6%，預期將成為 2027 年營收成長的主要推動力。 興能高今年第三季營收為 2.4 億元，季減 17.2%、年減 12.8%，累計前 11 月營收為 8.73 億元，年減 11.4%，主要受到藍牙及音樂周邊產品需求下滑、部分客戶產品進入生命週期尾聲等因素影響。獲利方面，受鈷酸鋰成本上漲、投產量下降及中國電池出口退稅率調降影響，今年前三季毛利率為 10.8%，較去年... 繼續閱讀 Image caption 電池廠 興能高 積極拓展非消費型電池市場，將產品應用由過去的藍牙耳機及消費性電子產品，延伸至無人載具、機器人及實體 AI 等領域。興能高總經理謝祥豪於 28 日法說會指出，目前公司掌握的潛在商機中，無人載具相關應用占比已達 65.6%，預期將成為 2027 年營收成長的主要推動力。 興能高今年第三季營收為 2.4 億元，季減 17.2%、年減 12.8%，累計前 11 月營收為 8.73 億元，年減 11.4%，主要受到藍牙及音樂周邊產品需求下滑、部分客戶產品進入生命週期尾聲等因素影響。獲利方面，受鈷酸鋰成本上漲、投產量下降及中國電池出口退稅率調降影響，今年前三季毛利率為 10.8%，較去年同期下降 9.6 個百分點，稅後淨損為 1.19 億元。 謝祥豪表示，目前公司掌握的非消費型產品潛在商機占比已超過 80%。興能高近兩年積極投入高倍率放電疊片電池及電池管理系統（BMS）研發，其中高倍率放電疊片電池占潛在商機比重已接近 65%。無人載具方面，近期客戶詢價需求增加，部分客戶也已展開電池樣品測試。 因應非中供應鏈需求，興能高今年 7 月與長利科技簽署電芯代工生產合約，相關設備已於 11 月進駐台南廠區，預計於 2027 年 3 月開始量產，第一階段最高月產能為 5 萬顆，第二階段則規劃提升至 10.8 萬顆，後續將視客戶需求及訂單取得情況逐步擴充。 新產品方面，興能高目前已有三款高倍率放電疊片電池進入客戶驗證階段，XNO 快充電池預計於 2027 年上半年量產。此外，公司預計明年第一季推出兼具高倍率及高能量密度的半固態疊片電池，並送交客戶認證。 除了無人載具，興能高也持續拓展智慧眼鏡及備用電池市場，目前已與中國、台灣及日本業者合作開發智慧眼鏡電池，預計明年陸續推出相關產品。備用電池方面，旗下 5 度電產品已通過台灣數家電信業者的概念驗證（POC），力拚明年進入標案流程。 （首圖來源： Unsplash ）",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "83996f4143b1b88b4af491ac",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "美國防部除名長鑫存儲效應，三大記憶體廠短期優勢不變，2028 恐迎價格戰",
+      "url": "https://technews.tw/2026/12/29/the-impact-of-the-us-department-of-defense-removing-changxin-memory-technologies-from-its-list/",
+      "published_at": "2026-12-29T03:30:50+00:00",
+      "author": "Atkinson",
+      "external_id": "https://technews.tw/?p=1671936",
+      "text": "美東時間 2026 年 12 月 28 日，美國國防部正式將中國最大 DRAM 製造商長鑫存儲（CXMT）移出第 1260H 條款中國軍事企業名單。消息引發記憶體類股震盪，SK 海力士、美光盤前股價一度下跌逾 4%，三星電子亦遭韓國投資人賣出。 法律除名不等於解除管制，美國對中政策仍趨緊 然而，此次除名主要是配合法院判決所進行的法律程序調整，並非美國對中國半導體政策轉向。美國仍透過出口管制、設備維護限制及聯邦採購禁令等措施，持續限制中國記憶體產業發展。 換言之，長鑫存儲雖然暫時移除軍事企業標籤，但距離全面取得國際市場的技術與供應鏈認可，仍有相當差距。 短期競爭有限，HBM技... 繼續閱讀 Image caption 美東時間 2026 年 12 月 28 日，美國國防部正式將中國最大 DRAM 製造商長鑫存儲（CXMT）移出第 1260H 條款中國軍事企業名單。消息引發記憶體類股震盪，SK 海力士、美光盤前股價一度下跌逾 4%，三星電子亦遭韓國投資人賣出。 法律除名不等於解除管制，美國對中政策仍趨緊 然而，此次除名主要是配合法院判決所進行的法律程序調整，並非美國對中國半導體政策轉向。美國仍透過出口管制、設備維護限制及聯邦採購禁令等措施，持續限制中國記憶體產業發展。 換言之，長鑫存儲雖然暫時移除軍事企業標籤，但距離全面取得國際市場的技術與供應鏈認可，仍有相當差距。 短期競爭有限，HBM技術仍是三大廠護城河 對三星、SK海力士與美光而言，長鑫存儲除名並不代表全球DRAM供給立即增加。先進製程、良率、產能規模及國際客戶認證，仍是長鑫擴張的主要障礙。 尤其在AI核心需求的HBM市場，三大廠仍具明顯技術優勢。SK海力士持續推進下一代HBM產品，三星與美光亦積極布局高頻寬記憶體。相較之下，長鑫目前競爭力仍主要集中於PC及智慧型手機使用的傳統DRAM。因此，短期內長鑫對三大廠的威脅，主要來自標準型DRAM市場，而非高階AI記憶體。 中長期風險升高，2028年可能成為產業轉折點 真正值得關注的是長鑫存儲未來的擴產速度。隨著中國持續投入資金與政策資源，加上長鑫透過IPO取得大量資金，未來在DDR5及行動記憶體市場的競爭力可望逐步提升。 另一方面，蘋果等大型終端廠商若尋求增加中國記憶體供應來源，將使三星、SK海力士與美光面臨更大的價格談判壓力。 市場亦預期傳統DRAM價格可能於2027年底觸頂，2028年隨著全球新增產能陸續開出，供需結構可能反轉。屆時，中國廠商的產能釋出與價格競爭，將成為影響全球記憶體獲利的重要變數。 市場分析師指出，整體而言長鑫存儲此次除名，對全球記憶體產業的影響應區分短期與中長期。短期方面，AI伺服器及HBM需求仍是主要成長動能，三大廠的技術、產能與客戶優勢尚未受到實質動搖。 中長期來說，中國標準型DRAM產能逐步擴張，將增加DDR4、DDR5及消費性記憶體市場的價格競爭。2028年可能是全球DRAM產業重新洗牌的關鍵年份。若新增產能超過市場需求，現階段高毛利率恐難以維持。 (首圖來源： 長鑫存儲 ) 延伸閱讀 長鑫存儲遭移出美國軍事企業清單，蘋果採購中國記憶體少一道阻力 中國 DRAM 大廠長鑫存儲，被美國防部移出黑名單 記憶體漲價衝擊 PC 買氣！宏碁陳俊聖：筆電短期難降價，消化近千億存貨成當務之急 美光財報公布前夕，德銀逆勢看多指 AI 記憶體超級週期延續至 2028 年 記憶體現貨價格修正，SK 海力士郭魯正澄清：AI 記憶體景氣尚未反轉 美光預警 2027~2028 年記憶體供給更吃緊：NAND 合約價雖跌，HBM 與長約仍鎖死 DRAM 產能",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "eaa3f2b2642f524be4cf5a1d",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "美晶片出口管制法案將生效，經長：AI 趨勢不變、訂單持續",
+      "url": "https://technews.tw/2026/12/29/us-chip-export-controls-take-effect-ai-trend-orders-continue/",
+      "published_at": "2026-12-29T03:30:30+00:00",
+      "author": "中央社",
+      "external_id": "https://technews.tw/?p=1671918",
+      "text": "美國參眾兩院日前通過晶片出口管制法案，並預計將於 2027 年 1 月 2 日生效。經濟部長龔明鑫今天表示，法案上路對台灣影響屬於中性，主要是強化違規轉運查核，業者須承擔更多客戶查證責任，增加行政程序及查核成本，但 AI 趨勢不變，預期相關訂單仍會持續，台灣也會盡力遵守並加強相關查緝。 美國參眾兩院上週先後通過包裹形式的「現代化出口管制法案」，進一步限制中國取得美國先進AI晶片及相關運算資源，川普於27日表示，他不會簽署晶片管制法案，但也不會否決這項上週獲聯邦眾議院一致通過的法案。即使總統不簽署，這項法案預計將於2027年1月2日生效。 龔明鑫今天上午接受廣播節目POP撞新聞主持人... 繼續閱讀 Image caption 美國參眾兩院日前通過晶片出口管制法案，並預計將於 2027 年 1 月 2 日生效。經濟部長龔明鑫今天表示，法案上路對台灣影響屬於中性，主要是強化違規轉運查核，業者須承擔更多客戶查證責任，增加行政程序及查核成本，但 AI 趨勢不變，預期相關訂單仍會持續，台灣也會盡力遵守並加強相關查緝。 美國參眾兩院上週先後通過包裹形式的「現代化出口管制法案」，進一步限制中國取得美國先進AI晶片及相關運算資源，川普於27日表示，他不會簽署晶片管制法案，但也不會否決這項上週獲聯邦眾議院一致通過的法案。即使總統不簽署，這項法案預計將於2027年1月2日生效。 龔明鑫今天上午接受廣播節目POP撞新聞主持人黃暐瀚專訪表示，針對違規轉運的部分，台灣過去與美國已有良好的溝通和分享機制，目前也有部分案件是台美聯手查獲，正由檢調偵辦，因為違規轉運本來就不合法，台灣當然會盡力遵守並持續加強相關查緝。 針對外界認為晶片出口管制法案上路後，可能迫使台灣半導體業者赴美設廠，龔明鑫表示，兩者並無因果關係， 台積電 及其他業者赴美投資，主要考量客戶訂單及需求，企業必須經過精密評估，確認投資能夠獲利、符合股東利益，才會決定設廠。 龔明鑫認為，法案對於台灣的影響是中性的，因為過去部分業者透過東南亞等第三地轉售晶片，對於下游客戶的KYC（Know Your Customer，認識你的客戶）及後續流向追蹤，可能沒有那麼嚴格，美國新制上路後，除了要求下游客戶提出承諾，也必須進一步確認是否涉及違規轉運，因此業者責任及查證程序都會增加，但AI是不可逆的大趨勢，預期相關訂單仍會持續。 談及台美關稅協議對半導體產業的影響，黃暐瀚詢問，該如何協助沒有能力自主赴美的中小型IC設計及封裝測試業者，龔明鑫表示，將協助媒合供應鏈及零組件業者，並透過台灣區電機電子工業同業公會（TEEMA）在美國設立產業園區，爭取州政府提供優惠，降低業者投資成本。 龔明鑫也提到，台灣IC設計產業全球排名已從第2名被中國超越，目前排名第3名，主要是中國內需市場規模大，帶動當地IC設計產業發展，經濟部目標在2030年重新回到全球第2，並透過「晶創台灣方案」支持產業發展，積極拓展非紅供應鏈市場。 （作者：曾筠庭；首圖來源：shutterstock） 延伸閱讀： 拒簽 AI 晶片出口管制法案，川普私下警告國會：恐促中犯台、引爆第三次世界大戰 川普擬簽出口管制現代化法案，郭明錤：美中博弈籌碼轉向執行權 川普不簽署也不否決，AI 晶片管制法案仍將於 1/2 生效 川普改口拒簽晶片管制法案，稱傷美中關係與美農民",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "bee874314dfda1af25b4c792",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "輝達悄悄改組關鍵部門！負責GPU測試團隊重組 背後原因曝光",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686430",
+      "published_at": "2026-12-29T03:30:07+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686430",
+      "text": "〔財經頻道／綜合報導〕輝達（Nvidia）再傳組織調整！隨著AI晶片設計愈來愈複雜，輝達正重組負責晶片測試的工程團隊，擴大產品開發工程主管Liang Xue的職權，將由他統籌GPU及其他處理器的...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "63c83c6895095ec98d27f505",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "川普擬元旦將加拿大汽車及零組件關稅 調高至50%",
+      "url": "https://www.cna.com.tw/news/aopl/202612290071.aspx",
+      "published_at": "2026-12-29T03:26:59+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290071",
+      "text": "（中央社底特律28日綜合外電報導）加拿大輸美汽車及汽車零組件的關稅，明年1月1日可能調高1倍至50%，但究竟會不會真正上路，目前仍充滿變數。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "940de9056ae9f1d37a70cc04",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "一邊威脅動武一邊狂賣雞肉燃料！美今年對古巴出口翻倍 破13億美元",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686595",
+      "published_at": "2026-12-29T03:21:22+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686595",
+      "text": "美軍28日空襲古巴哈瓦那港後，外界多半以為兩國早已斷絕貿易。美國官方最新統計卻顯示，2026年前10個月美國對古巴商品出口額翻倍飆至13.1億美元（約新台幣412億元），...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "cab44462a0ca158ba2086bd7",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "焦點股》中華資安：駭客網攻頻傳 股價強攻漲停",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686596",
+      "published_at": "2026-12-29T03:20:34+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686596",
+      "text": "近日台股波動，軟體族群上沖下洗，今日又有約5檔漲停板，其中中華電信旗下中華資安（7765）本在平盤上下高低震盪，但盤中突然大單敲進翻紅走高、直奔漲停板，近11時20分，中...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "25a0f985477f085f945a18e0",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "冷回馬斯克昔日嘲諷「我不在乎」，比亞迪批美系車缺競爭力：關稅保護無法變強",
+      "url": "https://technews.tw/2026/12/29/byd-tesla-showdown/",
+      "published_at": "2026-12-29T03:20:23+00:00",
+      "author": "TechNews 編輯台",
+      "external_id": "https://technews.tw/?p=1671891",
+      "text": "比亞迪（BYD）執行副總裁李柯（Stella Li）近日接受美國 CBS 新聞節目《60 分鐘》（60 Minutes）專訪時，面對特斯拉（Tesla）執行長伊隆·馬斯克（Elon Musk）15 年前的嘲諷，只用了三個英文單字冷淡回應：「I don't care」（我不在乎），且在訪談中重複說了這句話。 昔日被譏不構成威脅，馬斯克曾酸「你看過他們的車嗎？」 回顧過往，馬斯克的這番嘲笑可追溯至 2011 年彭博社（Bloomberg）的一場訪談。當時主持人劉文思（Betty Liu）提及比亞迪正積極投入電動車市場，馬斯克聽後忍不住笑出聲來，並反問：「妳看過他們的車嗎？」當被追問是否視比亞迪... 繼續閱讀 Image caption 比亞迪（BYD）執行副總裁李柯（Stella Li）近日接受美國 CBS 新聞節目《60 分鐘》（60 Minutes）專訪時，面對特斯拉（Tesla）執行長伊隆·馬斯克（Elon Musk）15 年前的嘲諷，只用了三個英文單字冷淡回應：「I don't care」（我不在乎），且在訪談中重複說了這句話。 昔日被譏不構成威脅，馬斯克曾酸「你看過他們的車嗎？」 回顧過往，馬斯克的這番嘲笑可追溯至 2011 年彭博社（Bloomberg）的一場訪談。當時主持人劉文思（Betty Liu）提及比亞迪正積極投入電動車市場，馬斯克聽後忍不住笑出聲來，並反問：「妳看過他們的車嗎？」當被追問是否視比亞迪為競爭對手時，他直接回答「不是」，並直言比亞迪「在中國本土都有嚴重問題」。當時特斯拉的交車量仍極為有限，且處於虧損狀態；而比亞迪在外界眼中，則還是一家主打低價轎車的電池製造商。 What do you think of BYD? Elon Musk starts laughing… have you seen their cars ? https://t.co/aSvcqmOAo8 — Tesla Owners Silicon Valley (@teslaownersSV) May 27, 2023 如今市場情勢已截然不同。比亞迪在 2025 年共售出 2,256,714 輛純電動車，特斯拉則交付 1,636,129 輛，比亞迪以逾 62 萬輛的差距超越特斯拉，正式登頂全球純電動車銷量冠軍。此外，比亞迪 2025 年整體汽車總銷量更約達 460 萬輛，較五年前大幅成長。隨著比亞迪強勢崛起，馬斯克的態度也隨之轉變，他先是在 2023 年於社群平台 X 上發文承認中國電動車「極具競爭力」，並於今年 11 月進一步稱讚中國汽車「非常好」。 @teslaownersSV That was many years ago. Their cars are highly competitive these days. — Elon Musk (@elonmusk) May 27, 2023 批美關稅保護無法讓車廠變強，表態若開放願赴美設廠 在《60 分鐘》的專訪中，李柯進一步批評美國的貿易保護措施。她直言，美國之所以限制中國汽車進口，正是因為本土車廠缺乏競爭力，並強調「關稅保護與政治操作永遠無法讓你變強」。她指出，美系車廠在全球市場──尤其是電動車領域，並不具競爭力，呼籲美國汽車業者應正面加入競爭。她也同時釋出善意表示，若美國市場願意開放，比亞迪願意赴美設廠，並希望美國能歡迎比亞迪前來投資。 值得注意的是，目前比亞迪旗下多款熱門車型皆無法在美國購買。根據報導，美國對中國電動車課徵的總關稅已超過 125%，美國國會近期更通過一項禁止中國汽車進入美國市場的法案，目前正等待總統川普（Donald Trump）簽署。 李柯同時表示，她對美國消費者無法買到價格更親民的中國電動車感到遺憾。隨著中國電動車在全球市場快速擴張，歐美傳統車廠正面臨龐大壓力，這場全球電動車競賽的後續走向也備受各界關注。 Elon Musk once mocked Chinese EV maker BYD. Its exec has a 3-word response. 60 Minutes Transcript: BYD, the world's top EV producer, has automakers outside China raising alarms ‘Have you seen their car?’: Tesla falls behind a Chinese company Elon Musk once mocked （首圖來源： BYD ） 延伸閱讀： 比亞迪高層稱奪 Toyota 全球零件訂單，訂單規模未公開 蒙格唱衰特斯拉、馬斯克看壞比亞迪，十多年後兩人都押對了 產地不是重點，控制權才是！比亞迪「美國製造」為何仍難突破美方市場防線",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "74c29fcc6efeb076f3bc8b7e",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "不必兼差、也能讓收入變厚！美媒揭2027年5大方法 很多人可能忽略了",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686415",
+      "published_at": "2026-12-29T03:16:43+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686415",
+      "text": "〔財經頻道／綜合報導〕隨著2026年即將畫下句點，不少人開始為新的一年設定目標，增加收入可能是許多人新年財務計畫中的首要任務。然而，若沒有多餘的時間或精力兼差，又該如何增加收入？美媒整理出20...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "a5d9bd2e165dbab8dcea4898",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "川普晶片法案大轉彎 澳媒點出「1關鍵」",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686553",
+      "published_at": "2026-12-29T03:15:12+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686553",
+      "text": "〔財經頻道／綜合報導〕美國總統川普日前才表示將簽署加強晶片出口管制的法案，3天後卻改口不簽署，但仍允許法案生效。據《雪梨晨鋒報》分析指出，川普可能希望藉此與國會法案保持距離；同時，法案部分條文設...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "a34f5efcd941f8b6450c6e7c",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "台積電被低估？五大半導體企業當前營運成績比一比",
+      "url": "https://technews.tw/2026/12/29/a-comparison-of-current-operational-performance-among-the-top-five-semiconductor-companies/",
+      "published_at": "2026-12-29T03:15:03+00:00",
+      "author": "Atkinson",
+      "external_id": "https://technews.tw/?p=1671900",
+      "text": "在 2026 年即將結束、各家企業也將公布全年營運狀況的當下，根據資料顯示，截至 2026 年 12 月 28 日，全球五大半導體企業，包括 NVIDIA（輝達）、台積電、Broadcom（博通）、AMD 及 Intel（英特爾），最新單季財報呈現明顯差異。從 GAAP 會計口徑觀察，輝達在營收、毛利率、淨利及自由現金流方面全面領先；台積電與博通則展現優異的獲利能力與現金創造實力，AMD 仍處於成長階段，Intel 則面臨毛利率改善的挑戰。 營收與獲利：輝達稱王，台積電維持高毛利 NVIDIA（FY2027 Q3）單季營收達1,158.4億美元，毛利率74.8%，淨利652.9億美... 繼續閱讀 Image caption 在 2026 年即將結束、各家企業也將公布全年營運狀況的當下，根據資料顯示，截至 2026 年 12 月 28 日，全球五大半導體企業，包括 NVIDIA（輝達）、 台積電 、Broadcom（博通）、AMD 及 Intel（英特爾），最新單季財報呈現明顯差異。從 GAAP 會計口徑觀察，輝達在營收、毛利率、淨利及自由現金流方面全面領先；台積電與博通則展現優異的獲利能力與現金創造實力，AMD 仍處於成長階段，Intel 則面臨毛利率改善的挑戰。 營收與獲利：輝達稱王，台積電維持高毛利 NVIDIA（FY2027 Q3）單季營收達1,158.4億美元，毛利率74.8%，淨利652.9億美元，三項指標均居五大廠之冠，充分反映AI晶片市場的強勁需求。 台積電（2026 Q3）單季營收467.2億美元，淨利240億美元，毛利率達66.4%，在晶圓代工產業維持領先的獲利水準。 Broadcom（FY2026 Q4）營收354.4億美元，毛利率67.7%，淨利157.2億美元，獲利能力緊追台積電。 相較之下，Intel（2026 Q3）營收165億美元，淨利33億美元，毛利率43.0%，仍明顯落後同業。 AMD（2026 Q3）營收133.8億美元，毛利率54.0%，淨利24.3億美元，營收規模暫居五家之末。 現金流與資本支出：輝達、博通造血能力突出 從營業現金流與自由現金流觀察，NVIDIA單季營業現金流達482.5億美元，扣除44.22億美元資本支出後，自由現金流仍高達438.3億美元，現金創造能力極為突出。 Broadcom營業現金流142.9億美元，自由現金流133.4億美元，同樣展現強大的現金流實力。 台積電單季營業現金流約289.3億美元，自由現金流約150億美元，折合新台幣約4,765.6億元。雖然先進製程與2奈米擴產需要龐大資本支出，但仍維持相當可觀的現金流。 AMD營業現金流約12億美元，資本支出6.48億美元，自由現金流約5.54億美元，後續仍須觀察營運規模擴張能否帶動現金流同步成長。Intel的自由現金流則有待進一步核實。 市場估值：AMD偏高，輝達與台積電相對低檔 以過去12個月（TTM）本益比觀察，五大廠估值呈現明顯分化。 NVIDIA約15.2倍、台積電約22.4倍，相較其獲利能力，估值相對具有吸引力。Broadcom約43倍，處於中高估值區間；AMD則高達103至105倍，市場已反映相當程度的未來成長預期。 Intel因TTM累計EPS仍為負值，傳統本益比不具參考意義，後續應以獲利改善及現金流復甦作為評價重點。 從獲利能力回歸估值與現金流 綜合五大廠財報，輝達具備最強的獲利與現金流優勢，台積電則兼具高毛利、先進製程競爭力及長期產業地位，兩者是AI半導體產業最值得持續追蹤的核心企業。 博通受惠AI網路晶片與客製化ASIC需求，具備穩健的現金流，但應留意估值是否已充分反映成長。AMD雖有AI加速器與伺服器市場的成長機會，但百倍以上本益比代表市場期待甚高，投資應更加重視未來獲利兌現能力。Intel則須觀察毛利率、製程進展及自由現金流能否持續改善。 (首圖來源：AI生成)",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "3fa271c1e7b077c332d44140",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "輝達研究員透露開發約 2 兆參數旗艦模型，拚 2027 年稍晚推出",
+      "url": "https://technews.tw/2026/12/29/nvidias-pretraining-researcher-george-grigorev-reveals-a-2t-parameter-nemotron-ai-model-is-currently-in-development-slated-to-launch-in-2027/",
+      "published_at": "2026-12-29T03:10:07+00:00",
+      "author": "TechNews 編輯台",
+      "external_id": "https://technews.tw/?p=1671895",
+      "text": "輝達預訓練研究員 George Grigorev 受訪時表示，公司正在開發總參數約 2 兆、活躍參數 1,000 億的旗艦模型，預定 2027 年稍晚釋出。 輝達（NVIDIA）預訓練研究員 George Grigorev 近日在 MTS Podcast 透露，公司正在開發一款總參數約 2 兆、活躍參數 1,000 億的旗艦模型，2027 年稍晚釋出。Yahoo Finance 報導，這段訪談是在雪梨舉行的 NeurIPS 會議期間錄製。Grigorev 沒有說是 2027 年幾月。 SITUATION DETECTED: NVIDIA pretraining researcher... 繼續閱讀 Image caption 輝達預訓練研究員 George Grigorev 受訪時表示，公司正在開發總參數約 2 兆、活躍參數 1,000 億的旗艦模型，預定 2027 年稍晚釋出。 輝達（NVIDIA）預訓練研究員 George Grigorev 近日在 MTS Podcast 透露，公司正在開發一款總參數約 2 兆、活躍參數 1,000 億的旗艦模型，2027 年稍晚釋出。Yahoo Finance 報導，這段訪談是在雪梨舉行的 NeurIPS 會議期間錄製。Grigorev 沒有說是 2027 年幾月。 SITUATION DETECTED: NVIDIA pretraining researcher George Grigorev reveals to @MTSlive that NVIDIA will release a flagship two-trillion-parameter Nemotron model next year. \"We are stating it 6X faster. So we actually focus more on the inference speed, on how we can serve this model much more efficiently with much higher throughput on Vera Rubin, for example.\" \"And earlier, we presented the smaller model, which is our initial efforts on pruning and quantization. So we can prune underused experts and just publish a much denser model for local use, for DGX Spark.\" \"And later next year, we'll be releasing our flagship larger two-trillion-ish, 100B active parameter model that, yeah, is currently in development.\" — MTS Markets (@MTSmkts) December 28, 2026 這款模型採用稀疏的混合專家（Mixture of Experts，MoE）架構，處理每個 token 時只啟用 2 兆參數的 1 千億個，約占 5%。Wccftech 指出，這種設計可擴大模型的知識容量與推理能力，又不必承擔同等規模稠密模型的運算成本，不過整個模型仍須載入記憶體，對視訊記憶體的需求依然龐大。 Grigorev 表示，團隊更重視推論速度，也就是如何在 Vera Rubin 等平台以更高吞吐量、更有效率提供模型服務。他訪談時提到「快六倍」說法，但報導引述的內容沒有交代比較基準。 地端應用方面，Grigorev 說，輝達之前發表的較小模型是團隊的剪枝（pruning）與量化（quantization）初步嘗試，方法是移除使用率偏低的專家模組，推出更緊密的模型，供 DGX Spark 本機執行。 NVIDIA’s Pretraining Researcher George Grigorev Reveals A 2T Parameter Nemotron AI Model Is Currently In Development, Slated To Launch In 2027 Nvidia Will Release a “Flagship Larger 2 Trillion-ish” Model, Says an Nvidia Researcher. Now It Competes With Its Customers Nemotron 2T Flagship: What Nvidia Has Actually Said （首圖來源：輝達） 延伸閱讀： 輝達公布 Nemotron 4，持續力挺開放權重模型 三星提前量產 HBM4E 至 2027 年 3 月，搶攻輝達 Vera Rubin Ultra 商機 輝達 RTX 6000 系列傳已排定時程！四款 Rubin 晶片曝光、有望 2028 年問世 Radiant 微型核反應爐首次達到臨界，目標 2028 年交付商用客戶 輝達：推理模型加速自駕與機器人演進，工廠將見大量人型機器人",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "0a10cc47e11b07fe07a843e9",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "焦點股》玉晶光：EBO商機受矚 一度漲逾9％",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686584",
+      "published_at": "2026-12-29T03:07:30+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686584",
+      "text": "今日台股反彈，光學族群漲多跌少，大廠玉晶光（3406）股價開高走高、維持盤上震盪，一度漲逾9%，近11時10分，玉晶光股價上漲45元或6.8%，暫報707元，成交量逾20...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "e88f9d9f9081fab544e38770",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "美軍空襲古巴 美郵輪、航空股同步嚇跌",
+      "url": "https://finance.technews.tw/2026/12/29/us-airstrikes-cuba-cruise-airline-stocks-plummet/",
+      "published_at": "2026-12-29T03:05:09+00:00",
+      "author": "MoneyDJ",
+      "external_id": "https://technews.tw/?p=1671767",
+      "text": "美軍 28 日凌晨空襲古巴首都哈瓦那的軍事設施及海軍造船廠，古巴隨即宣布與美國斷交。市場憂心加勒比海旅遊業受到衝擊，美國郵輪股與航空股 28 日同步收黑，其中挪威郵輪（Norwegian Cruise Line）股價下挫2.98%、收17.90美元。 《華爾街日報》等外媒報導，美國總統川普（Donald Trump）28日表示，美軍成功摧毀古巴的無人機及其他武器，並聲稱古巴研發無人機和魚雷等先進武器，對美國本土構成「直接威脅」（direct threat）。 古巴總統狄亞士-卡奈（Miguel Diaz-Canel）則否認古巴擁有意圖攻擊美國本土的武器，痛批川普政府為軍事侵略製造藉... 繼續閱讀 Image caption 美軍 28 日凌晨空襲古巴首都哈瓦那的軍事設施及海軍造船廠，古巴隨即宣布與美國斷交。市場憂心加勒比海旅遊業受到衝擊，美國郵輪股與航空股 28 日同步收黑，其中挪威郵輪（Norwegian Cruise Line）股價下挫2.98%、收17.90美元。 《華爾街日報》等外媒報導，美國總統川普（Donald Trump）28日表示，美軍成功摧毀古巴的無人機及其他武器，並聲稱古巴研發無人機和魚雷等先進武器，對美國本土構成「直接威脅」（direct threat）。 古巴總統狄亞士-卡奈（Miguel Diaz-Canel）則否認古巴擁有意圖攻擊美國本土的武器，痛批川普政府為軍事侵略製造藉口。古巴外交部長羅德里格斯（Bruno Rodríguez）隨後宣布與美國斷交。 受戰事衝擊，美國郵輪巨頭皇家加勒比海集團（Royal Caribbean Group ）28日股價下跌2.30%、收302.33美元；嘉年華郵輪（Carnival Cruise Line）下跌1.93%、收29.92美元。 嘉年華郵輪表示，旗下郵輪並未安排停靠古巴港口，目前加勒比海航線均照常營運，將密切關注當地情勢發展。 美國聯邦航空總署（FAA）基於戰事引發的飛安風險，暫時禁止美國航空業者及美國註冊飛機進入古巴領空。截至28日上午，邁阿密國際機場已有118架次航班取消、171架次延誤。 以邁阿密為重要營運據點的美國航空（American Airlines）取消24架次往返古巴的航班。達美航空（Delta Air Lines）也取消邁阿密往返哈瓦那的航班，聯合航空（United Airlines）亦調整部分航線。 12月28日，美國航空股價下跌0.57%、收12.25美元；達美航空下跌0.80%、收83.58美元；聯合航空微跌0.18%、收108.10美元。 川普28日接受《華爾街日報》訪問時表示，目前無意進一步攻擊古巴，但若古巴採取報復行動，美方立場可能改變。 （本文由 MoneyDJ新聞 授權轉載；首圖來源： Flickr/Jura Tone CC BY 2.0） 延伸閱讀： 美國精準打擊古巴升高雙邊緊張，衝突背景一次看 鎖定無人機和飛彈計畫，川普宣布美軍攻擊古巴海軍造船廠",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "727e4373af6ff91b7ed070f8",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "台股盤中漲逾800點 PCB與CPO股走強",
+      "url": "https://www.cna.com.tw/news/afe/202612290051.aspx",
+      "published_at": "2026-12-29T03:02:17+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290051",
+      "text": "（中央社記者何秀玲台北29日電）台股今天開高震盪走高，盤中最高來到38724.18點，上漲853.84點。權王台積電上漲20元，聯發科漲逾5%、台達電漲近5%，印刷電路板（PCB）及共同封裝光學（CPO）概念股走強，櫃買指數上漲逾3%。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "1d81d1f383846049b848c8cb",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "還清欠款即可再次申辦 勞保紓困貸款1/4截止受理",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686580",
+      "published_at": "2026-12-29T03:02:08+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686580",
+      "text": "今年申請踴躍的勞保紓困貸款，即將於116年1月4日截止受理，勞保局提醒，符合資格的勞工若有舊欠餘額，只要在受理期間內，還清舊欠本息且符合本次申請資格條件，即可再申辦本次貸...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "acf390b1e0b335bbe5d9cd8d",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "長榮家產風波再起?長榮鋼駁斥內線交易 10.7億股利資訊早已公開",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686551",
+      "published_at": "2026-12-29T03:02:06+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686551",
+      "text": "長榮家族股東爭議持續延燒，近日有律師林文鵬等人告發長榮鋼鐵股東涉嫌內線交易，引發市場關注。對此，長榮鋼（2211）今（29）日清晨發布重大訊息嚴正澄清，強調2023年第二...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "32af7c3ab11d4f07dd5504f5",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "焦點股》中美晶：母以子貴 集團掀作帳行情",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686562",
+      "published_at": "2026-12-29T03:01:14+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686562",
+      "text": "母以子貴！環球晶（6488）衝上漲停578元後，母公司中美晶（5483）也直衝漲停來到163元，截至10:36分為止，中美晶成交量超過1.35萬張，漲停委買張數超過380...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "b81a58f29ebb3a9630d26104",
+      "source_type": "rss",
+      "source_name": "TechNews 科技新報",
+      "title": "AI 網攻激增 美銀行業者祭出「無上限」防駭預算",
+      "url": "https://infosecu.technews.tw/2026/12/29/keeping-hackers-out-whatever-it-costs/",
+      "published_at": "2026-12-29T03:00:14+00:00",
+      "author": "MoneyDJ",
+      "external_id": "https://technews.tw/?p=1671896",
+      "text": "人工智慧（AI）成為銀行業的雙面刃，全球銀行積極導入 AI 提升營運效率，駭客也利用 AI 加速找出系統漏洞。隨著網路攻擊激增，各家銀行被迫重新分配科技預算，甚至有業者向資安長喊出，防駭預算不設上限。 路透社28日報導，美國銀行（Bank of America）分析師12月初發布報告稱，根據今年夏季以來與銀行高層的訪談發現，銀行業正優先將科技預算投入資安防禦，但投資人難以掌握相關支出規模。 路透社調查顯示，多數受訪科技業及保險業者表示，10月資安入侵事件大幅增加。歐洲也面臨相同威脅，西班牙資料保護局10月接獲的個資外洩通報件數，達去年同期的五倍以上。 美國區域銀行Zions ... 繼續閱讀 Image caption 人工智慧（AI）成為銀行業的雙面刃，全球銀行積極導入 AI 提升營運效率，駭客也利用 AI 加速找出系統漏洞。隨著網路攻擊激增，各家銀行被迫重新分配科技預算，甚至有業者向資安長喊出，防駭預算不設上限。 路透社28日報導，美國銀行（Bank of America）分析師12月初發布報告稱，根據今年夏季以來與銀行高層的訪談發現，銀行業正優先將科技預算投入資安防禦，但投資人難以掌握相關支出規模。 路透社調查顯示，多數受訪科技業及保險業者表示，10月資安入侵事件大幅增加。歐洲也面臨相同威脅，西班牙資料保護局10月接獲的個資外洩通報件數，達去年同期的五倍以上。 美國區域銀行Zions Bancorporation執行長Harris Simmons 12月出席高盛金融服務業論壇時表示，資安是公司首要任務，也是唯一預算幾乎不設上限的領域。 另一家區域銀行KeyCorp執行長Christopher Gorman更打趣表示：「我們給資安長的預算沒有上限，結果他還是超支了。」Gorman指出，該行無意大幅增加整體科技支出，但可能暫緩部分原定計畫，騰出更多資源強化資安防護。 美銀則透露，每年編列的140億美元科技預算中，有10億美元用於資安防護。此外，每投入3美元發展AI，就有1美元用於確保系統安全及妥善運用AI。 另一方面，量子運算技術突飛猛進，也迫使銀行加速導入抗量子加密技術。摩根大通（JPMorgan Chase）執行長戴蒙（Jamie Dimon）近日向同業透露，該行力拚明年中旬前做好準備，帶動其他銀行跟進。 （本文由 MoneyDJ新聞 授權轉載；首圖來源： Unsplash ） 延伸閱讀： 憂網攻癱瘓金融系統 加拿大 ATM 現金需求大增 美銀行面臨 AI 助長網攻，疑中國等國家級勢力情蒐 後量子加密告急 銀行恐需巨資升級、吃光 AI 紅利 銀行砸重金買 AI 監控卻卡關，「資料未整頓、人才沒轉型」成兩大隱形瓶頸 AI 熱潮後繼無力、似次貸危機？美銀示警硬著陸 AI 代理幫你付款出包算誰的？美銀行率先築免責防線，引爆金融與科技業問責論戰",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "4d731aa6cc51ddc1b9ab74f2",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "焦點股》東哥遊艇：買回庫藏股 亮燈漲停",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686560",
+      "published_at": "2026-12-29T02:59:32+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686560",
+      "text": "豪華遊艇製造商東哥遊艇（8478）決議於115年12月29日至116年2月28日執行買回庫藏股，買回區間價84至160元，預計買回普通股500萬股，將轉讓股份予員工，今天...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "cb36917a01bf253b38b55588",
+      "source_type": "youtube",
+      "source_name": "王威瀚分析師-摩爾證券投顧",
+      "title": "台積電.台達電.聯電.欣興.環球晶還能漲?",
+      "url": "https://www.youtube.com/watch?v=51uBi6wMlZI",
+      "published_at": "2026-12-29T02:56:12+00:00",
+      "author": "王威瀚分析師-摩爾證券投顧",
+      "external_id": "51uBi6wMlZI",
+      "text": "點擊連結加入Line@ https://lin.ee/veV1ZIW 記得訂閱頻道、按讚支持，並開啟通知，最新影片不錯過！ #etf #高股息#股票# ...",
+      "metadata": {
+        "query": "半導體 台積電 AI",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "9729e4c087d85cf23ad1b459",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "卓榮泰：台灣就是台灣 盼國際正視科技實力與區域和平貢獻",
+      "url": "https://www.cna.com.tw/news/afe/202612290049.aspx",
+      "published_at": "2026-12-29T02:50:13+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290049",
+      "text": "（中央社記者曾筠庭台北29日電）行政院長卓榮泰今天針對美國總統川普近期言論表示，台灣就是台灣，「台灣製造」代表台灣獨一無二的製造品質與先進科技實力，台灣有能力與民主友盟建立非紅民主供應鏈，盼國際社會正視台灣對全球科技、經濟及區域和平穩定所做的努力。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "445506f8d21d18f0cc2c9702",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "Claude驚爆藏「間諜軟體」！偷查用戶電腦153項個資 Anthropic急下架",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686503",
+      "published_at": "2026-12-29T02:38:31+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686503",
+      "text": "〔財經頻道／綜合報導〕Anthropic旗下AI聊天機器人Claude驚爆隱私爭議！開發者揭露，Claude桌面版暗藏代號「Umber Finch」的設備掃描模組，能在使用者不知情、無法關閉的情...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "62d3d32f8430b2ea55250523",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "最後1週！7-8月千萬發票4張未領 消費地點看這裡",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686229",
+      "published_at": "2026-12-29T02:30:00+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686229",
+      "text": "急尋中獎人！今年7-8月期統一發票領獎期限至明年1月5日止，根據財政部統計，截至目前為止，7-8月統一發票還有4張1000萬元特別獎未領，包括台南市金和路全家便利商店花1...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "c60ca136308b93899ef3e5d9",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "焦點股》穩懋：投信拚最後作帳績效！ 本月狂買2.52萬張",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686517",
+      "published_at": "2026-12-29T02:25:55+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686517",
+      "text": "投信季底作帳與結帳進入尾聲，因台股面臨AI股災，投信面臨贖回壓力，陸續進行減碼與停損，砷化鎵晶圓代工廠穩懋（3105）是投信少數積極買超的標的，12月以來投信大買2萬52...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "abe8329aca5777fbf360cd0e",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "台積電被威脅了！勒索軟體集團列目標名單 駭客倒數計時",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686489",
+      "published_at": "2026-12-29T02:25:44+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686489",
+      "text": "〔財經頻道／綜合報導〕近期台灣發生多起網路攻擊及個資外洩事件，如今就連台積電（TSMC）也疑似成為受害者！勒索軟體即服務（RaaS）組織「The Gentlemen」週一（28日）把台積電列入資...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "2e9aa79842b655bd571ec626",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "傳明年先進製程漲價 台積電：與客戶合作提供價值",
+      "url": "https://www.cna.com.tw/news/afe/202612290042.aspx",
+      "published_at": "2026-12-29T02:24:58+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290042",
+      "text": "（中央社記者張建中新竹29日電）晶圓代工廠台積電再傳明年將調漲先進製程價格，台積電表示，不評論價格問題，會持續與客戶緊密合作，提供價值。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "b9ee053f0287dd78bc4d4dbf",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "焦點股》華新科：法說報喜 股價勁揚",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686499",
+      "published_at": "2026-12-29T02:10:36+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686499",
+      "text": "被動元件二哥華新科（2492）昨日舉行法說會，預估明年AI營收比重將達25-30%；華新科一度衝上最高225元，截至9:54分為止，股價上漲13.5元、暫報222.5元、...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "f3016487d015c3216bd96858",
+      "source_type": "youtube",
+      "source_name": "財經科技快報 24H",
+      "title": "AI顯卡8張變4張 台積電供應鏈受惠",
+      "url": "https://www.youtube.com/watch?v=ssfVSaVERq8",
+      "published_at": "2026-12-29T02:04:44+00:00",
+      "author": "財經科技快報 24H",
+      "external_id": "ssfVSaVERq8",
+      "text": "Reflection AI的開放權重model Beam 1.0壓縮版像行李壓小，跑滿長內容的輝達B300顯卡從8張變4張，官方自測分數保留約99%， ...",
+      "metadata": {
+        "query": "美股 台股 供應鏈",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "c63edd440356aa4fcc40c235",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "美股最危險的不是半導體！研究揭2產業崩盤風險 機率最高80％",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686426",
+      "published_at": "2026-12-29T01:57:40+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686426",
+      "text": "〔財經頻道／綜合報導〕美股近期走勢受到市場關注，不過最新研究指出，目前美國整體股市出現大幅崩盤的風險，並未明顯高於歷史平均水準，投資人暫時無須過度恐慌。然而，部分產業因過去漲幅過大，估值風險逐漸...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "adeb1fdfbf1e54833f8b6d3b",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "台灣人熟悉的一風堂出事了！獲利暴跌財報亮紅燈 原因很現實",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686460",
+      "published_at": "2026-12-29T01:54:59+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686460",
+      "text": "〔財經頻道／綜合報導〕日本知名豚骨拉麵連鎖品牌「博多一風堂」（Ippudo）過去憑藉海外展店與觀光商機快速擴張，如今卻面臨獲利急速下滑的困境。營運母公司「力之源控股」（Chikaranomoto...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "4b636278454a2fd62f2df066",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "美晶片出口管制法案將生效 經長：AI趨勢不變、訂單持續",
+      "url": "https://www.cna.com.tw/news/afe/202612290033.aspx",
+      "published_at": "2026-12-29T01:54:38+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290033",
+      "text": "（中央社記者曾筠庭台北29日電）美國參眾兩院日前通過晶片出口管制法案，並預計將於2027年1月2日生效。經濟部長龔明鑫今天表示，法案上路對台灣影響屬於中性，主要是強化違規轉運查核，業者須承擔更多客戶查證責任，增加行政程序及查核成本，但AI趨勢不變，預期相關訂單仍會持續，台灣也會盡力遵守並加強相關查緝。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "f7a9ad6d409ec5940cda1979",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "美國空襲古巴引發美元搶購潮 日圓貶至7月以來最低點",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686424",
+      "published_at": "2026-12-29T01:52:25+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686424",
+      "text": "〔財經頻道／綜合報導〕美軍週一（28日）對古巴首都哈瓦那的軍事設施發動攻擊，引發美元搶購潮，日圓兌美元匯率一度貶至162.91，隨後跌幅收窄，週二（29日）早盤持續在162.6上下波動。由於日圓...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "75117f6b5b3d1e8388b97123",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "美國卡中國晶片、盟友卻先受傷？外媒一文揭「這2家受傷最深」",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686418",
+      "published_at": "2026-12-29T01:50:20+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686418",
+      "text": "〔財經頻道／綜合報導〕美國新一輪晶片出口管制措施即將上路，不僅可能加劇美中緊張關係，也可能衝擊全球半導體供應鏈。《美聯》報導，從美國晶片商、荷蘭設備大廠艾司摩爾（ASML），到日本及南韓的人工智...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "2702ad918d6ce765a312eb90",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "捷克多家金融機構遭網攻 專家：駭客用AI、企業傳統防禦跟不上",
+      "url": "https://www.cna.com.tw/news/aopl/202612290032.aspx",
+      "published_at": "2026-12-29T01:49:36+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290032",
+      "text": "（中央社記者劉郁葶布拉格28日專電）捷克近日多家金融機構接連遭遇網路攻擊，部分業者因此暫時限制銀行服務。網路安全專家指出，人工智慧（AI）逐漸成為駭客發動網路攻擊的工具，但不少企業仍依賴傳統資安防禦方式，難以有效因應新型態威脅。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "12e4918e9cffd358cea6282c",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "黃金大跌！2027「挑戰價」曝光",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686476",
+      "published_at": "2026-12-29T01:45:12+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686476",
+      "text": "〔財經頻道／綜合報導〕週一（28日）黃金價格下跌，而專家認為，地緣政治、油價和通膨風險在2027年仍將至關重要，並預期，2027年金價有望反彈至每盎司4000至4200美元。 黃金現貨下跌1...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "625e8669eb55e1f683ee61cc",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "焦點股》欣興：投信停損賣壓終於結束！報復性反彈強攻漲停",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686454",
+      "published_at": "2026-12-29T01:24:19+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686454",
+      "text": "IC載板廠欣興（3037）近來因投信停損賣壓罩頂，股價表現疲弱，欣興預計買回3000張庫藏股已於本月22日提早執行完畢，累計買回3000張、總金額約17.57億元，平均每...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "a98e55cb45c86c73b0e09a50",
+      "source_type": "rss",
+      "source_name": "自由時報 財經頻道",
+      "title": "美國一邊卡中國晶片、美企卻想買中國記憶體？智庫揭供應鏈兩難",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686412",
+      "published_at": "2026-12-29T01:22:24+00:00",
+      "author": "",
+      "external_id": "https://ec.ltn.com.tw/article/breakingnews/5686412",
+      "text": "〔財經頻道／綜合報導〕美國持續限制中國取得先進晶片技術，但人工智慧（AI）資料中心需求快速成長，也讓傳統記憶體供應承壓，部分科技企業開始考慮中國供應商。美國智庫戰略暨國際研究中心（CSIS）指出...…",
+      "metadata": {
+        "category": "財經新聞"
+      }
+    },
+    {
+      "id": "1588c9a914575733fad6b662",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "台股早盤漲近600點 站上38000點",
+      "url": "https://www.cna.com.tw/news/afe/202612290029.aspx",
+      "published_at": "2026-12-29T01:16:29+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290029",
+      "text": "（中央社記者何秀玲台北29日電）台股今天開高，加權指數以38230.33點開出，上漲359.99點，早盤最高來到38466.26點，上漲595.92點，站上38000點關卡。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "b55311bb7039c96e1ecfd4a2",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "新台幣開盤貶1.9分 為33.05元",
+      "url": "https://www.cna.com.tw/news/afe/202612290025.aspx",
+      "published_at": "2026-12-29T01:06:20+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290025",
+      "text": "（中央社台北29日電）台北外匯市場新台幣兌美元匯率今天以33.05元開盤，貶1.9分。1151229",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "e88866b5e21b8ff3d92a8128",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "台股開盤漲359.99點",
+      "url": "https://www.cna.com.tw/news/afe/202612290024.aspx",
+      "published_at": "2026-12-29T01:03:18+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290024",
+      "text": "（中央社台北29日電）台北股市今天開盤漲359.99點，加權股價指數為38230.33點，成交金額新台幣68.43億元。1151229",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "b293e19848d8d2afa95e7f1b",
+      "source_type": "rss",
+      "source_name": "中央社 科技新聞",
+      "title": "防堵AI破解加密機制 Google推Gemini防護措施",
+      "url": "https://www.cna.com.tw/news/aopl/202612290022.aspx",
+      "published_at": "2026-12-29T00:46:14+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290022",
+      "text": "（中央社舊金山28日綜合外電報導）Alphabet旗下Google DeepMind表示，已開始對最新Gemini模型Carbon與Neon推出防護措施，防止遭用來破解廣泛使用的加密機制。",
+      "metadata": {
+        "category": "科技產業"
+      }
+    },
+    {
+      "id": "1c266379573639b2cc0cf9dc",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "美投資移民門檻修法後首度調升 明年起一般投資須4129萬元",
+      "url": "https://www.cna.com.tw/news/aopl/202612290021.aspx",
+      "published_at": "2026-12-29T00:42:11+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290021",
+      "text": "（中央社記者張欣瑜舊金山28日專電）台灣是美國投資移民重要來源市場之一。美國國土安全部（DHS）今天在聯邦公報正式刊登公告；明年元旦起，美國投資移民（EB-5）一般投資門檻將提高至125萬美元（約新台幣4129萬元）。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "e62f713b5709eeb9c58b5809",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "費半漲0.84%台指期夜盤揚 投顧：台股觀察反彈力道",
+      "url": "https://www.cna.com.tw/news/afe/202612290016.aspx",
+      "published_at": "2026-12-28T23:55:00+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290016",
+      "text": "（中央社記者何秀玲台北29日電）美國總統川普下令軍隊空襲古巴軍事設施，美股28日三大指數收低，不過費城半導體指數由跌轉漲，收漲0.84%，台積電ADR微跌0.02%，台指期夜盤上漲644點。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "18294175778e09192423afef",
+      "source_type": "youtube",
+      "source_name": "6ixside_bum",
+      "title": "Nvidia and TSMC are in trouble. Claude is designing chips now.",
+      "url": "https://www.youtube.com/watch?v=0NSrOVGPWiM",
+      "published_at": "2026-12-28T23:12:23+00:00",
+      "author": "6ixside_bum",
+      "external_id": "0NSrOVGPWiM",
+      "text": "AI isn't just writing software anymore—it's coming for hardware. Watch how Claude Code is stepping into semiconductor and chip ...",
+      "metadata": {
+        "query": "半導體 台積電 AI",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "aee557f8c1d42f89d62e8417",
+      "source_type": "youtube",
+      "source_name": "夜貓盤",
+      "title": "出口新規逼近，供應鏈哪一段先卡關？｜夜貓盤 12/29（二）",
+      "url": "https://www.youtube.com/watch?v=vkuKXKFWn7w",
+      "published_at": "2026-12-28T23:00:24+00:00",
+      "author": "夜貓盤",
+      "external_id": "vkuKXKFWn7w",
+      "text": "費半逆勢收紅，但美元升溫與出口新規，讓供應鏈得重新排隊。 你最在意晶片管制、美元台幣，還是AI供應鏈？ 完整內容在夜貓 ...",
+      "metadata": {
+        "query": "美股 台股 供應鏈",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "9e04c113331f0e037041ac69",
+      "source_type": "youtube",
+      "source_name": "夜貓盤",
+      "title": "夜貓盤｜12/29（二）台股盤前：晶片管制倒數，誰先被拉進規則裡？",
+      "url": "https://www.youtube.com/watch?v=TUszrFdXzJg",
+      "published_at": "2026-12-28T22:45:49+00:00",
+      "author": "夜貓盤",
+      "external_id": "TUszrFdXzJg",
+      "text": "費半逆勢收紅，但美元升溫與出口新規，讓供應鏈得重新排隊。 你最在意晶片管制、美元台幣，還是AI供應鏈？ 今天重點 ...",
+      "metadata": {
+        "query": "美股 台股 供應鏈",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "cb6e3da2e770c9aabf25beed",
+      "source_type": "youtube",
+      "source_name": "股票貓頭鷹",
+      "title": "美股昨晚很安靜，費半只動了不到1%，今天台股開盤會怎麼走？｜開盤前一分鐘｜股市貓頭鷹 #shorts",
+      "url": "https://www.youtube.com/watch?v=YHI0txAjAuk",
+      "published_at": "2026-12-28T22:41:43+00:00",
+      "author": "股票貓頭鷹",
+      "external_id": "YHI0txAjAuk",
+      "text": "2026年12月29日 股市貓頭鷹｜開盤前一分鐘】 美股昨晚很安靜，費半只動了不到1%，今天台股開盤會怎麼走？ 美股 ...",
+      "metadata": {
+        "query": "美股 台股 供應鏈",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "fe870ad3cf5794c90925710f",
+      "source_type": "youtube",
+      "source_name": "矽智前線",
+      "title": "【24/7 直播】台美 AI 產業鏈即時看板｜台積電・輝達・聯發科・博通｜12/28 晚場",
+      "url": "https://www.youtube.com/watch?v=IlFp_WBFd4s",
+      "published_at": "2026-12-28T22:35:27+00:00",
+      "author": "矽智前線",
+      "external_id": "IlFp_WBFd4s",
+      "text": "台股＋美股的AI 產業鏈即時看板，全天24 小時播出：加權、日經、韓綜、費半、那斯達克、標普， 台股AI 供應鏈12 檔（台積電、 ...",
+      "metadata": {
+        "query": "美股 台股 供應鏈",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "453eb49e0d234dcf7fe045f5",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "古巴遭空襲加劇地緣政治不確定性 美股多小幅收低",
+      "url": "https://www.cna.com.tw/news/afe/202612290013.aspx",
+      "published_at": "2026-12-28T22:14:50+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290013",
+      "text": "（中央社紐約28日綜合外電報導）美國總統川普（Donald Trump）下令軍隊空襲古巴軍事設施，加劇了地緣政治不確定性，華爾街股市主要指數今天收盤大多下滑，但跌幅不深。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "971e3e8327e5225331da0202",
+      "source_type": "youtube",
+      "source_name": "矽智前線",
+      "title": "【24/7 直播】台美 AI 產業鏈即時看板｜台積電・輝達・聯發科・博通｜12/29 早場",
+      "url": "https://www.youtube.com/watch?v=F04V-ghZTqk",
+      "published_at": "2026-12-28T21:50:18+00:00",
+      "author": "矽智前線",
+      "external_id": "F04V-ghZTqk",
+      "text": "台股＋美股的AI 產業鏈即時看板，全天24 小時播出：加權、日經、韓綜、費半、那斯達克、標普， 台股AI 供應鏈12 檔（台積電、 ...",
+      "metadata": {
+        "query": "美股 台股 供應鏈",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "6df11af1f7b3d9e961395190",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "美元走強壓過地緣政治風險 國際油價下滑",
+      "url": "https://www.cna.com.tw/news/afe/202612290012.aspx",
+      "published_at": "2026-12-28T21:40:47+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290012",
+      "text": "（中央社紐約28日綜合外電報導）儘管美國空襲古巴軍事設施和中東地區持續發生油輪遇襲事件，美元走強仍削弱了地緣政治風險對於油價的支撐，這使國際油價今天在交投清淡情況之下走低。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "2ff6b5abddfca48e0664741e",
+      "source_type": "youtube",
+      "source_name": "Romain Fargeot (Finance)",
+      "title": "3 ETF IA que je garde 5 ans.",
+      "url": "https://www.youtube.com/watch?v=kobLL7VAkTQ",
+      "published_at": "2026-12-28T18:53:14+00:00",
+      "author": "Romain Fargeot (Finance)",
+      "external_id": "kobLL7VAkTQ",
+      "text": "Commente PUCE et je t'envoie en DM le de ma sélection d'ETF sur l'IA et les semi-conducteurs. Avant d'acheter, regarde le ...",
+      "metadata": {
+        "query": "半導體 台積電 AI",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "8670be982fd5b9e3f8620a26",
+      "source_type": "rss",
+      "source_name": "中央社 產經證券",
+      "title": "日圓貶至7月以來新低 美襲古巴引發避險潮",
+      "url": "https://www.cna.com.tw/news/aopl/202612290006.aspx",
+      "published_at": "2026-12-28T17:44:31+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-29/202612290006",
+      "text": "（中央社東京29日綜合外電報導）紐約外匯市場日圓匯率於日本時間今晚10時30分過後，一度來到1美元兌162.60到162.70日圓區間，是日本與美國政府今年7月聯合出手干預匯市以來的最低水準。",
+      "metadata": {
+        "category": "通訊社"
+      }
+    },
+    {
+      "id": "33af51c6f35de681b06babd5",
+      "source_type": "youtube",
+      "source_name": "Benzinga",
+      "title": "10 Hidden AI Stocks Inside Every Nvidia Rack",
+      "url": "https://www.youtube.com/watch?v=TGE1h30D4Is",
+      "published_at": "2026-12-28T17:30:11+00:00",
+      "author": "Benzinga",
+      "external_id": "TGE1h30D4Is",
+      "text": "One Nvidia rack carries an estimated $7.8 million price tag, and a big share of that money flows to companies other than Nvidia.",
+      "metadata": {
+        "query": "半導體 台積電 AI",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "0beb94621e065f989fc8e488",
+      "source_type": "youtube",
+      "source_name": "Nova & Dex",
+      "title": "AI vs Semiconductor Stocks: What Could Be the Next Big Technology Opportunity? 🤖📈 #Shorts",
+      "url": "https://www.youtube.com/watch?v=0XG2qBZjbtc",
+      "published_at": "2026-12-28T14:30:06+00:00",
+      "author": "Nova & Dex",
+      "external_id": "0XG2qBZjbtc",
+      "text": "",
+      "metadata": {
+        "query": "半導體 台積電 AI",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "9054bff7f55ef70e263e6f7a",
+      "source_type": "youtube",
+      "source_name": "AI with Papneja",
+      "title": "Why TSMC Is Spending $165B to Build AI Chips in America #Shorts",
+      "url": "https://www.youtube.com/watch?v=HnN_3r8lC0s",
+      "published_at": "2026-12-28T14:04:19+00:00",
+      "author": "AI with Papneja",
+      "external_id": "HnN_3r8lC0s",
+      "text": "TSMC committed $165 billion to build cutting-edge AI chip factories in Arizona. • March 2025: Added $100B on top of $65B ...",
+      "metadata": {
+        "query": "半導體 台積電 AI",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "4b2cb3a831f7bd9b06261555",
+      "source_type": "youtube",
+      "source_name": "藏鋒資本 | Allen x R 邏輯與洞察",
+      "title": "美國打擊古巴，真正影響台股的是什麼？#藏鋒資本 #台股 #投資心理學",
+      "url": "https://www.youtube.com/watch?v=w8FfWoyOfBQ",
+      "published_at": "2026-12-28T13:16:06+00:00",
+      "author": "藏鋒資本 | Allen x R 邏輯與洞察",
+      "external_id": "w8FfWoyOfBQ",
+      "text": "距離台灣如此遙遠的古巴，為什麼一則軍事消息，竟然讓台指期夜盤一度下跌493點？ 我們可以從四個角度思考。 ① 古巴的戰略價值 ...",
+      "metadata": {
+        "query": "美股 台股 供應鏈",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "912564154cab5209b1368148",
+      "source_type": "youtube",
+      "source_name": "矽智前線",
+      "title": "【24/7 直播】台美 AI 產業鏈即時看板｜台積電・輝達・聯發科・博通｜12/28 早場",
+      "url": "https://www.youtube.com/watch?v=5nbdckpVYmE",
+      "published_at": "2026-12-28T11:09:42+00:00",
+      "author": "矽智前線",
+      "external_id": "5nbdckpVYmE",
+      "text": "台股＋美股的AI 產業鏈即時看板，全天24 小時播出：加權、日經、韓綜、費半、那斯達克、標普， 台股AI 供應鏈12 檔（台積電、 ...",
+      "metadata": {
+        "query": "美股 台股 供應鏈",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "70f3348e0f09907c60a503bc",
+      "source_type": "youtube",
+      "source_name": "迭代日誌 Iteration Log",
+      "title": "台股一度跌逾八百點 持續量縮震盪！｜川普表態不簽晶片法案 但卻讓法案繼續推進？！｜台灣AI供應鏈到底要擔心什麼？｜12/28 #台股 #AI供應鏈",
+      "url": "https://www.youtube.com/watch?v=uR2-PtePNdA",
+      "published_at": "2026-12-28T10:05:22+00:00",
+      "author": "迭代日誌 Iteration Log",
+      "external_id": "uR2-PtePNdA",
+      "text": "12 月28 日，台股早盤一度跌逾800 點，終場下跌169.68 點，收在37870.34 點。上市成交金額連兩個交易日縮小，為什麼盤中高低 ...",
+      "metadata": {
+        "query": "美股 台股 供應鏈",
+        "channel_id": "",
+        "has_transcript": false
+      }
+    },
+    {
+      "id": "bbbd81ffaca98cadaec71c61",
+      "source_type": "rss",
+      "source_name": "中央社 科技新聞",
+      "title": "科技業者看好海上資料中心 利用海洋再生能源降低成本",
+      "url": "https://www.cna.com.tw/news/ait/202612280170.aspx",
+      "published_at": "2026-12-28T08:10:37+00:00",
+      "author": "",
+      "external_id": "CNA/2026-12-28/202612280170",
+      "text": "（中央社紐約28日綜合外電報導）由於資料中心在陸地上經常遭遇反對，太空資料中心目前也尚未投入運作，科技業者如今將目光轉向海洋。海上資料中心不僅能避開陸地限制，還可利用自身的再生能源供電，因此成為具吸引力的新選項。",
+      "metadata": {
+        "category": "科技產業"
+      }
+    }
+  ],
+  "entities": [
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2027",
+      "label": "大成鋼(2027)",
+      "industry": "鋼鐵工業",
+      "count": "92",
+      "source_count": "28",
+      "evidence": "2027"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2330",
+      "label": "台積電(2330)",
+      "industry": "半導體業",
+      "count": "65",
+      "source_count": "26",
+      "evidence": "TSMC|台積電"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "4923",
+      "label": "力士(4923)",
+      "industry": "半導體業",
+      "count": "17",
+      "source_count": "5",
+      "evidence": "力士"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2025",
+      "label": "千興(2025)",
+      "industry": "鋼鐵工業",
+      "count": "15",
+      "source_count": "6",
+      "evidence": "2025"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2028",
+      "label": "威致(2028)",
+      "industry": "鋼鐵工業",
+      "count": "12",
+      "source_count": "6",
+      "evidence": "2028"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "5007",
+      "label": "三星(5007)",
+      "industry": "鋼鐵工業",
+      "count": "12",
+      "source_count": "5",
+      "evidence": "三星"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2603",
+      "label": "長榮(2603)",
+      "industry": "航運業",
+      "count": "11",
+      "source_count": "3",
+      "evidence": "長榮"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6558",
+      "label": "興能高(6558)",
+      "industry": "其他電子業",
+      "count": "11",
+      "source_count": "1",
+      "evidence": "興能高"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2204",
+      "label": "中華(2204)",
+      "industry": "汽車工業",
+      "count": "9",
+      "source_count": "4",
+      "evidence": "中華"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2024",
+      "label": "志聯(2024)",
+      "industry": "鋼鐵工業",
+      "count": "8",
+      "source_count": "4",
+      "evidence": "2024"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2504",
+      "label": "國產(2504)",
+      "industry": "建材營造",
+      "count": "7",
+      "source_count": "3",
+      "evidence": "國產"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "5347",
+      "label": "世界(5347)",
+      "industry": "半導體業",
+      "count": "7",
+      "source_count": "4",
+      "evidence": "世界"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6488",
+      "label": "環球晶(6488)",
+      "industry": "半導體業",
+      "count": "7",
+      "source_count": "4",
+      "evidence": "6488|環球晶"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2211",
+      "label": "長榮鋼(2211)",
+      "industry": "鋼鐵工業",
+      "count": "7",
+      "source_count": "2",
+      "evidence": "2211|長榮鋼"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2454",
+      "label": "聯發科(2454)",
+      "industry": "半導體業",
+      "count": "6",
+      "source_count": "5",
+      "evidence": "聯發科"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1459",
+      "label": "聯發(1459)",
+      "industry": "紡織纖維",
+      "count": "6",
+      "source_count": "5",
+      "evidence": "聯發"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "9924",
+      "label": "福興(9924)",
+      "industry": "居家生活",
+      "count": "6",
+      "source_count": "6",
+      "evidence": "福興"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2303",
+      "label": "聯電(2303)",
+      "industry": "半導體業",
+      "count": "6",
+      "source_count": "4",
+      "evidence": "聯電"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3037",
+      "label": "欣興(3037)",
+      "industry": "電子零組件業",
+      "count": "6",
+      "source_count": "3",
+      "evidence": "3037|欣興"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1456",
+      "label": "怡華(1456)",
+      "industry": "建材營造",
+      "count": "5",
+      "source_count": "3",
+      "evidence": "怡華"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1473",
+      "label": "台南(1473)",
+      "industry": "紡織纖維",
+      "count": "5",
+      "source_count": "5",
+      "evidence": "台南"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "5483",
+      "label": "中美晶(5483)",
+      "industry": "半導體業",
+      "count": "5",
+      "source_count": "2",
+      "evidence": "5483|中美晶"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6407",
+      "label": "相互(6407)",
+      "industry": "電子零組件業",
+      "count": "5",
+      "source_count": "1",
+      "evidence": "相互"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2023",
+      "label": "燁輝(2023)",
+      "industry": "鋼鐵工業",
+      "count": "5",
+      "source_count": "3",
+      "evidence": "2023"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1533",
+      "label": "車王電(1533)",
+      "industry": "汽車工業",
+      "count": "5",
+      "source_count": "3",
+      "evidence": "MORE"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6625",
+      "label": "必應(6625)",
+      "industry": "其他",
+      "count": "5",
+      "source_count": "1",
+      "evidence": "必應"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "4129",
+      "label": "聯合(4129)",
+      "industry": "生技醫療業",
+      "count": "5",
+      "source_count": "3",
+      "evidence": "4129|聯合"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2455",
+      "label": "全新(2455)",
+      "industry": "通信網路業",
+      "count": "4",
+      "source_count": "3",
+      "evidence": "全新"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1303",
+      "label": "南亞(1303)",
+      "industry": "塑膠工業",
+      "count": "4",
+      "source_count": "3",
+      "evidence": "南亞"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1301",
+      "label": "台塑(1301)",
+      "industry": "塑膠工業",
+      "count": "4",
+      "source_count": "1",
+      "evidence": "台塑"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "7765",
+      "label": "中華資安(7765)",
+      "industry": "數位雲端",
+      "count": "4",
+      "source_count": "2",
+      "evidence": "7765|中華資安"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "9937",
+      "label": "全國(9937)",
+      "industry": "油電燃氣業",
+      "count": "4",
+      "source_count": "1",
+      "evidence": "全國"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3406",
+      "label": "玉晶光(3406)",
+      "industry": "光電業",
+      "count": "4",
+      "source_count": "1",
+      "evidence": "3406|玉晶光"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2492",
+      "label": "華新科(2492)",
+      "industry": "電子零組件業",
+      "count": "4",
+      "source_count": "1",
+      "evidence": "2492|華新科"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2516",
+      "label": "新建(2516)",
+      "industry": "建材營造",
+      "count": "3",
+      "source_count": "3",
+      "evidence": "新建"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3284",
+      "label": "太普高(3284)",
+      "industry": "其他",
+      "count": "3",
+      "source_count": "3",
+      "evidence": "TOP"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2022",
+      "label": "聚亨(2022)",
+      "industry": "鋼鐵工業",
+      "count": "3",
+      "source_count": "2",
+      "evidence": "2022"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "5903",
+      "label": "全家(5903)",
+      "industry": "居家生活",
+      "count": "3",
+      "source_count": "2",
+      "evidence": "全家"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3664",
+      "label": "安瑞-KY(3664)",
+      "industry": "通信網路業",
+      "count": "3",
+      "source_count": "1",
+      "evidence": "Array"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2308",
+      "label": "台達電(2308)",
+      "industry": "電子零組件業",
+      "count": "3",
+      "source_count": "3",
+      "evidence": "DELTA|台達電"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "8478",
+      "label": "東哥遊艇(8478)",
+      "industry": "運動休閒",
+      "count": "3",
+      "source_count": "1",
+      "evidence": "8478|東哥遊艇"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3105",
+      "label": "穩懋(3105)",
+      "industry": "半導體業",
+      "count": "3",
+      "source_count": "1",
+      "evidence": "3105|穩懋"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1605",
+      "label": "華新(1605)",
+      "industry": "電器電纜",
+      "count": "3",
+      "source_count": "1",
+      "evidence": "華新"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3305",
+      "label": "昇貿(3305)",
+      "industry": "其他電子業",
+      "count": "2",
+      "source_count": "2",
+      "evidence": "昇貿"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "4806",
+      "label": "桂田文創(4806)",
+      "industry": "文化創意業",
+      "count": "2",
+      "source_count": "2",
+      "evidence": "桂田文創"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6016",
+      "label": "康和證(6016)",
+      "industry": "金融保險",
+      "count": "2",
+      "source_count": "2",
+      "evidence": "康和證"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3045",
+      "label": "台灣大(3045)",
+      "industry": "通信網路業",
+      "count": "2",
+      "source_count": "1",
+      "evidence": "台灣大"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3633",
+      "label": "云光(3633)",
+      "industry": "光電業",
+      "count": "2",
+      "source_count": "1",
+      "evidence": "ECC"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2471",
+      "label": "資通(2471)",
+      "industry": "資訊服務業",
+      "count": "2",
+      "source_count": "1",
+      "evidence": "資通"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1449",
+      "label": "佳和(1449)",
+      "industry": "紡織纖維",
+      "count": "2",
+      "source_count": "1",
+      "evidence": "佳和"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6021",
+      "label": "美好證(6021)",
+      "industry": "金融保險",
+      "count": "2",
+      "source_count": "1",
+      "evidence": "GOOD FINANCE|美好證"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6770",
+      "label": "力積電(6770)",
+      "industry": "半導體業",
+      "count": "2",
+      "source_count": "1",
+      "evidence": "力積電"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1260",
+      "label": "富味鄉(1260)",
+      "industry": "食品工業",
+      "count": "2",
+      "source_count": "1",
+      "evidence": "1260"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3167",
+      "label": "大量(3167)",
+      "industry": "電機機械",
+      "count": "2",
+      "source_count": "2",
+      "evidence": "大量"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6929",
+      "label": "佑全(6929)",
+      "industry": "生技醫療業",
+      "count": "2",
+      "source_count": "1",
+      "evidence": "We Can"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1216",
+      "label": "統一(1216)",
+      "industry": "食品工業",
+      "count": "2",
+      "source_count": "1",
+      "evidence": "統一"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "8923",
+      "label": "時報(8923)",
+      "industry": "文化創意業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "時報"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2542",
+      "label": "興富發(2542)",
+      "industry": "建材營造",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "興富發"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6242",
+      "label": "立康(6242)",
+      "industry": "生技醫療業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "立康"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2012",
+      "label": "春雨(2012)",
+      "industry": "鋼鐵工業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "2012"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "7881",
+      "label": "科明(7881)",
+      "industry": "生技醫療業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "科明"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1809",
+      "label": "中釉(1809)",
+      "industry": "玻璃陶瓷",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "中釉"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6186",
+      "label": "新潤(6186)",
+      "industry": "建材營造",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "新潤"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6435",
+      "label": "大中(6435)",
+      "industry": "半導體業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "大中"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2605",
+      "label": "新興(2605)",
+      "industry": "航運業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "新興"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "5287",
+      "label": "數字(5287)",
+      "industry": "數位雲端",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "數字"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3234",
+      "label": "光環(3234)",
+      "industry": "通信網路業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "光環"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2383",
+      "label": "台光電(2383)",
+      "industry": "電子零組件業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "台光電"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "8046",
+      "label": "南電(8046)",
+      "industry": "電子零組件業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "南電"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1565",
+      "label": "精華(1565)",
+      "industry": "生技醫療業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "精華"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2317",
+      "label": "鴻海(2317)",
+      "industry": "其他電子業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "鴻海"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "8112",
+      "label": "至上(8112)",
+      "industry": "電子通路業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "至上"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6416",
+      "label": "瑞祺電通(6416)",
+      "industry": "通信網路業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "瑞祺電通"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2614",
+      "label": "東森(2614)",
+      "industry": "其他",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "東森"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "4174",
+      "label": "浩鼎(4174)",
+      "industry": "生技醫療業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "浩鼎"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "5388",
+      "label": "中磊(5388)",
+      "industry": "通信網路業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "中磊"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3038",
+      "label": "全台(3038)",
+      "industry": "光電業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "全台"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6568",
+      "label": "宏觀(6568)",
+      "industry": "半導體業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "宏觀"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "9940",
+      "label": "信義(9940)",
+      "industry": "其他",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "信義"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6763",
+      "label": "綠界科技*(6763)",
+      "industry": "數位雲端",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "綠界科技*"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1536",
+      "label": "和大(1536)",
+      "industry": "汽車工業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "和大"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3492",
+      "label": "長盛(3492)",
+      "industry": "電子零組件業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "ACT"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1210",
+      "label": "大成(1210)",
+      "industry": "食品工業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "大成"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3508",
+      "label": "位速(3508)",
+      "industry": "其他電子業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "Ways"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3118",
+      "label": "進階(3118)",
+      "industry": "生技醫療業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "進階"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "6708",
+      "label": "天擎(6708)",
+      "industry": "半導體業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "MARS"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "7883",
+      "label": "饗賓(7883)",
+      "industry": "觀光餐旅",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "饗賓"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "8345",
+      "label": "超秦(8345)",
+      "industry": "農業科技業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "超秦"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2850",
+      "label": "新產(2850)",
+      "industry": "金融保險",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "新產"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2353",
+      "label": "宏碁(2353)",
+      "industry": "電腦及週邊設備業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "宏碁"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2030",
+      "label": "彰源(2030)",
+      "industry": "鋼鐵工業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "2030"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "2412",
+      "label": "中華電(2412)",
+      "industry": "通信網路業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "中華電"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1603",
+      "label": "華電(1603)",
+      "industry": "電器電纜",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "華電"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1806",
+      "label": "冠軍(1806)",
+      "industry": "玻璃陶瓷",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "冠軍"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3373",
+      "label": "熱映(3373)",
+      "industry": "其他電子業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "Radiant"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "7772",
+      "label": "耀穎(7772)",
+      "industry": "半導體業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "MOE"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1417",
+      "label": "嘉裕(1417)",
+      "industry": "紡織纖維",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "CARNIVAL"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "1109",
+      "label": "信大(1109)",
+      "industry": "水泥工業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "信大"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "stock",
+      "entity_id": "3027",
+      "label": "盛達(3027)",
+      "industry": "通信網路業",
+      "count": "1",
+      "source_count": "1",
+      "evidence": "BILLION"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "industry",
+      "entity_id": "半導體",
+      "label": "半導體",
+      "industry": "半導體",
+      "count": "70",
+      "source_count": "19",
+      "evidence": "AI晶片|IC設計|先進製程|半導體|晶圓代工"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "industry",
+      "entity_id": "電動車",
+      "label": "電動車",
+      "industry": "電動車",
+      "count": "46",
+      "source_count": "7",
+      "evidence": "電動車|電池"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "industry",
+      "entity_id": "金融",
+      "label": "金融",
+      "industry": "金融",
+      "count": "30",
+      "source_count": "5",
+      "evidence": "保險|銀行"
+    },
+    {
+      "date": "2026-12-29",
+      "entity_type": "industry",
+      "entity_id": "AI伺服器",
+      "label": "AI伺服器",
+      "industry": "AI伺服器",
+      "count": "2",
+      "source_count": "2",
+      "evidence": "AI伺服器|散熱"
+    }
+  ],
+  "signals": [
+    {
+      "entity_type": "stock",
+      "entity_id": "2027",
+      "label": "大成鋼(2027)",
+      "current_count": 92,
+      "source_count": 28,
+      "average_previous": 32.0,
+      "surge_ratio": 2.88,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的2.9倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2330",
+      "label": "台積電(2330)",
+      "current_count": 65,
+      "source_count": 26,
+      "average_previous": 30.0,
+      "surge_ratio": 2.17,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的2.2倍；連續2日出現"
+    },
+    {
+      "entity_type": "industry",
+      "entity_id": "電動車",
+      "label": "電動車",
+      "current_count": 46,
+      "source_count": 7,
+      "average_previous": 1.2,
+      "surge_ratio": 38.33,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的38.3倍；連續2日出現"
+    },
+    {
+      "entity_type": "industry",
+      "entity_id": "金融",
+      "label": "金融",
+      "current_count": 30,
+      "source_count": 5,
+      "average_previous": 10.2,
+      "surge_ratio": 2.94,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的2.9倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "4923",
+      "label": "力士(4923)",
+      "current_count": 17,
+      "source_count": 5,
+      "average_previous": 5.6,
+      "surge_ratio": 3.04,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的3.0倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2028",
+      "label": "威致(2028)",
+      "current_count": 12,
+      "source_count": 6,
+      "average_previous": 3.8,
+      "surge_ratio": 3.16,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的3.2倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2204",
+      "label": "中華(2204)",
+      "current_count": 9,
+      "source_count": 4,
+      "average_previous": 2.0,
+      "surge_ratio": 4.5,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的4.5倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2024",
+      "label": "志聯(2024)",
+      "current_count": 8,
+      "source_count": 4,
+      "average_previous": 2.6,
+      "surge_ratio": 3.08,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的3.1倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2504",
+      "label": "國產(2504)",
+      "current_count": 7,
+      "source_count": 3,
+      "average_previous": 2.8,
+      "surge_ratio": 2.5,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的2.5倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "5347",
+      "label": "世界(5347)",
+      "current_count": 7,
+      "source_count": 4,
+      "average_previous": 3.4,
+      "surge_ratio": 2.06,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的2.1倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2303",
+      "label": "聯電(2303)",
+      "current_count": 6,
+      "source_count": 4,
+      "average_previous": 0.8,
+      "surge_ratio": 6.0,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的6.0倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "3037",
+      "label": "欣興(3037)",
+      "current_count": 6,
+      "source_count": 3,
+      "average_previous": 0.2,
+      "surge_ratio": 6.0,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的6.0倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "6407",
+      "label": "相互(6407)",
+      "current_count": 5,
+      "source_count": 1,
+      "average_previous": 0.8,
+      "surge_ratio": 5.0,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的5.0倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2023",
+      "label": "燁輝(2023)",
+      "current_count": 5,
+      "source_count": 3,
+      "average_previous": 2.0,
+      "surge_ratio": 2.5,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的2.5倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "1533",
+      "label": "車王電(1533)",
+      "current_count": 5,
+      "source_count": 3,
+      "average_previous": 0.4,
+      "surge_ratio": 5.0,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的5.0倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "4129",
+      "label": "聯合(4129)",
+      "current_count": 5,
+      "source_count": 3,
+      "average_previous": 0.8,
+      "surge_ratio": 5.0,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的5.0倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2455",
+      "label": "全新(2455)",
+      "current_count": 4,
+      "source_count": 3,
+      "average_previous": 1.0,
+      "surge_ratio": 4.0,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的4.0倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "3284",
+      "label": "太普高(3284)",
+      "current_count": 3,
+      "source_count": 3,
+      "average_previous": 0.6,
+      "surge_ratio": 3.0,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的3.0倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "6929",
+      "label": "佑全(6929)",
+      "current_count": 2,
+      "source_count": 1,
+      "average_previous": 0.2,
+      "surge_ratio": 2.0,
+      "consecutive_days": 2,
+      "reason": "聲量約為近5日均值的2.0倍；連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2603",
+      "label": "長榮(2603)",
+      "current_count": 11,
+      "source_count": 3,
+      "average_previous": 0.4,
+      "surge_ratio": 11.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的11.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "6558",
+      "label": "興能高(6558)",
+      "current_count": 11,
+      "source_count": 1,
+      "average_previous": 0.0,
+      "surge_ratio": 11.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的11.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "6488",
+      "label": "環球晶(6488)",
+      "current_count": 7,
+      "source_count": 4,
+      "average_previous": 0.2,
+      "surge_ratio": 7.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的7.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2211",
+      "label": "長榮鋼(2211)",
+      "current_count": 7,
+      "source_count": 2,
+      "average_previous": 0.0,
+      "surge_ratio": 7.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的7.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "9924",
+      "label": "福興(9924)",
+      "current_count": 6,
+      "source_count": 6,
+      "average_previous": 0.0,
+      "surge_ratio": 6.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的6.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "1456",
+      "label": "怡華(1456)",
+      "current_count": 5,
+      "source_count": 3,
+      "average_previous": 0.0,
+      "surge_ratio": 5.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的5.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "1473",
+      "label": "台南(1473)",
+      "current_count": 5,
+      "source_count": 5,
+      "average_previous": 0.4,
+      "surge_ratio": 5.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的5.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "5483",
+      "label": "中美晶(5483)",
+      "current_count": 5,
+      "source_count": 2,
+      "average_previous": 0.0,
+      "surge_ratio": 5.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的5.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "6625",
+      "label": "必應(6625)",
+      "current_count": 5,
+      "source_count": 1,
+      "average_previous": 0.0,
+      "surge_ratio": 5.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的5.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "1301",
+      "label": "台塑(1301)",
+      "current_count": 4,
+      "source_count": 1,
+      "average_previous": 0.6,
+      "surge_ratio": 4.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的4.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "7765",
+      "label": "中華資安(7765)",
+      "current_count": 4,
+      "source_count": 2,
+      "average_previous": 1.6,
+      "surge_ratio": 2.5,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的2.5倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "9937",
+      "label": "全國(9937)",
+      "current_count": 4,
+      "source_count": 1,
+      "average_previous": 1.2,
+      "surge_ratio": 3.33,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的3.3倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "3406",
+      "label": "玉晶光(3406)",
+      "current_count": 4,
+      "source_count": 1,
+      "average_previous": 0.0,
+      "surge_ratio": 4.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的4.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2492",
+      "label": "華新科(2492)",
+      "current_count": 4,
+      "source_count": 1,
+      "average_previous": 0.0,
+      "surge_ratio": 4.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的4.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2516",
+      "label": "新建(2516)",
+      "current_count": 3,
+      "source_count": 3,
+      "average_previous": 0.0,
+      "surge_ratio": 3.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的3.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "5903",
+      "label": "全家(5903)",
+      "current_count": 3,
+      "source_count": 2,
+      "average_previous": 0.4,
+      "surge_ratio": 3.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的3.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "3664",
+      "label": "安瑞-KY(3664)",
+      "current_count": 3,
+      "source_count": 1,
+      "average_previous": 0.0,
+      "surge_ratio": 3.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的3.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2308",
+      "label": "台達電(2308)",
+      "current_count": 3,
+      "source_count": 3,
+      "average_previous": 0.2,
+      "surge_ratio": 3.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的3.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "8478",
+      "label": "東哥遊艇(8478)",
+      "current_count": 3,
+      "source_count": 1,
+      "average_previous": 0.0,
+      "surge_ratio": 3.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的3.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "1605",
+      "label": "華新(1605)",
+      "current_count": 3,
+      "source_count": 1,
+      "average_previous": 0.0,
+      "surge_ratio": 3.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的3.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "3305",
+      "label": "昇貿(3305)",
+      "current_count": 2,
+      "source_count": 2,
+      "average_previous": 0.0,
+      "surge_ratio": 2.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的2.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "4806",
+      "label": "桂田文創(4806)",
+      "current_count": 2,
+      "source_count": 2,
+      "average_previous": 0.0,
+      "surge_ratio": 2.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的2.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "6016",
+      "label": "康和證(6016)",
+      "current_count": 2,
+      "source_count": 2,
+      "average_previous": 0.0,
+      "surge_ratio": 2.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的2.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "3045",
+      "label": "台灣大(3045)",
+      "current_count": 2,
+      "source_count": 1,
+      "average_previous": 0.0,
+      "surge_ratio": 2.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的2.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "3633",
+      "label": "云光(3633)",
+      "current_count": 2,
+      "source_count": 1,
+      "average_previous": 0.0,
+      "surge_ratio": 2.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的2.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2471",
+      "label": "資通(2471)",
+      "current_count": 2,
+      "source_count": 1,
+      "average_previous": 0.6,
+      "surge_ratio": 2.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的2.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "1449",
+      "label": "佳和(1449)",
+      "current_count": 2,
+      "source_count": 1,
+      "average_previous": 0.0,
+      "surge_ratio": 2.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的2.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "6021",
+      "label": "美好證(6021)",
+      "current_count": 2,
+      "source_count": 1,
+      "average_previous": 0.0,
+      "surge_ratio": 2.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的2.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "6770",
+      "label": "力積電(6770)",
+      "current_count": 2,
+      "source_count": 1,
+      "average_previous": 0.0,
+      "surge_ratio": 2.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的2.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "1260",
+      "label": "富味鄉(1260)",
+      "current_count": 2,
+      "source_count": 1,
+      "average_previous": 0.0,
+      "surge_ratio": 2.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的2.0倍"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "1216",
+      "label": "統一(1216)",
+      "current_count": 2,
+      "source_count": 1,
+      "average_previous": 0.8,
+      "surge_ratio": 2.0,
+      "consecutive_days": 1,
+      "reason": "聲量約為近5日均值的2.0倍"
+    },
+    {
+      "entity_type": "industry",
+      "entity_id": "半導體",
+      "label": "半導體",
+      "current_count": 70,
+      "source_count": 19,
+      "average_previous": 41.6,
+      "surge_ratio": 1.68,
+      "consecutive_days": 2,
+      "reason": "連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2025",
+      "label": "千興(2025)",
+      "current_count": 15,
+      "source_count": 6,
+      "average_previous": 9.8,
+      "surge_ratio": 1.53,
+      "consecutive_days": 2,
+      "reason": "連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "5007",
+      "label": "三星(5007)",
+      "current_count": 12,
+      "source_count": 5,
+      "average_previous": 10.4,
+      "surge_ratio": 1.15,
+      "consecutive_days": 2,
+      "reason": "連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2454",
+      "label": "聯發科(2454)",
+      "current_count": 6,
+      "source_count": 5,
+      "average_previous": 3.6,
+      "surge_ratio": 1.67,
+      "consecutive_days": 2,
+      "reason": "連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "1459",
+      "label": "聯發(1459)",
+      "current_count": 6,
+      "source_count": 5,
+      "average_previous": 3.4,
+      "surge_ratio": 1.76,
+      "consecutive_days": 2,
+      "reason": "連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "1303",
+      "label": "南亞(1303)",
+      "current_count": 4,
+      "source_count": 3,
+      "average_previous": 5.4,
+      "surge_ratio": 0.74,
+      "consecutive_days": 2,
+      "reason": "連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "2022",
+      "label": "聚亨(2022)",
+      "current_count": 3,
+      "source_count": 2,
+      "average_previous": 1.6,
+      "surge_ratio": 1.88,
+      "consecutive_days": 2,
+      "reason": "連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "3105",
+      "label": "穩懋(3105)",
+      "current_count": 3,
+      "source_count": 1,
+      "average_previous": 2.8,
+      "surge_ratio": 1.07,
+      "consecutive_days": 2,
+      "reason": "連續2日出現"
+    },
+    {
+      "entity_type": "stock",
+      "entity_id": "3167",
+      "label": "大量(3167)",
+      "current_count": 2,
+      "source_count": 2,
+      "average_previous": 6.2,
+      "surge_ratio": 0.32,
+      "consecutive_days": 2,
+      "reason": "連續2日出現"
+    },
+    {
+      "entity_type": "industry",
+      "entity_id": "AI伺服器",
+      "label": "AI伺服器",
+      "current_count": 2,
+      "source_count": 2,
+      "average_previous": 5.4,
+      "surge_ratio": 0.37,
+      "consecutive_days": 2,
+      "reason": "連續2日出現"
+    }
+  ],
+  "llm_summary": null,
+  "report_markdown": "# 每日股票新聞觀察報告 - 2026-12-29\n\n資料視窗：2026-12-28T14:57:17.022155+08:00 至 2026-12-29T14:57:17.022155+08:00。本報告是研究輔助與觀察清單，不構成個人化投資建議。\n\n## 今日概況\n\n- 收集來源數：141\n\n- 股票關鍵字：99\n\n- 產業關鍵字：4\n\n## 重複出現的產業\n\n| 名稱 | 次數 | 來源數 | 證據詞 |\n|---|---:|---:|---|\n| 半導體 | 70 | 19 | AI晶片|IC設計|先進製程|半導體|晶圓代工 |\n| 電動車 | 46 | 7 | 電動車|電池 |\n| 金融 | 30 | 5 | 保險|銀行 |\n| AI伺服器 | 2 | 2 | AI伺服器|散熱 |\n\n## 重複出現的個股\n\n| 名稱 | 次數 | 來源數 | 證據詞 |\n|---|---:|---:|---|\n| 大成鋼(2027) | 92 | 28 | 2027 |\n| 台積電(2330) | 65 | 26 | TSMC|台積電 |\n| 力士(4923) | 17 | 5 | 力士 |\n| 千興(2025) | 15 | 6 | 2025 |\n| 威致(2028) | 12 | 6 | 2028 |\n| 三星(5007) | 12 | 5 | 三星 |\n| 長榮(2603) | 11 | 3 | 長榮 |\n| 興能高(6558) | 11 | 1 | 興能高 |\n| 中華(2204) | 9 | 4 | 中華 |\n| 志聯(2024) | 8 | 4 | 2024 |\n| 國產(2504) | 7 | 3 | 國產 |\n| 世界(5347) | 7 | 4 | 世界 |\n| 環球晶(6488) | 7 | 4 | 6488|環球晶 |\n| 長榮鋼(2211) | 7 | 2 | 2211|長榮鋼 |\n| 聯發科(2454) | 6 | 5 | 聯發科 |\n| 聯發(1459) | 6 | 5 | 聯發 |\n| 福興(9924) | 6 | 6 | 福興 |\n| 聯電(2303) | 6 | 4 | 聯電 |\n| 欣興(3037) | 6 | 3 | 3037|欣興 |\n| 怡華(1456) | 5 | 3 | 怡華 |\n\n## 聲量訊號\n\n| 類型 | 名稱 | 今日次數 | 來源數 | 近期待均 | 放大倍數 | 連續天數 | 原因 |\n|---|---|---:|---:|---:|---:|---:|---|\n| stock | 大成鋼(2027) | 92 | 28 | 32.00 | 2.88 | 2 | 聲量約為近5日均值的2.9倍；連續2日出現 |\n| stock | 台積電(2330) | 65 | 26 | 30.00 | 2.17 | 2 | 聲量約為近5日均值的2.2倍；連續2日出現 |\n| industry | 電動車 | 46 | 7 | 1.20 | 38.33 | 2 | 聲量約為近5日均值的38.3倍；連續2日出現 |\n| industry | 金融 | 30 | 5 | 10.20 | 2.94 | 2 | 聲量約為近5日均值的2.9倍；連續2日出現 |\n| stock | 力士(4923) | 17 | 5 | 5.60 | 3.04 | 2 | 聲量約為近5日均值的3.0倍；連續2日出現 |\n| stock | 威致(2028) | 12 | 6 | 3.80 | 3.16 | 2 | 聲量約為近5日均值的3.2倍；連續2日出現 |\n| stock | 中華(2204) | 9 | 4 | 2.00 | 4.50 | 2 | 聲量約為近5日均值的4.5倍；連續2日出現 |\n| stock | 志聯(2024) | 8 | 4 | 2.60 | 3.08 | 2 | 聲量約為近5日均值的3.1倍；連續2日出現 |\n| stock | 國產(2504) | 7 | 3 | 2.80 | 2.50 | 2 | 聲量約為近5日均值的2.5倍；連續2日出現 |\n| stock | 世界(5347) | 7 | 4 | 3.40 | 2.06 | 2 | 聲量約為近5日均值的2.1倍；連續2日出現 |\n| stock | 聯電(2303) | 6 | 4 | 0.80 | 6.00 | 2 | 聲量約為近5日均值的6.0倍；連續2日出現 |\n| stock | 欣興(3037) | 6 | 3 | 0.20 | 6.00 | 2 | 聲量約為近5日均值的6.0倍；連續2日出現 |\n| stock | 相互(6407) | 5 | 1 | 0.80 | 5.00 | 2 | 聲量約為近5日均值的5.0倍；連續2日出現 |\n| stock | 燁輝(2023) | 5 | 3 | 2.00 | 2.50 | 2 | 聲量約為近5日均值的2.5倍；連續2日出現 |\n| stock | 車王電(1533) | 5 | 3 | 0.40 | 5.00 | 2 | 聲量約為近5日均值的5.0倍；連續2日出現 |\n| stock | 聯合(4129) | 5 | 3 | 0.80 | 5.00 | 2 | 聲量約為近5日均值的5.0倍；連續2日出現 |\n| stock | 全新(2455) | 4 | 3 | 1.00 | 4.00 | 2 | 聲量約為近5日均值的4.0倍；連續2日出現 |\n| stock | 太普高(3284) | 3 | 3 | 0.60 | 3.00 | 2 | 聲量約為近5日均值的3.0倍；連續2日出現 |\n| stock | 佑全(6929) | 2 | 1 | 0.20 | 2.00 | 2 | 聲量約為近5日均值的2.0倍；連續2日出現 |\n| stock | 長榮(2603) | 11 | 3 | 0.40 | 11.00 | 1 | 聲量約為近5日均值的11.0倍 |\n\n## 重要來源\n\n1. [2027年十大「灰天鵝」「最大意外」在股市](https://ec.ltn.com.tw/article/breakingnews/5686847) - 自由時報 財經頻道, 2026-12-29T06:49:10+00:00, 摘要/描述\n2. [昇貿 公告本公司對單一企業背書保證情形達「公開發行公司資金貸與及背書保證處理準則」第二十五條第一項第三款標準](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b849ed2a-9c61-4a1f-be82-405824dae5cd&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:45:00+00:00, 摘要/描述\n3. [昇貿 公告本公司對單一企業背書保證情形達「公開發行公司資金貸與及背書保證處理準則」第二十五條第一項第二、三款標準](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=be2f0852-16e2-454d-a948-61a29a6772fd&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:45:00+00:00, 摘要/描述\n4. [怡華 公告董事會決議通過「台南市官田區福安段」（怡華綻）新建承攬工程結算（追減）案。](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=95db9211-debd-4443-8b44-1950ebe589e2&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:45:00+00:00, 摘要/描述\n5. [興富發 本公司建案工程發包事宜](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=11c81052-233b-43f8-b4fe-f83ff19e6d4b&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:45:00+00:00, 摘要/描述\n6. [立康 公告本公司薪資報酬委員會成員異動](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1fed1865-24f2-43cd-acb2-37bb7b02f32b&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:45:00+00:00, 摘要/描述\n7. [同樣價格記憶體容量減半，Nothing 新機僅配 4GB RAM](https://technews.tw/2026/12/29/nothing-4gb-ram/) - TechNews 科技新報, 2026-12-29T06:44:27+00:00, 摘要/描述\n8. [月領1.89萬竟欠債420萬！71歲翁過世留爛攤 兒「1行為」拋棄繼承權恐泡湯](https://ec.ltn.com.tw/article/breakingnews/5686409) - 自由時報 財經頻道, 2026-12-29T06:43:54+00:00, 摘要/描述\n9. [Google DeepMind 揭密「駕訓班教練」安全機制，先假設代理不可信、以 AI 監控 AI](https://infosecu.technews.tw/2026/12/29/google-deepmind-driving-instructor-safety-mechanism/) - TechNews 科技新報, 2026-12-29T06:40:42+00:00, 摘要/描述\n10. [美 AI 晶片出口管制趨嚴、Bloom Energy 反將受惠？](https://technews.tw/2026/12/29/tighter-ai-chip-controls-could-benefit-bloom-energy/) - TechNews 科技新報, 2026-12-29T06:40:14+00:00, 摘要/描述\n11. [福興 代子公司同興股份有限公司公告總經理異動](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=537816ca-9f16-4e30-bd06-6d3a1497c280&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:40:00+00:00, 摘要/描述\n12. [科明 公告本公司法人股東改派董事代表人](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5dc6cd05-9ded-4777-b342-9e4355a3bfe6&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:40:00+00:00, 摘要/描述\n13. [福興 公告本公司重要營運主管異動](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bfc084b5-7495-4589-aee2-09ab92cc6b19&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:40:00+00:00, 摘要/描述\n14. [福興 公告本公司總經理異動](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0b16c366-364f-4c79-97e3-7bfaac168ae1&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:40:00+00:00, 摘要/描述\n15. [福興 公告本公司功能性委員會異動](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=55fea6c6-6517-44e9-99e8-b3cf82ea6dfe&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:40:00+00:00, 摘要/描述\n16. [福興 公告本公司新任獨立董事](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3e9203b7-0fae-4d97-ab6f-95cceec29c6b&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:40:00+00:00, 摘要/描述\n17. [福興 公告本公司115年第一次股東臨時會重要決議](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=40c2467c-c7aa-487b-9a89-a94d06576819&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:40:00+00:00, 摘要/描述\n18. [中釉 公告本公司第一屆提名委員會委員名單](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1700fb4b-8d99-4e22-90b1-14615690fc87&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:35:00+00:00, 摘要/描述\n19. [桂田文創12/30參加康和證舉辦之線上法說會](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a12f0520-bb49-427c-861e-1647e9b1ae27&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:34:00+00:00, 摘要/描述\n20. [強生*12/30起預定買回庫藏股2,000張，區間價13.23~23.51元](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6704381c-b72b-476e-8a45-9dacceeb80b6&utm_source=961816571818265796161857961818&utm_medium=RSS) - MoneyDJ 理財網, 2026-12-29T06:34:00+00:00, 摘要/描述\n\n## 使用注意\n\n- 頻率代表媒體與影片討論熱度，不等於基本面改善或股價方向。\n- YouTube 字幕可能缺漏、錯字或與口語內容不一致。\n- RSS 摘要可能只含部分內文，重要結論需回原文驗證。\n- 任何觀察都應搭配財報、法說、估值、籌碼與風險控管。\n"
+}
